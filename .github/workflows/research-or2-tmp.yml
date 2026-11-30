@@ -1,0 +1,62 @@
+# זמני, בענף research/daytrading בלבד — יוסר בסוף. מחקר "היפוך בפתיחה" שלב 2 (B2–B4). קריאה בלבד, אין פקודות.
+# נתוני Alpaca נשמרים רק במטמון הפרטי של Actions. פקודה (.github/opening-reversal2/command): probe | run
+name: research-or2-tmp
+on:
+  push:
+    branches: [research/daytrading]
+    paths: ['.github/opening-reversal2/command']
+permissions: { contents: write }
+concurrency: { group: research-or2, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+      ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: command
+        id: cmd
+        run: echo "cmd=$(head -1 .github/opening-reversal2/command | tr -d '[:space:]')" >> "$GITHUB_OUTPUT"
+      - name: probe (format only)
+        if: steps.cmd.outputs.cmd == 'probe'
+        run: node invest-api/scripts/research-or2-probe.mjs
+      - name: unit tests
+        if: steps.cmd.outputs.cmd == 'run'
+        run: node --test invest-api/tests/research-opening-reversal.test.mjs invest-api/tests/research-opening-reversal2.test.mjs
+      - name: restore stage-1 data cache (read only)
+        if: steps.cmd.outputs.cmd == 'run'
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/ordata
+          key: or-data-v1-none
+          restore-keys: or-data-v1-
+      - name: restore stage-2 data cache
+        if: steps.cmd.outputs.cmd == 'run'
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/or2data
+          key: or2-data-v1-${{ github.run_id }}
+          restore-keys: or2-data-v1-
+      - name: fetch stage-2 data (auction prints, 10:00 quotes)
+        if: steps.cmd.outputs.cmd == 'run'
+        run: node --max-old-space-size=6000 invest-api/scripts/research-or2-fetch.mjs --data ~/ordata --data2 ~/or2data
+      - name: save stage-2 data cache
+        if: always() && steps.cmd.outputs.cmd == 'run'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/or2data
+          key: or2-data-v1-${{ github.run_id }}
+      - name: run
+        if: steps.cmd.outputs.cmd == 'run'
+        run: node --max-old-space-size=6500 invest-api/scripts/research-or2-run.mjs --data ~/ordata --data2 ~/or2data
+      - name: commit aggregated results only
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add invest/docs/research/opening-reversal
+          git commit -m "ops: היפוך בפתיחה שלב 2 — ${{ steps.cmd.outputs.cmd }} (ריצה ${GITHUB_RUN_ID})" || exit 0
+          for i in 1 2 3; do git pull --rebase origin research/daytrading && git push origin HEAD:research/daytrading && break; sleep 5; done
