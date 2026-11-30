@@ -1,0 +1,45 @@
+{
+ "protocol": "opening-reversal v1.0",
+ "fetchedAt": "2026-11-30T15:32:28.962Z",
+ "end": "2024-12-31",
+ "universe2016": {
+  "members": 502,
+  "withData": 491,
+  "top": [
+   "AAPL",
+   "AMZN",
+   "FB",
+   "NFLX",
+   "MSFT",
+   "BAC",
+   "GOOGL",
+   "GOOG",
+   "XOM",
+   "GE"
+  ]
+ },
+ "universe2017": {
+  "members": 506,
+  "withData": 499,
+  "top": [
+   "AAPL",
+   "AMZN",
+   "FB",
+   "BAC",
+   "MSFT",
+   "GOOGL",
+   "GOOG",
+   "JPM",
+   "WFC",
+   "C"
+  ]
+ },
+ "dividendSymbols": 98,
+ "dividendEvents": 3072,
+ "events": 3767,
+ "quotesMissingIn": 5,
+ "quotesMissingOut": 5,
+ "earningsDays": 1481,
+ "earningsDaysFailed": 0,
+ "requests": 17976
+}
