@@ -56,3 +56,10 @@ test('רשת: 288 גרסאות ייחודיות; Holm; סטטיסטיקה לפי
   assert.equal(s.n, 200); assert.equal(s.exp, 10); assert.equal(s.days, 100); assert.ok(s.pf === 3); assert.ok(s.p > 0 && s.p <= 1);
   assert.equal(P.period(20221231), 'dev'); assert.equal(P.period(20230102), 'val'); assert.equal(P.period(20250102), 'test');
 });
+
+test('תיקון v1.1: מדדים "עד 09:15" לא רואים את 09:15–09:25', () => {
+  // עד 09:15 מחיר 100.5 (‎+0.5%), ואז קפיצה ל-103 עד 09:25
+  const d = day((m) => { const p = m < 555 ? 100.5 : 103; return [p, p, p, p]; });
+  assert.ok(Math.abs(P.features(d, 100, null, 555).pm - 0.005) < 1e-12);
+  assert.ok(Math.abs(P.features(d, 100).pm - 0.03) < 1e-12);
+});

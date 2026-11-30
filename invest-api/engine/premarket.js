@@ -8,12 +8,13 @@ const firstIdxAt = (d, m, upTo = 960) => { for (let i = 0; i < d.t.length; i++) 
 export const T = Object.freeze({ PM_END: 565, P0800: 480, E1: 555, OPEN: 570, E3: 600, EXIT: 955, CLOSE: 960 });
 
 // מדדים שידועים עד 09:25. prevClose = סגירת אתמול; avgPmVol = ממוצע מחזור מוקדם ב-20 הימים הקודמים (או null)
-export function features(d, prevClose, avgPmVol = null){
+// endMin = עד מתי מותר להשתמש בנרות (סגורים): 565 = 09:25 לכניסות מהפתיחה; 555 = 09:15 לכניסה E1 (תיקון v1.1)
+export function features(d, prevClose, avgPmVol = null, endMin = T.PM_END){
   if (!(prevClose > 0)) return null;
-  const pmPx = lastCloseBefore(d, T.PM_END); if (pmPx == null) return null;
-  let p8 = lastCloseBefore(d, T.P0800);
-  if (p8 == null){ const i = d.t.findIndex((m) => m < T.PM_END); p8 = i >= 0 ? d.o[i] : null; }
-  let pmVol = 0; for (let i = 0; i < d.t.length && d.t[i] + 5 <= T.PM_END; i++) pmVol += d.v[i];
+  const pmPx = lastCloseBefore(d, endMin); if (pmPx == null) return null;
+  let p8 = lastCloseBefore(d, Math.min(T.P0800, endMin));
+  if (p8 == null){ const i = d.t.findIndex((m) => m < endMin); p8 = i >= 0 ? d.o[i] : null; }
+  let pmVol = 0; for (let i = 0; i < d.t.length && d.t[i] + 5 <= endMin; i++) pmVol += d.v[i];
   const pm = pmPx / prevClose - 1, pm8 = p8 / prevClose - 1;
   return { pm, pm8, path: pm - pm8 >= 0 ? 'build' : 'fade', pmVol, relVol: avgPmVol > 0 ? pmVol / avgPmVol : null };
 }
