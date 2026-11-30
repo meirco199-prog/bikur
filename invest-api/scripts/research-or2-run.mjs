@@ -25,7 +25,8 @@ function load(s){
   for (let j = 1; j < daily.length; j++){
     const k = daily[j].key, dv = div[s]?.[k] || 0, prev = daily[j - 1].c * (dv && daily[j - 1].cr > 0 ? 1 - dv / daily[j - 1].cr : 1), d = byDay.get(k);
     const i10 = d ? d.t.indexOf(600) : -1, f = d ? features(d, prev) : null;
-    out.set(k, { prev, open: daily[j].o, p10: i10 >= 0 ? d.o[i10] : null, pm: f ? f.pm : null });
+    // fct = גולמי / מתואם לפיצול באותו יום: עסקאות וציטוטים של Alpaca גולמיים, הנרות מתואמים (תיקון v1.1)
+    out.set(k, { prev, open: daily[j].o, p10: i10 >= 0 ? d.o[i10] : null, pm: f ? f.pm : null, fct: daily[j].cr > 0 && daily[j].c > 0 ? daily[j].cr / daily[j].c : null });
   }
   return out;
 }
@@ -59,7 +60,7 @@ const q = (v, p) => { const a = v.filter((x) => x != null && isFinite(x)).sort((
 const passS1 = (s) => s.n > 0 && s.exp > 0 && s.pf >= 1.1 && s.grossPct >= 0.0015 && s.p != null && s.p < 0.05;
 
 // ================= B2 =================
-const EV = [], dq = { events: 0, primary: 0, fallback: 0, noAuction: 0, err: 0, delayed: 0, noBid: 0, bidCover: 0, part: [], diffDaily: [], diffSign: [] };
+const EV = [], dq = { noFct: 0, exitDiff: [], events: 0, primary: 0, fallback: 0, noAuction: 0, err: 0, delayed: 0, noBid: 0, bidCover: 0, part: [], diffDaily: [], diffSign: [] };
 for (const s of syms) for (const [k, x] of P[s]){
   if (k < START || !inUni(s, k) || !(x.pm != null && x.pm <= O.THR)) continue;
   const per = O.periodOf(k); if (!per) continue;
@@ -71,22 +72,26 @@ for (const s of syms) for (const [k, x] of P[s]){
   if (a.none || !(a.px > 0)){ dq.noAuction++; continue; }
   dq[a.how]++; if (a.t > nyMs(k, 571)) dq.delayed++;
   if (!(x.p10 > 0)) continue;
-  const exitBid = b?.bp > 0 ? b.bp : x.p10 * (1 - 8e-4); if (!(b?.bp > 0)) dq.noBid++;
-  const t = Object.fromEntries(R.IMPACT.map((sc) => [sc, R.tradeMOO(a.px, exitBid, sc, 20000, x.p10)]));
+  if (x.fct == null) dq.noFct++;
+  const fct = x.fct ?? 1, raw10 = x.p10 * fct, rawOpen = x.open * fct;   // כל חישובי הביצוע בגולמי
+  const exitBid = b?.bp > 0 ? b.bp : raw10 * (1 - 8e-4); if (!(b?.bp > 0)) dq.noBid++;
+  const t = Object.fromEntries(R.IMPACT.map((sc) => [sc, R.tradeMOO(a.px, exitBid, sc, 20000, raw10)]));
   if (!t[0]) continue;
   dq.part.push(t[0].sh / a.size); if (b?.bsShares >= t[0].sh) dq.bidCover++;
-  if (x.open > 0){ dq.diffDaily.push(Math.abs(a.px / x.open - 1) * 1e4); dq.diffSign.push((a.px / x.open - 1) * 1e4); }
+  if (rawOpen > 0){ dq.diffDaily.push(Math.abs(a.px / rawOpen - 1) * 1e4); dq.diffSign.push((a.px / rawOpen - 1) * 1e4); }
+  if (b?.bp > 0) dq.exitDiff.push((b.bp / raw10 - 1) * 1e4);
   EV.push({ s, key: k, per, market, grossPct: t[0].grossPct, orig: orig ? orig.net : null, origG: orig ? orig.grossPct : null, ...Object.fromEntries(R.IMPACT.map((sc) => ['n' + sc, t[sc].net])),
     entry: a.px, exitBid, open: x.open, hs10: b?.hsBps ?? null, sh: t[0].sh, rS: rFH(SPY.get(k)), beta: BETA[s].get(k) ?? null, sector: O.sectorOf(s) });
 }
-const res = { meta, dq: { ...dq, part: undefined, diffDaily: undefined, diffSign: undefined } };
-const md = ['# היפוך בפתיחה — שלב 2: מסלולים B2, B3, B4 (2016-02..2024-12)', '', 'פרוטוקול: `PROTOCOL_B2-B4_v1.0.md`. כל התקופה חשופה. 2025–2026 לא נקרא. עסקה של 20,000$. נ"ב = נקודות בסיס (0.01%).', ''];
+const res = { meta, dq: { ...dq, part: undefined, diffDaily: undefined, diffSign: undefined, exitDiff: undefined } };
+const md = ['# היפוך בפתיחה — שלב 2: מסלולים B2, B3, B4 (2016-02..2024-12)', '', 'פרוטוקול: `PROTOCOL_B2-B4_v1.0.md` + תיקון באג `v1.1` (מחירים גולמיים מול מתואמים לפיצול). כל התקופה חשופה. 2025–2026 לא נקרא. עסקה של 20,000$. נ"ב = נקודות בסיס (0.01%).', ''];
 md.push('## B2 — מודל עלויות של הוראת פתיחה', '',
   `אירועים: ${dq.events}. מכרז נמצא בבורסה הראשית: ${dq.primary}; חלופה (הדפסת O הגדולה): ${dq.fallback}; בלי מכרז עד 10:00 (לא בוצע): ${dq.noAuction}; שגיאות הורדה: ${dq.err}.`,
   `שיעור ביצוע (יש מכרז עד 10:00): ${pct((dq.primary + dq.fallback) / Math.max(1, dq.events - dq.err), 1)}. מכרז שהתעכב מעבר ל-09:31: ${dq.delayed}.`,
   `השתתפות במכרז (מניות שלנו / נפח המכרז): חציון ${pct(q(dq.part, 0.5), 3)}, אחוזון 90 ${pct(q(dq.part, 0.9), 3)}, מעל 1%: ${dq.part.filter((v) => v > 0.01).length}, מעל 5%: ${dq.part.filter((v) => v > 0.05).length}.`,
   `יציאה: בלי ציטוט ב-10:00 (עסקה ראשונה − 8 נ"ב): ${dq.noBid}. גודל הקונה הטוב מכסה את כל ההוראה: ${pct(dq.bidCover / Math.max(1, EV.length), 1)} מהעסקאות. חציון חצי המרווח ב-10:00: ${f2(q(EV.map((e) => e.hs10), 0.5))} נ"ב.`,
-  `מחיר המכרז מול נר היומי של שלב 1: הפרש מוחלט חציוני ${f2(q(dq.diffDaily, 0.5))} נ"ב, אחוזון 90 ${f2(q(dq.diffDaily, 0.9))} נ"ב, ממוצע עם סימן ${f2(dq.diffSign.reduce((a, b) => a + b, 0) / Math.max(1, dq.diffSign.length))} נ"ב.`, '');
+  `מחיר המכרז מול נר היומי של שלב 1: הפרש מוחלט חציוני ${f2(q(dq.diffDaily, 0.5))} נ"ב, אחוזון 90 ${f2(q(dq.diffDaily, 0.9))} נ"ב, ממוצע עם סימן ${f2(dq.diffSign.reduce((a, b) => a + b, 0) / Math.max(1, dq.diffSign.length))} נ"ב (חציון עם סימן ${f2(q(dq.diffSign, 0.5))}).`,
+  `מחיר הקונה ב-10:00 מול העסקה הראשונה ב-10:00 (היציאה של שלב 1): ממוצע ${f2(dq.exitDiff.reduce((a, b) => a + b, 0) / Math.max(1, dq.exitDiff.length))} נ"ב, חציון ${f2(q(dq.exitDiff, 0.5))} נ"ב. בלי יחס גולמי/מתואם: ${dq.noFct}.`, '');
 res.B2 = {};
 for (const per of ['val', 'exposed']){
   const tr = EV.filter((e) => e.per === per); res.B2[per] = { orig: stats(tr.filter((e) => e.orig != null).map((e) => ({ ...e, grossPct: e.origG })), 'orig') };
