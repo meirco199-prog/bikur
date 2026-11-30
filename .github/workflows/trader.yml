@@ -68,7 +68,7 @@ jobs:
             status)  $SSH 'systemctl is-active bikur-trader caddy | paste -sd" "; journalctl -u bikur-trader -n 30 --no-pager | sed -E "s/[0-9a-f]{32,}/***/g; s/U[0-9]{6,}/U***/g; s/[0-9]{1,3}(\.[0-9]{1,3}){3}/x.x.x.x/g"' ;;
             stop)    $SSH 'systemctl stop bikur-trader; systemctl disable -q bikur-trader; echo stopped' ;;
             start)   $SSH 'systemctl enable -q bikur-trader; systemctl start bikur-trader; sleep 3; systemctl is-active bikur-trader' ;;
-            push)    [[ "$PAYLOAD" =~ ^[A-Za-z0-9_-]{80,60000}$ ]] || { echo "::error::תמונת מצב לא תקינה"; exit 1; }
+            push)    [[ ${#PAYLOAD} -ge 80 && ${#PAYLOAD} -le 60000 && "$PAYLOAD" =~ ^[A-Za-z0-9_-]+$ ]] || { echo "::error::תמונת מצב לא תקינה"; exit 1; }
                      printf '%s' "$PAYLOAD" | $SSH 'H=$(getent passwd bridge | cut -d: -f6); D="$H/.bikur-trader"; umask 077; cat > "$D/push.tmp" && chown bridge:bridge "$D/push.tmp" && mv "$D/push.tmp" "$D/push.in" && echo "נמסר לשרת"' ;;
             pubkey)  $SSH 'H=$(getent passwd bridge | cut -d: -f6); cd "$H/bikur" && node invest-api/scripts/trader-push.mjs --keygen /etc/bikur-trader/push.key' ;;
             *) echo "פעולה לא מוכרת: $ACTION"; exit 1 ;;

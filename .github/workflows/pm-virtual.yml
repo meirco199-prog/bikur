@@ -1,0 +1,60 @@
+# מעקב וירטואלי (החלטות מאיר 30/11/2026). קריאה בלבד — אין פקודות ואין כסף. שני מעקבים קפואים:
+#  1) מסלול ג': up4%_build_all_E4_X1 ממחקר המסחר המוקדם.  2) היפוך בפתיחה: B-מקורי ו-B3 (שוק יורד), מכרז פתיחה → מחיר קונה ב-10:00, מ-1/12/2026.
+# אחרי כל יום מסחר: נרות 5 דקות של 60 המניות מ-Alpaca → יומן במטמון של Actions (ובארטיפקט) → תגובה ב-Issue #298 רק כשיש אות.
+# ידני: Run workflow עם תאריך (YYYY-MM-DD) לבדיקת יום מסוים.
+name: Virtual tracking — premarket + opening reversal (read-only)
+on:
+  schedule:
+    - cron: '20 21 * * 1-5'   # 16:20 ניו יורק בחורף / 17:20 בקיץ — אחרי הסגירה
+  workflow_dispatch:
+    inputs:
+      date: { description: 'יום לבדיקה (YYYY-MM-DD), ריק = היום', required: false, default: '' }
+permissions: { contents: read, issues: write }
+concurrency: { group: pm-virtual, cancel-in-progress: false }
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+      ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: restore log
+        uses: actions/cache/restore@v4
+        with: { path: pm-virtual-log.json, key: 'pm-virtual-v1-${{ github.run_id }}', restore-keys: 'pm-virtual-v1-' }
+      - name: evaluate the day
+        run: node invest-api/scripts/pm-virtual.mjs --date "${{ inputs.date }}"
+      - name: save log
+        if: always()
+        uses: actions/cache/save@v4
+        with: { path: pm-virtual-log.json, key: 'pm-virtual-v1-${{ github.run_id }}' }
+      - name: upload log (backup)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: pm-virtual-log, path: pm-virtual-log.json, retention-days: 90, if-no-files-found: ignore }
+      - name: comment on signal days
+        if: hashFiles('pm-virtual-comment.md') != ''
+        run: gh api repos/${{ github.repository }}/issues/298/comments -F body=@pm-virtual-comment.md --jq .html_url
+      # ---- היפוך בפתיחה (B-מקורי + B3) ----
+      - name: restore opening-reversal log
+        if: always()
+        uses: actions/cache/restore@v4
+        with: { path: or-virtual-log.json, key: 'or-virtual-v1-${{ github.run_id }}', restore-keys: 'or-virtual-v1-' }
+      - name: evaluate the day (opening reversal)
+        if: always()
+        run: node invest-api/scripts/or-virtual.mjs --date "${{ inputs.date }}"
+      - name: save opening-reversal log
+        if: always()
+        uses: actions/cache/save@v4
+        with: { path: or-virtual-log.json, key: 'or-virtual-v1-${{ github.run_id }}' }
+      - name: upload opening-reversal log (backup)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: or-virtual-log, path: or-virtual-log.json, retention-days: 90, if-no-files-found: ignore }
+      - name: comment on opening-reversal signal days
+        if: always() && hashFiles('or-virtual-comment.md') != ''
+        run: gh api repos/${{ github.repository }}/issues/298/comments -F body=@or-virtual-comment.md --jq .html_url
