@@ -17,4 +17,5 @@ test('מכרז בבורסה הראשית, יציאה במחיר קונה, השפ
   const s = simulate(100, 101, 101.2); assert.equal(s.shares, 200); assert.ok(s.net[0] > s.net[2] && s.net[2] > s.net[10]); assert.ok(Math.abs(s.grossPct - 0.012) < 1e-12);
   const S = summary([{ date: 'a', rules: ['B', 'B3'], sim: s }, { date: 'a', rules: ['B'], sim: simulate(100, 99, 99) }], 'B');
   assert.equal(S.n, 2); assert.equal(S.days, 1); assert.equal(summary([], 'B3').n, 0);
+  const S5 = summary([{ date: 'a', sym: 'SPY', rules: ['B5'], sim: s }, { date: 'a', rules: ['B', 'B3'], sim: s }], 'B5'); assert.equal(S5.n, 1);   // B5 נספר רק לשורת SPY
 });
