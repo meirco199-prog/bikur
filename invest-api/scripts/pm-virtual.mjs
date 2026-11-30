@@ -9,7 +9,9 @@ const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? proces
 const LOG = arg('--log', 'pm-virtual-log.json'), OUTMD = arg('--md', 'pm-virtual-comment.md');
 const H = { 'APCA-API-KEY-ID': process.env.ALPACA_KEY_ID, 'APCA-API-SECRET-KEY': process.env.ALPACA_SECRET_KEY };
 const nyNow = () => { const t = Date.now() / 1000; return new Date((t + nyOffsetSec(t)) * 1000).toISOString().slice(0, 10); };
-const DATE = arg('--date', '') || nyNow();
+const DATE = arg('--date', '') || nyNow(), START = '2026-12-01';
+// לא קורא את התקופה הסגורה (2025-01-02..2026-10-13): מעקב מ-1/12/2026, ונרות יומיים מ-16/11/2026 לכל המוקדם
+if (DATE < START){ console.log('לפני תחילת המעקב:', DATE); process.exit(0); }
 const alp = (s) => s.replace('-', '.'), back = (s) => s.replace('.', '-');
 async function get(url){ for (let k = 0; k < 5; k++){ try { const r = await fetch(url, { headers: H }); if (r.status === 429 || r.status >= 500){ await new Promise((x) => setTimeout(x, 3000 * (k + 1))); continue; } if (!r.ok){ console.error('HTTP', r.status); return null; } return await r.json(); } catch { await new Promise((x) => setTimeout(x, 2000)); } } return null; }
 async function bars(tf, start, end){
@@ -17,9 +19,9 @@ async function bars(tf, start, end){
   do { const j = await get(`https://data.alpaca.markets/v2/stocks/bars?symbols=${UNIVERSE.map(alp).join(',')}&timeframe=${tf}&start=${start}&end=${end}&limit=10000&adjustment=split&feed=sip${tok ? '&page_token=' + tok : ''}`); if (!j) break; for (const [s, a] of Object.entries(j.bars || {})) (out[back(s)] ||= []).push(...a); tok = j.next_page_token; } while (tok);
   return out;
 }
-const log = existsSync(LOG) ? JSON.parse(readFileSync(LOG, 'utf8')) : { started: DATE, frozen: FROZEN, days: [], records: [] };
+const log = existsSync(LOG) ? JSON.parse(readFileSync(LOG, 'utf8')) : { started: START, frozen: FROZEN, days: [], records: [] };
 if (log.days.includes(DATE)){ console.log('היום כבר נבדק:', DATE); process.exit(0); }
-const d0 = new Date(Date.parse(DATE) - 12 * 864e5).toISOString().slice(0, 10);
+const d0 = ((x) => (x < '2026-11-16' ? '2026-11-16' : x))(new Date(Date.parse(DATE) - 12 * 864e5).toISOString().slice(0, 10));
 const daily = await bars('1Day', d0, DATE), m5 = await bars('5Min', `${DATE}T08:00:00Z`, `${new Date(Date.parse(DATE) + 864e5).toISOString().slice(0, 10)}T01:00:00Z`);
 const dayKey = (iso) => { const t = Date.parse(iso) / 1000; return new Date((t + nyOffsetSec(t)) * 1000).toISOString().slice(0, 10); };
 let any = 0; const recs = [];
