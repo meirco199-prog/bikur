@@ -1,0 +1,1128 @@
+{
+ "protocol": "premarket v1.0",
+ "fetchedAt": "2026-11-30T14:15:08.591Z",
+ "source": "Alpaca SIP 5Min 04:00–16:00 ET, adjustment=split",
+ "symbols": {
+  "AAPL": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 305674,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 61
+  },
+  "AMZN": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 273188,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 46
+  },
+  "FB": {
+   "years": [
+    2018,
+    2022
+   ],
+   "bars": 139205,
+   "days": 1157,
+   "daysNoPre": 0,
+   "medianPreBars": 42
+  },
+  "NVDA": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 291699,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 58
+  },
+  "MSFT": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 282043,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 48
+  },
+  "BAC": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 255963,
+   "days": 2247,
+   "daysNoPre": 1,
+   "medianPreBars": 35
+  },
+  "GOOGL": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 245876,
+   "days": 2247,
+   "daysNoPre": 7,
+   "medianPreBars": 23
+  },
+  "MU": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 273145,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 42
+  },
+  "JPM": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 224479,
+   "days": 2247,
+   "daysNoPre": 2,
+   "medianPreBars": 20
+  },
+  "GOOG": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 241023,
+   "days": 2247,
+   "daysNoPre": 4,
+   "medianPreBars": 21
+  },
+  "GE": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 228338,
+   "days": 2247,
+   "daysNoPre": 2,
+   "medianPreBars": 21
+  },
+  "T": {
+   "years": [
+    2018,
+    2023
+   ],
+   "bars": 167875,
+   "days": 1549,
+   "daysNoPre": 2,
+   "medianPreBars": 30
+  },
+  "NFLX": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 240971,
+   "days": 2247,
+   "daysNoPre": 1,
+   "medianPreBars": 26
+  },
+  "INTC": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 280673,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 49
+  },
+  "C": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 227564,
+   "days": 2247,
+   "daysNoPre": 2,
+   "medianPreBars": 22
+  },
+  "WFC": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 218420,
+   "days": 2247,
+   "daysNoPre": 8,
+   "medianPreBars": 16
+  },
+  "CMCSA": {
+   "years": [
+    2018,
+    2024
+   ],
+   "bars": 156212,
+   "days": 1801,
+   "daysNoPre": 15,
+   "medianPreBars": 7
+  },
+  "XOM": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 238665,
+   "days": 2247,
+   "daysNoPre": 2,
+   "medianPreBars": 28
+  },
+  "VZ": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 223620,
+   "days": 2247,
+   "daysNoPre": 2,
+   "medianPreBars": 21
+  },
+  "WMT": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 219870,
+   "days": 2247,
+   "daysNoPre": 4,
+   "medianPreBars": 17
+  },
+  "BA": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 243079,
+   "days": 2247,
+   "daysNoPre": 2,
+   "medianPreBars": 29
+  },
+  "V": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 207166,
+   "days": 2247,
+   "daysNoPre": 9,
+   "medianPreBars": 12
+  },
+  "JNJ": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 198539,
+   "days": 2247,
+   "daysNoPre": 17,
+   "medianPreBars": 8
+  },
+  "HD": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 198060,
+   "days": 2247,
+   "daysNoPre": 29,
+   "medianPreBars": 8
+  },
+  "DIS": {
+   "years": [
+    2018,
+    2025
+   ],
+   "bars": 211401,
+   "days": 2051,
+   "daysNoPre": 1,
+   "medianPreBars": 24
+  },
+  "BKNG": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 172408,
+   "days": 2247,
+   "daysNoPre": 1235,
+   "medianPreBars": 0
+  },
+  "AVGO": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 219689,
+   "days": 2247,
+   "daysNoPre": 34,
+   "medianPreBars": 8
+  },
+  "MRK": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 201846,
+   "days": 2247,
+   "daysNoPre": 19,
+   "medianPreBars": 9
+  },
+  "IBM": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 207163,
+   "days": 2247,
+   "daysNoPre": 6,
+   "medianPreBars": 11
+  },
+  "CHTR": {
+   "years": [
+    2018,
+    2021
+   ],
+   "bars": 82344,
+   "days": 1048,
+   "daysNoPre": 501,
+   "medianPreBars": 1
+  },
+  "ORCL": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 217339,
+   "days": 2247,
+   "daysNoPre": 50,
+   "medianPreBars": 10
+  },
+  "CSCO": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 228278,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 22
+  },
+  "CELG": {
+   "years": [
+    2018,
+    2018
+   ],
+   "bars": 25536,
+   "days": 291,
+   "daysNoPre": 2,
+   "medianPreBars": 8
+  },
+  "CVX": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 216079,
+   "days": 2247,
+   "daysNoPre": 18,
+   "medianPreBars": 17
+  },
+  "CVS": {
+   "years": [
+    2018,
+    2019
+   ],
+   "bars": 47230,
+   "days": 543,
+   "daysNoPre": 18,
+   "medianPreBars": 7
+  },
+  "BRK-B": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 211101,
+   "days": 2247,
+   "daysNoPre": 5,
+   "medianPreBars": 13
+  },
+  "UNH": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 201734,
+   "days": 2247,
+   "daysNoPre": 151,
+   "medianPreBars": 5
+  },
+  "PG": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 196335,
+   "days": 2247,
+   "daysNoPre": 30,
+   "medianPreBars": 8
+  },
+  "QCOM": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 230039,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 22
+  },
+  "PYPL": {
+   "years": [
+    2018,
+    2024
+   ],
+   "bars": 192725,
+   "days": 1801,
+   "daysNoPre": 0,
+   "medianPreBars": 29
+  },
+  "GILD": {
+   "years": [
+    2018,
+    2018
+   ],
+   "bars": 25342,
+   "days": 291,
+   "daysNoPre": 2,
+   "medianPreBars": 8
+  },
+  "GS": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 200781,
+   "days": 2247,
+   "daysNoPre": 47,
+   "medianPreBars": 10
+  },
+  "TWX": {
+   "years": [
+    2018,
+    2018
+   ],
+   "bars": 12485,
+   "days": 155,
+   "daysNoPre": 54,
+   "medianPreBars": 1
+  },
+  "GM": {
+   "years": [
+    2018,
+    2022
+   ],
+   "bars": 127626,
+   "days": 1299,
+   "daysNoPre": 10,
+   "medianPreBars": 20
+  },
+  "PFE": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 251230,
+   "days": 2247,
+   "daysNoPre": 4,
+   "medianPreBars": 35
+  },
+  "NKE": {
+   "years": [
+    2018,
+    2024
+   ],
+   "bars": 169060,
+   "days": 1801,
+   "daysNoPre": 7,
+   "medianPreBars": 13
+  },
+  "SLB": {
+   "years": [
+    2018,
+    2019
+   ],
+   "bars": 46785,
+   "days": 543,
+   "daysNoPre": 21,
+   "medianPreBars": 7
+  },
+  "AMAT": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 217991,
+   "days": 2247,
+   "daysNoPre": 1,
+   "medianPreBars": 16
+  },
+  "WBA": {
+   "years": [
+    2018,
+    2018
+   ],
+   "bars": 24084,
+   "days": 291,
+   "daysNoPre": 15,
+   "medianPreBars": 3
+  },
+  "AGN": {
+   "years": [
+    2018,
+    2018
+   ],
+   "bars": 23319,
+   "days": 291,
+   "daysNoPre": 92,
+   "medianPreBars": 1
+  },
+  "DWDP": {
+   "years": [
+    2018,
+    2019
+   ],
+   "bars": 33230,
+   "days": 395,
+   "daysNoPre": 20,
+   "medianPreBars": 5
+  },
+  "LOW": {
+   "years": [
+    2018,
+    2023
+   ],
+   "bars": 129050,
+   "days": 1549,
+   "daysNoPre": 138,
+   "medianPreBars": 3
+  },
+  "AMD": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 299712,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 58
+  },
+  "SBUX": {
+   "years": [
+    2018,
+    2024
+   ],
+   "bars": 167006,
+   "days": 1801,
+   "daysNoPre": 0,
+   "medianPreBars": 13
+  },
+  "COST": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 192466,
+   "days": 2247,
+   "daysNoPre": 53,
+   "medianPreBars": 6
+  },
+  "MCD": {
+   "years": [
+    2018,
+    2025
+   ],
+   "bars": 175506,
+   "days": 2051,
+   "daysNoPre": 62,
+   "medianPreBars": 6
+  },
+  "AMGN": {
+   "years": [
+    2018,
+    2024
+   ],
+   "bars": 146945,
+   "days": 1801,
+   "daysNoPre": 129,
+   "medianPreBars": 3
+  },
+  "MA": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 191132,
+   "days": 2247,
+   "daysNoPre": 149,
+   "medianPreBars": 5
+  },
+  "LRCX": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 200609,
+   "days": 2247,
+   "daysNoPre": 70,
+   "medianPreBars": 6
+  },
+  "PM": {
+   "years": [
+    2018,
+    2018
+   ],
+   "bars": 23610,
+   "days": 291,
+   "daysNoPre": 64,
+   "medianPreBars": 2
+  },
+  "ADBE": {
+   "years": [
+    2019,
+    2026
+   ],
+   "bars": 182691,
+   "days": 1995,
+   "daysNoPre": 14,
+   "medianPreBars": 9
+  },
+  "CRM": {
+   "years": [
+    2019,
+    2026
+   ],
+   "bars": 194363,
+   "days": 1995,
+   "daysNoPre": 3,
+   "medianPreBars": 16
+  },
+  "TXN": {
+   "years": [
+    2019,
+    2026
+   ],
+   "bars": 170216,
+   "days": 1995,
+   "daysNoPre": 57,
+   "medianPreBars": 5
+  },
+  "CAT": {
+   "years": [
+    2019,
+    2026
+   ],
+   "bars": 179391,
+   "days": 1995,
+   "daysNoPre": 18,
+   "medianPreBars": 10
+  },
+  "UNP": {
+   "years": [
+    2019,
+    2020
+   ],
+   "bars": 43358,
+   "days": 544,
+   "daysNoPre": 155,
+   "medianPreBars": 1
+  },
+  "KO": {
+   "years": [
+    2019,
+    2025
+   ],
+   "bars": 182012,
+   "days": 1799,
+   "daysNoPre": 1,
+   "medianPreBars": 22
+  },
+  "TWTR": {
+   "years": [
+    2019,
+    2021
+   ],
+   "bars": 87708,
+   "days": 796,
+   "daysNoPre": 1,
+   "medianPreBars": 31
+  },
+  "UTX": {
+   "years": [
+    2019,
+    2019
+   ],
+   "bars": 23710,
+   "days": 291,
+   "daysNoPre": 41,
+   "medianPreBars": 2
+  },
+  "PEP": {
+   "years": [
+    2019,
+    2025
+   ],
+   "bars": 154838,
+   "days": 1799,
+   "daysNoPre": 33,
+   "medianPreBars": 6
+  },
+  "MS": {
+   "years": [
+    2019,
+    2022
+   ],
+   "bars": 95199,
+   "days": 1047,
+   "daysNoPre": 13,
+   "medianPreBars": 12
+  },
+  "ABBV": {
+   "years": [
+    2019,
+    2026
+   ],
+   "bars": 172854,
+   "days": 1995,
+   "daysNoPre": 41,
+   "medianPreBars": 7
+  },
+  "BMY": {
+   "years": [
+    2020,
+    2024
+   ],
+   "bars": 114805,
+   "days": 1298,
+   "daysNoPre": 14,
+   "medianPreBars": 9
+  },
+  "BIIB": {
+   "years": [
+    2020,
+    2020
+   ],
+   "bars": 23868,
+   "days": 293,
+   "daysNoPre": 34,
+   "medianPreBars": 2
+  },
+  "NOW": {
+   "years": [
+    2020,
+    2026
+   ],
+   "bars": 154264,
+   "days": 1744,
+   "daysNoPre": 162,
+   "medianPreBars": 4
+  },
+  "TGT": {
+   "years": [
+    2020,
+    2022
+   ],
+   "bars": 69682,
+   "days": 796,
+   "daysNoPre": 9,
+   "medianPreBars": 8
+  },
+  "MMM": {
+   "years": [
+    2020,
+    2020
+   ],
+   "bars": 25847,
+   "days": 293,
+   "daysNoPre": 1,
+   "medianPreBars": 9
+  },
+  "HON": {
+   "years": [
+    2020,
+    2025
+   ],
+   "bars": 127287,
+   "days": 1548,
+   "daysNoPre": 112,
+   "medianPreBars": 3
+  },
+  "TSLA": {
+   "years": [
+    2021,
+    2026
+   ],
+   "bars": 211019,
+   "days": 1493,
+   "daysNoPre": 0,
+   "medianPreBars": 66
+  },
+  "AAL": {
+   "years": [
+    2021,
+    2021
+   ],
+   "bars": 38678,
+   "days": 294,
+   "daysNoPre": 0,
+   "medianPreBars": 55
+  },
+  "CCL": {
+   "years": [
+    2021,
+    2021
+   ],
+   "bars": 40294,
+   "days": 294,
+   "daysNoPre": 1,
+   "medianPreBars": 61
+  },
+  "UAL": {
+   "years": [
+    2021,
+    2021
+   ],
+   "bars": 33869,
+   "days": 294,
+   "daysNoPre": 0,
+   "medianPreBars": 36
+  },
+  "TMO": {
+   "years": [
+    2021,
+    2025
+   ],
+   "bars": 102757,
+   "days": 1297,
+   "daysNoPre": 558,
+   "medianPreBars": 1
+  },
+  "FDX": {
+   "years": [
+    2021,
+    2021
+   ],
+   "bars": 25894,
+   "days": 294,
+   "daysNoPre": 3,
+   "medianPreBars": 9
+  },
+  "MRNA": {
+   "years": [
+    2022,
+    2023
+   ],
+   "bars": 54033,
+   "days": 543,
+   "daysNoPre": 0,
+   "medianPreBars": 18
+  },
+  "F": {
+   "years": [
+    2022,
+    2023
+   ],
+   "bars": 65509,
+   "days": 543,
+   "daysNoPre": 0,
+   "medianPreBars": 42
+  },
+  "INTU": {
+   "years": [
+    2022,
+    2025
+   ],
+   "bars": 83517,
+   "days": 1045,
+   "daysNoPre": 245,
+   "medianPreBars": 1
+  },
+  "ACN": {
+   "years": [
+    2022,
+    2025
+   ],
+   "bars": 84006,
+   "days": 1045,
+   "daysNoPre": 289,
+   "medianPreBars": 1
+  },
+  "DHR": {
+   "years": [
+    2022,
+    2022
+   ],
+   "bars": 23539,
+   "days": 292,
+   "daysNoPre": 67,
+   "medianPreBars": 2
+  },
+  "LLY": {
+   "years": [
+    2022,
+    2026
+   ],
+   "bars": 114483,
+   "days": 1241,
+   "daysNoPre": 27,
+   "medianPreBars": 11
+  },
+  "META": {
+   "years": [
+    2023,
+    2026
+   ],
+   "bars": 126186,
+   "days": 989,
+   "daysNoPre": 0,
+   "medianPreBars": 49
+  },
+  "OXY": {
+   "years": [
+    2023,
+    2023
+   ],
+   "bars": 33796,
+   "days": 291,
+   "daysNoPre": 0,
+   "medianPreBars": 38
+  },
+  "ENPH": {
+   "years": [
+    2023,
+    2023
+   ],
+   "bars": 28254,
+   "days": 291,
+   "daysNoPre": 0,
+   "medianPreBars": 17
+  },
+  "TMUS": {
+   "years": [
+    2023,
+    2023
+   ],
+   "bars": 23731,
+   "days": 291,
+   "daysNoPre": 16,
+   "medianPreBars": 3
+  },
+  "COP": {
+   "years": [
+    2023,
+    2023
+   ],
+   "bars": 25095,
+   "days": 291,
+   "daysNoPre": 1,
+   "medianPreBars": 7
+  },
+  "UBER": {
+   "years": [
+    2024,
+    2026
+   ],
+   "bars": 85606,
+   "days": 738,
+   "daysNoPre": 0,
+   "medianPreBars": 37
+  },
+  "PANW": {
+   "years": [
+    2024,
+    2025
+   ],
+   "bars": 51173,
+   "days": 542,
+   "daysNoPre": 2,
+   "medianPreBars": 14
+  },
+  "NEE": {
+   "years": [
+    2024,
+    2024
+   ],
+   "bars": 26109,
+   "days": 292,
+   "daysNoPre": 0,
+   "medianPreBars": 10
+  },
+  "PLTR": {
+   "years": [
+    2025,
+    2026
+   ],
+   "bars": 69454,
+   "days": 486,
+   "daysNoPre": 0,
+   "medianPreBars": 66
+  },
+  "SMCI": {
+   "years": [
+    2025,
+    2025
+   ],
+   "bars": 40982,
+   "days": 290,
+   "daysNoPre": 0,
+   "medianPreBars": 65
+  },
+  "CRWD": {
+   "years": [
+    2025,
+    2026
+   ],
+   "bars": 52672,
+   "days": 486,
+   "daysNoPre": 0,
+   "medianPreBars": 27
+  },
+  "LIN": {
+   "years": [
+    2025,
+    2026
+   ],
+   "bars": 41515,
+   "days": 486,
+   "daysNoPre": 25,
+   "medianPreBars": 6
+  },
+  "DELL": {
+   "years": [
+    2025,
+    2025
+   ],
+   "bars": 31688,
+   "days": 290,
+   "daysNoPre": 0,
+   "medianPreBars": 31
+  },
+  "HOOD": {
+   "years": [
+    2026,
+    2026
+   ],
+   "bars": 32950,
+   "days": 237,
+   "daysNoPre": 0,
+   "medianPreBars": 63
+  },
+  "COIN": {
+   "years": [
+    2026,
+    2026
+   ],
+   "bars": 32811,
+   "days": 237,
+   "daysNoPre": 0,
+   "medianPreBars": 62
+  },
+  "APP": {
+   "years": [
+    2026,
+    2026
+   ],
+   "bars": 28855,
+   "days": 237,
+   "daysNoPre": 0,
+   "medianPreBars": 45
+  },
+  "SNDK": {
+   "years": [
+    2026,
+    2026
+   ],
+   "bars": 33437,
+   "days": 237,
+   "daysNoPre": 0,
+   "medianPreBars": 66
+  },
+  "GEV": {
+   "years": [
+    2026,
+    2026
+   ],
+   "bars": 26603,
+   "days": 237,
+   "daysNoPre": 0,
+   "medianPreBars": 34
+  },
+  "WDC": {
+   "years": [
+    2026,
+    2026
+   ],
+   "bars": 30633,
+   "days": 237,
+   "daysNoPre": 0,
+   "medianPreBars": 54
+  },
+  "KLAC": {
+   "years": [
+    2026,
+    2026
+   ],
+   "bars": 26040,
+   "days": 237,
+   "daysNoPre": 2,
+   "medianPreBars": 25
+  },
+  "CVNA": {
+   "years": [
+    2026,
+    2026
+   ],
+   "bars": 25063,
+   "days": 237,
+   "daysNoPre": 0,
+   "medianPreBars": 27
+  },
+  "SPY": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 317869,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 65
+  },
+  "QQQ": {
+   "years": [
+    2018,
+    2026
+   ],
+   "bars": 318464,
+   "days": 2247,
+   "daysNoPre": 0,
+   "medianPreBars": 66
+  }
+ },
+ "requests": 8042
+}
