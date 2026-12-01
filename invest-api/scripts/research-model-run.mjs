@@ -15,7 +15,7 @@ const log = (...a) => console.error(new Date().toISOString().slice(11, 19), ...a
 const months = rd('members.json'), fred = rd('fred.json') || {};
 const PX = {}, FACTS = {};
 const px = (s) => (s in PX ? PX[s] : (PX[s] = rd(join('px', s.replace('^', '_') + '.json'))));
-const facts = (s) => (s in FACTS ? FACTS[s] : (FACTS[s] = rd(join('facts', s + '.json'))));
+const facts = (s) => (s in FACTS ? FACTS[s] : (FACTS[s] = rd(join('facts2', s + '.json'))));
 // מגזר (לבחירת QQQ כמדד ייחוס טכני) — מיפוי ה-GICS הקבוע של מחקר ההיפוך
 const SECTOR_NAME = { XLK: 'Technology', XLC: 'Communication Services', XLY: 'Consumer Cyclical', XLF: 'Financial Services', XLV: 'Healthcare', XLI: 'Industrials', XLE: 'Energy', XLP: 'Consumer Defensive', XLB: 'Basic Materials', XLU: 'Utilities', XLRE: 'Real Estate' };
 const sectorOf = (s) => SECTOR_NAME[O.sectorOf(s)] || null;

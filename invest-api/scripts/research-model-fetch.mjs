@@ -10,7 +10,8 @@ import { MACRO_SERIES } from '../engine/universe.js';
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const DATA = arg('--data'), AUDIT = 'invest/docs/research/model-history/results';
 const FIRST = '2009-12-01', LAST = '2024-12-31', P1 = Date.UTC(2003, 0, 1) / 1000, P2 = Date.UTC(2025, 0, 1) / 1000;
-const UA_SEC = { 'User-Agent': 'bikur-invest research (github.com/meirco199-prog/bikur) contact via GitHub', Accept: 'application/json' };
+// אותו User-Agent שהניתוח הלילי משתמש בו (invest-api/config.json → EDGAR_UA); SEC חוסמת UA בלי פרטי קשר
+const CFG = JSON.parse(readFileSync('invest-api/config.json', 'utf8')), UA_SEC = { 'User-Agent': process.env.EDGAR_UA || CFG.EDGAR_UA || 'bikur-invest research' };
 const UA_Y = { 'User-Agent': 'Mozilla/5.0 (compatible; bikur-research/1.0)', Accept: 'application/json' };
 const log = (...a) => console.error(new Date().toISOString().slice(11, 19), ...a), sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let nReq = 0;
@@ -44,8 +45,8 @@ async function yahoo(sym){
 }
 
 async function main(){
-  for (const d of ['px', 'facts']) mkdirSync(join(DATA, d), { recursive: true }); mkdirSync(AUDIT, { recursive: true });
-  if (existsSync(join(DATA, 'complete.flag'))){ log('במטמון'); return; }
+  for (const d of ['px', 'facts2']) mkdirSync(join(DATA, d), { recursive: true }); mkdirSync(AUDIT, { recursive: true });
+  if (existsSync(join(DATA, 'complete2.flag'))){ log('במטמון'); return; }   // v2: הריצה הראשונה נכשלה ב-CIK (403 מ-SEC) — הדוחות מורדים מחדש ל-facts2
   const audit = { protocol: 'model-history v1.0', fetchedAt: new Date().toISOString(), last: LAST };
   // 1. הרכב לפי חודש: ההרכב שבתוקף ביום האחרון של כל חודש 2009-12..2024-12
   let months = existsSync(join(DATA, 'members.json')) ? JSON.parse(readFileSync(join(DATA, 'members.json'), 'utf8')) : null;
@@ -76,9 +77,10 @@ async function main(){
   // 5. EDGAR
   const tick = await get('https://www.sec.gov/files/company_tickers.json', UA_SEC); const CIK = {};
   for (const v of Object.values(tick || {})) CIK[String(v.ticker).toUpperCase().replace('.', '-')] = String(v.cik_str).padStart(10, '0');
+  if (Object.keys(CIK).length < 5000) throw new Error(`רשימת ה-CIK של SEC לא נטענה (${Object.keys(CIK).length} רשומות) — עוצרים במקום להמשיך בלי דוחות`);
   const noCik = [], noFacts = [];
   for (const s of syms){
-    const f = join(DATA, 'facts', s + '.json'); if (existsSync(f)) continue;
+    const f = join(DATA, 'facts2', s + '.json'); if (existsSync(f)) continue;
     const c = CIK[s]; if (!c){ noCik.push(s); writeFileSync(f, 'null'); continue; }
     const j = await get(`https://data.sec.gov/api/xbrl/companyfacts/CIK${c}.json`, UA_SEC); await sleep(130);
     const n = j ? normalizeCompanyFacts(j) : null;
@@ -87,7 +89,8 @@ async function main(){
   }
   Object.assign(audit, { pricesMissing: pxMissing.length, pricesMissingList: pxMissing.slice(0, 400), noCik: noCik.length, noFacts: noFacts.length, requests: nReq });
   writeFileSync(join(AUDIT, 'data-audit.json'), JSON.stringify(audit, null, 1));
-  writeFileSync(join(DATA, 'complete.flag'), new Date().toISOString());
+  writeFileSync(join(DATA, 'complete2.flag'), new Date().toISOString());
+  if (noFacts.length + noCik.length > 0.6 * syms.length) throw new Error(`רוב החברות בלי דוחות (${noCik.length} בלי CIK, ${noFacts.length} בלי עובדות) — עוצרים`);
   log('סיום', JSON.stringify({ members: syms.length, pxMissing: pxMissing.length, noCik: noCik.length, noFacts: noFacts.length }));
 }
 main().catch((e) => { console.error(e); process.exit(1); });
