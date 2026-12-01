@@ -1,0 +1,35 @@
+# זמני, בענף research/daytrading בלבד — יוסר בסוף. בדיקה היסטורית של מודל A (invest/docs/research/model-history/PROTOCOL_v1.0.md). קריאה בלבד, אין פקודות.
+# נתוני Yahoo/EDGAR/FRED נשמרים רק במטמון הפרטי של Actions. פקודה (.github/model-history/command): run1
+name: research-model-tmp
+on:
+  push:
+    branches: [research/daytrading]
+    paths: ['.github/model-history/command']
+permissions: { contents: write }
+concurrency: { group: research-model, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: node --test invest-api/tests/research-opening-reversal2.test.mjs
+      - uses: actions/cache/restore@v4
+        with: { path: ~/mhdata, key: 'mh-data-v1-${{ github.run_id }}', restore-keys: mh-data-v1- }
+      - name: fetch (skips what is cached)
+        env: { GITHUB_TOKEN: '${{ github.token }}' }
+        run: node --max-old-space-size=6000 invest-api/scripts/research-model-fetch.mjs --data ~/mhdata
+      - uses: actions/cache/save@v4
+        if: always()
+        with: { path: ~/mhdata, key: 'mh-data-v1-${{ github.run_id }}' }
+      - name: run
+        run: node --max-old-space-size=6500 invest-api/scripts/research-model-run.mjs --data ~/mhdata
+      - name: commit aggregated results only
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add invest/docs/research/model-history
+          git commit -m "ops: בדיקה היסטורית של מודל A — הרצה 1 (ריצה ${GITHUB_RUN_ID})" || exit 0
+          for i in 1 2 3; do git pull --rebase origin research/daytrading && git push origin HEAD:research/daytrading && break; sleep 5; done
