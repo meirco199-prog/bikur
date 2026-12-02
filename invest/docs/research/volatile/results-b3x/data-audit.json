@@ -1,0 +1,18 @@
+{
+ "protocol": "B3X v1.0",
+ "days": 176,
+ "stockDays": 2640,
+ "auctionMissing": 20,
+ "auctionFallback": 61,
+ "quoteMissing": {
+  "q0930_05": 33,
+  "q0930_30": 35,
+  "q0931": 39,
+  "q0932": 41,
+  "q1000": 15
+ },
+ "exitMissing": 0,
+ "fred_VIXCLS": 1919,
+ "fred_DTB3": 1874,
+ "requests": 3589
+}
