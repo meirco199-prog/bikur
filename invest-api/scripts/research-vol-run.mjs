@@ -9,7 +9,7 @@ import { COST, dailyPnl, seriesStats, tradeStats, holm } from '../engine/volatil
 import { UNIVERSE } from '../engine/volatile.js';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const DATA = arg('--data'), OUT = 'invest/docs/research/volatile/results', LAST_KEY = 20261130, P1_END = 20241231;
+let DATA = arg('--data'); const OUT = 'invest/docs/research/volatile/results', LAST_KEY = 20261130, P1_END = 20241231;
 const log = (...a) => console.error(new Date().toISOString().slice(11, 19), ...a);
 const rd = (...p) => JSON.parse(readFileSync(join(DATA, ...p), 'utf8'));
 
@@ -24,8 +24,9 @@ function loadMinute(s){
   return byDay;
 }
 
-async function main(){
-  mkdirSync(OUT, { recursive: true });
+// בונה את ההקשר ואת כל העסקאות (גם לביקורת המנוע ולמחקר ההמשך של B3)
+export async function build(dataDir = DATA){
+  DATA = dataDir;
   const months = rd('universe.json'), splits = rd('splits.json');
   const splitDays = new Set(splits.map((x) => `${x.s}:${x.ex.replace(/-/g, '')}`));
   const ymOf = (k) => `${Math.floor(k / 10000)}-${String(Math.floor(k / 100) % 100).padStart(2, '0')}`;
@@ -82,6 +83,12 @@ async function main(){
     }
     if (++done % 25 === 0) log('intraday', done, '/', Object.keys(stock).length);
   }
+  return { ctx, trades, cal };
+}
+
+async function main(){
+  mkdirSync(OUT, { recursive: true });
+  const { ctx, trades, cal } = await build();
   // ---- סיכום: תקופה ראשית 2020–2024 (קריטריון נעול, v1.0) ומבחן 2025-01..2026-11 (v1.1) ----
   const P1 = (x) => x.filter(([k]) => k <= P1_END), P2 = (x) => x.filter(([k]) => k > P1_END);
   const rows = [];
@@ -180,4 +187,4 @@ function report(rows, bench){
   return L.join('\n') + '\n';
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+if (process.argv[1] && process.argv[1].endsWith('research-vol-run.mjs')) main().catch((e) => { console.error(e); process.exit(1); });
