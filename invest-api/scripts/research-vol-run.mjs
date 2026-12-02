@@ -106,9 +106,33 @@ async function main(){
     const e = r.st2[COST.DECIDE];
     r.test = e.annPct > 0 && r.st2[20].annPct > 0 && e.sharpe > bench.p2.QQQ.sharpe;   // v1.1: מחזיקה במבחן
   }
+  writeFileSync(join(OUT, 'diag-b3.md'), diagB3(ctx, trades));
   writeFileSync(join(OUT, 'run1.json'), JSON.stringify({ protocol: 'volatile v1.1', rows, bench }, null, 1));
   writeFileSync(join(OUT, 'run1.md'), report(rows, bench));
   console.log(report(rows, bench).slice(0, 6000));
+}
+
+// אבחון (לא חלק מהקריטריון, נוסף אחרי ההרצה הראשונה — הסבר בלבד): האם הרווח של B ו-B3 הוא תנועת השוק באותו חלון (09:30→10:00)?
+function diagB3(ctx, trades){
+  const win = (sym, k) => { const d = ctx.mkt[sym].minute?.get(k); if (!d) return null; let o = null, x = null; for (let i = 0; i < d.t.length; i++){ if (o == null && d.t[i] >= 570) o = d.o[i]; if (x == null && d.t[i] >= 600){ x = d.o[i]; break; } } return o > 0 && x > 0 ? x / o - 1 : null; };
+  const f = (x, d = 1) => (x == null || !Number.isFinite(x) ? '—' : x.toFixed(d));
+  const L = ['# אבחון B ו-B3 — האם זו תנועת השוק? (לא חלק מהקריטריון; הסבר בלבד)', '', 'לכל עסקה: תשואת המניה 09:30→10:00 מול QQQ ו-SPY באותו חלון ובאותו יום. β = שיפוע רגרסיה על העסקאות. עודף = ממוצע המניה − β × ממוצע QQQ.', '',
+    '| כלל | N | תקופה | עסקאות | ימים | מניה נ"ב | QQQ נ"ב | SPY נ"ב | β מול QQQ | עודף נ"ב | t של העודף | 5 הימים הטובים — חלק מהרווח | QQQ לבד בימים האלה, נ"ב ליום |', '|---|---|---|---|---|---|---|---|---|---|---|---|---|'];
+  for (const fam of ['or_B', 'or_B3']) for (const N of UNIVERSE.SUBS) for (const [lab, lo, hi] of [['2020–2024', 0, 20241231], ['2025–26', 20250101, 99999999]]){
+    const T = (trades[`${fam}|${N}`] || []).filter((t) => t.key >= lo && t.key <= hi).map((t) => ({ k: t.key, r: t.ret, q: win('QQQ', t.key), s: win('SPY', t.key) })).filter((t) => t.q != null && t.s != null);
+    const n = T.length; if (n < 5){ L.push(`| ${fam} | ${N} | ${lab} | ${n} | | | | | | | | | |`); continue; }
+    const m = (a) => a.reduce((x, y) => x + y, 0) / a.length, mr = m(T.map((t) => t.r)), mq = m(T.map((t) => t.q)), ms = m(T.map((t) => t.s));
+    let cov = 0, vq = 0; for (const t of T){ cov += (t.r - mr) * (t.q - mq); vq += (t.q - mq) ** 2; } const beta = vq > 0 ? cov / vq : 0;
+    const ex = T.map((t) => t.r - beta * t.q), me = m(ex), sde = Math.sqrt(ex.reduce((a, x) => a + (x - me) ** 2, 0) / (n - 1));
+    // t לפי ימים (עסקאות באותו יום תלויות)
+    const byDay = new Map(); for (let i = 0; i < n; i++) byDay.set(T[i].k, [...(byDay.get(T[i].k) || []), ex[i]]);
+    const dm = [...byDay.values()].map(m), mdm = m(dm), sdd = Math.sqrt(dm.reduce((a, x) => a + (x - mdm) ** 2, 0) / Math.max(1, dm.length - 1)), tD = sdd > 0 ? mdm / (sdd / Math.sqrt(dm.length)) : 0;
+    const dayPnl = new Map(); for (const t of T) dayPnl.set(t.k, (dayPnl.get(t.k) || 0) + t.r);
+    const pos = [...dayPnl.values()].sort((a, b) => b - a), tot = pos.reduce((a, b) => a + b, 0), top5 = pos.slice(0, 5).reduce((a, b) => a + b, 0);
+    const qDays = m([...dayPnl.keys()].map((k) => win('QQQ', k)));
+    L.push(`| ${fam} | ${N} | ${lab} | ${n} | ${dayPnl.size} | ${f(mr * 1e4)} | ${f(mq * 1e4)} | ${f(ms * 1e4)} | ${f(beta, 2)} | ${f(me * 1e4)} | ${f(tD, 2)} | ${f(tot > 0 ? top5 / tot * 100 : NaN, 0)}% | ${f(qDays * 1e4)} |`);
+  }
+  return L.join('\n') + '\n';
 }
 
 function benchmarks({ cal, months, stock, mkt, ymOf }, P1, P2){
