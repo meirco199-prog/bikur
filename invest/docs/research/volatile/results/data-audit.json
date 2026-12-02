@@ -1,0 +1,2051 @@
+{
+ "protocol": "volatile v1.1",
+ "fetchedAt": "2026-12-02T20:30:02.129Z",
+ "last": "2026-11-30",
+ "source": "Alpaca SIP",
+ "assets": {
+  "total": 33604,
+  "nasdaq": 6948,
+  "candidates": 2941,
+  "inactive": 521
+ },
+ "withDaily": 2831,
+ "universe": {
+  "2020-01": {
+   "asOf": 20191231,
+   "pool": 163,
+   "top": "BOLD:15.8% ARQL:15.6% AXSM:12.3% SRPT:6.6% APA:5.3% ARWR:4.4% OLLI:4.4% PTON:4.3% TTD:4.2% ZM:3.5% DDOG:3.1% AMRN:3.1% CRWD:3.1% TNDM:3.0% ENPH:2.9%"
+  },
+  "2020-02": {
+   "asOf": 20200131,
+   "pool": 154,
+   "top": "BYND:7.2% APA:5.6% WW:4.9% SEDG:4.2% ENPH:4.1% ARWR:4.0% TSLA:3.6% FIVE:3.5% XLNX:3.2% AMRN:3.2% ZS:3.0% MRVL:3.0% AAL:2.9% PTON:2.8% WYNN:2.8%"
+  },
+  "2020-03": {
+   "asOf": 20200228,
+   "pool": 167,
+   "top": "CODX:23.4% STMP:11.9% MRNA:9.1% ENPH:8.9% TSLA:8.2% NTNX:7.8% DPZ:5.4% SEDG:5.3% ETFC:5.1% BYND:5.0% TTD:4.9% PENN:4.8% GH:4.7% ZS:4.7% FSLR:4.6%"
+  },
+  "2020-04": {
+   "asOf": 20200331,
+   "pool": 181,
+   "top": "INO:25.0% PENN:23.0% TLRY:21.7% CZR:21.3% CODX:20.5% NBL:17.9% FANG:17.1% UAL:14.3% NVAX:13.0% AAL:12.9% ON:12.4% WYNN:12.0% JBLU:11.6% FIVE:11.6% LYFT:11.5%"
+  },
+  "2020-05": {
+   "asOf": 20200430,
+   "pool": 160,
+   "top": "IMMU:17.5% CODX:11.6% CZR:11.4% PENN:8.8% UAL:8.7% CACC:7.9% NVAX:7.8% INO:7.8% APA:7.5% AAL:7.4% FANG:7.4% ENPH:7.3% Z:7.2% WYNN:7.1% AMRN:7.0%"
+  },
+  "2020-06": {
+   "asOf": 20200529,
+   "pool": 180,
+   "top": "MGNX:27.9% PTLA:18.2% NVAX:14.0% MYOK:11.6% CODX:11.1% CAR:10.6% FSLY:8.8% MRNA:8.8% QDEL:7.9% UAL:7.7% CZR:7.5% INO:7.4% PENN:7.4% FSCT:7.2% BYND:6.6%"
+  },
+  "2020-07": {
+   "asOf": 20200630,
+   "pool": 196,
+   "top": "UONE:51.2% EXE:37.3% INO:11.7% WKHS:11.3% AAL:10.8% PLAY:10.1% UAL:9.2% PLUG:8.7% ENPH:8.3% CAR:8.2% JBLU:7.7% CAKE:7.6% APA:7.6% CZR:7.3% PENN:6.9%"
+  },
+  "2020-08": {
+   "asOf": 20200731,
+   "pool": 164,
+   "top": "EQ:49.8% BLNK:15.0% ALT:12.7% NGHC:11.1% EHTH:8.5% NXH:8.2% NVAX:7.8% OPK:7.2% MRNA:6.9% BNTX:6.9% INO:6.7% RUN:6.1% LVGO:5.9% PENN:5.9% WKHS:5.8%"
+  },
+  "2020-09": {
+   "asOf": 20200831,
+   "pool": 171,
+   "top": "MCRB:35.0% GRWG:12.5% MNTA:12.2% GRPN:11.2% LAB:10.5% BMRN:9.6% NXH:8.3% NVAX:8.2% IRTC:8.0% INO:7.6% FSLY:7.4% QDEL:7.3% WKHS:6.9% APPS:6.9% PLUG:6.1%"
+  },
+  "2020-10": {
+   "asOf": 20200930,
+   "pool": 183,
+   "top": "FLNA:20.2% QS:15.4% IMMU:15.1% INO:12.9% CORT:10.9% GOGO:10.9% ZM:9.2% PLAY:8.8% WKHS:8.8% ARWR:8.5% TSLA:7.9% NXH:7.2% CMRC:7.1% PENN:6.0% NVAX:6.0%"
+  },
+  "2020-11": {
+   "asOf": 20201030,
+   "pool": 156,
+   "top": "SRRK:19.6% MYOK:9.9% FSLY:8.9% ALGN:6.8% WKHS:5.7% IPHI:5.6% VRTX:5.4% CMRC:5.2% NXH:5.2% BNTX:4.8% PLUG:4.8% NVAX:4.8% ENPH:4.7% SEDG:4.7% APPS:4.6%"
+  },
+  "2020-12": {
+   "asOf": 20201130,
+   "pool": 193,
+   "top": "FPRX:27.2% FABC:13.8% BLNK:13.5% RIOT:12.9% QS:12.9% FCEL:12.4% TLRY:11.4% BIIB:11.3% APPN:11.0% INO:10.4% UPWK:8.8% SABR:8.5% QDEL:8.4% PLTR:8.2% FANG:7.6%"
+  },
+  "2021-01": {
+   "asOf": 20201231,
+   "pool": 205,
+   "top": "GLSI:53.8% CRIS:34.1% SLS:31.4% ARCT:20.0% MVIS:16.0% ARVN:15.5% QS:14.8% VERU:13.7% MARA:12.8% EDIT:10.1% BLNK:9.6% RIOT:9.5% FCEL:9.4% SFIX:8.5% TGTX:8.4%"
+  },
+  "2021-02": {
+   "asOf": 20210129,
+   "pool": 234,
+   "top": "KOSS:42.7% ACRS:25.6% BNGO:25.2% GEVO:16.1% SRPT:16.1% VIR:15.6% EH:13.6% QS:12.8% MARA:12.2% SOFI:11.7% NVAX:11.4% RIOT:10.4% PLUG:10.0% BLNK:9.6% IRTC:9.5%"
+  },
+  "2021-03": {
+   "asOf": 20210226,
+   "pool": 252,
+   "top": "OCGN:31.0% EH:27.4% KOSS:26.2% FLNA:26.0% TLRY:22.0% NAGE:16.9% WKHS:16.5% LCID:16.5% RIOT:15.5% VERU:14.8% MARA:13.4% MVIS:13.4% NVAX:12.9% MSTR:12.5% AVXL:12.4%"
+  },
+  "2021-04": {
+   "asOf": 20210331,
+   "pool": 254,
+   "top": "VANI:37.0% DLPN:28.4% SLE:19.8% KOSS:19.1% UPST:18.2% ACAD:13.9% VUZI:13.4% MVIS:13.3% ZKIN:13.1% FPRX:12.8% VIR:11.8% RIOT:9.9% GEVO:9.7% MARA:9.6% EH:9.6%"
+  },
+  "2021-05": {
+   "asOf": 20210430,
+   "pool": 203,
+   "top": "ERNA:22.1% MVIS:15.3% PLBY:11.3% OCGN:10.2% MARA:8.3% RIOT:8.1% CLOV:8.0% BNGO:7.0% INO:6.9% VUZI:6.6% MSTR:6.6% UPST:6.5% PFPT:6.0% QS:5.8% NVAX:5.7%"
+  },
+  "2021-06": {
+   "asOf": 20210528,
+   "pool": 221,
+   "top": "LEDS:21.5% ERNA:18.8% ARRY:13.9% IOVA:11.7% PPLI:10.6% OCGN:10.2% UPST:9.0% RIOT:8.2% FSLY:8.1% MARA:7.9% TTD:7.6% MVIS:7.5% PLBY:7.0% PLUG:6.8% NVAX:6.7%"
+  },
+  "2021-07": {
+   "asOf": 20210630,
+   "pool": 236,
+   "top": "CLOV:17.5% UONE:15.9% ATOS:12.2% LEDS:12.1% AVXL:11.1% CNST:11.0% OCGN:9.7% NTLA:9.7% WKHS:8.9% CLNE:8.4% BIIB:7.6% EH:6.8% FLNA:6.6% MSTR:6.2% WEN:6.1%"
+  },
+  "2021-08": {
+   "asOf": 20210730,
+   "pool": 193,
+   "top": "NRXP:19.7% BLIN:18.1% FLNA:13.8% ALEC:12.4% STMP:10.8% CYTK:8.0% MSTR:6.6% TLRY:6.3% RIOT:6.1% UPWK:5.9% GDS:5.8% MARA:5.8% NVAX:5.2% CLOV:4.9% LCID:4.8%"
+  },
+  "2021-09": {
+   "asOf": 20210831,
+   "pool": 193,
+   "top": "ZSTK:18.8% FULC:17.7% SPRT:14.2% HOOD:13.7% FLNA:11.8% AFRM:8.8% NVAX:8.3% BNTX:7.7% MRNA:7.0% FATE:6.9% UPST:6.7% OPEN:6.2% CAR:5.4% EDIT:5.2% MARA:5.2%"
+  },
+  "2021-10": {
+   "asOf": 20210930,
+   "pool": 217,
+   "top": "ATER:20.3% OPAD:15.9% IPM:14.6% LIFE:13.7% ATYR:13.7% KDMN:11.9% INDP:11.7% RKLB:10.3% GEVO:8.9% MYSE:8.8% AFRM:8.8% HUT:8.1% FLNA:7.1% KPLT:6.8% EDIT:6.4%"
+  },
+  "2021-11": {
+   "asOf": 20211029,
+   "pool": 193,
+   "top": "DJT:37.6% AVIR:24.1% JSPR:19.5% MYSE:15.0% PTGX:14.9% OCGN:7.2% HAPN:7.0% LCID:6.8% HUT:6.6% MQ:5.9% FCEL:5.9% AFRM:5.7% ENPH:5.6% NVAX:5.3% QS:5.3%"
+  },
+  "2021-12": {
+   "asOf": 20211130,
+   "pool": 228,
+   "top": "LGVN:38.5% PPSI:28.7% APVO:25.3% ISPC:21.4% BFRI:19.4% CAR:17.8% SEV:15.1% FLNA:13.6% DRNA:12.8% PTON:10.5% MARA:10.4% EVGO:10.0% OCGN:8.9% LCID:8.3% BLNK:8.3%"
+  },
+  "2022-01": {
+   "asOf": 20211231,
+   "pool": 209,
+   "top": "IVVD:39.9% TULP:33.6% BBIO:29.0% BFRI:17.6% ARNA:13.2% DOCU:12.7% NVAX:9.1% DJT:8.2% SFIX:7.1% MARA:7.0% RUM:6.8% FLNA:6.7% CCMP:6.6% VIR:6.6% UPST:6.4%"
+  },
+  "2022-02": {
+   "asOf": 20220131,
+   "pool": 208,
+   "top": "ZGNX:11.4% DJT:8.7% PTON:8.6% ZNGA:7.8% NVAX:7.3% LCID:6.4% RIOT:6.4% NFLX:6.3% TER:6.3% AFRM:6.3% SOFI:6.2% MARA:6.2% UPST:6.0% MSTR:6.0% RIVN:6.0%"
+  },
+  "2022-03": {
+   "asOf": 20220228,
+   "pool": 222,
+   "top": "KSCP:28.7% AFRM:10.6% UPST:10.4% FSLY:10.3% OPEN:9.0% NXH:8.3% PTON:8.1% DKNG:7.9% MARA:7.7% GT:7.5% RUN:7.3% NVAX:7.2% META:7.2% DASH:7.0% PYPL:7.0%"
+  },
+  "2022-04": {
+   "asOf": 20220331,
+   "pool": 212,
+   "top": "GDS:14.2% NTRA:11.6% GTLB:10.4% BMBL:10.3% BIDU:8.9% AFRM:8.6% UPST:8.1% MQ:7.7% DASH:7.6% MDB:7.6% TLRY:7.5% OPEN:7.4% HOOD:7.3% APPS:7.1% DOCU:7.1%"
+  },
+  "2022-05": {
+   "asOf": 20220429,
+   "pool": 195,
+   "top": "VERU:26.0% NKTX:20.4% LGVN:18.5% ATER:14.0% NFLX:9.6% DJT:8.7% OPEN:5.8% SAIL:5.7% PLUG:5.5% CAR:5.3% UPST:5.3% TEAM:5.1% NVAX:5.1% META:4.8% BYND:4.8%"
+  },
+  "2022-06": {
+   "asOf": 20220531,
+   "pool": 203,
+   "top": "RDBX:21.5% UPST:21.5% SIGA:13.7% AFRM:13.4% MSTR:12.7% COIN:11.8% VERU:11.3% LYFT:9.9% NVAX:9.8% APP:9.5% BYND:9.0% RIVN:8.8% MARA:8.5% PLUG:8.3% OPEN:8.2%"
+  },
+  "2022-07": {
+   "asOf": 20220630,
+   "pool": 185,
+   "top": "TPTX:17.1% RDBX:16.4% NVAX:8.9% MSTR:8.8% GTLB:8.2% COIN:8.1% DOCU:7.9% AFRM:7.8% APPS:7.6% DKNG:7.4% UPST:7.1% MDB:6.9% RUN:6.5% DDOG:6.1% APP:6.0%"
+  },
+  "2022-08": {
+   "asOf": 20220729,
+   "pool": 174,
+   "top": "PLRX:21.6% MARA:11.8% SIGA:11.5% NVAX:9.5% COIN:9.0% AFRM:8.2% RIOT:7.8% MSTR:7.7% PTON:7.5% PLUG:7.1% UPST:7.0% RUN:6.8% VERU:6.3% DKNG:5.9% WING:5.4%"
+  },
+  "2022-09": {
+   "asOf": 20220831,
+   "pool": 182,
+   "top": "NERV:22.5% VERU:10.8% ALNY:9.2% ENVX:9.0% PTON:8.7% AXSM:8.6% NVAX:8.4% UPST:8.1% AFRM:8.1% TTD:7.5% FLNA:7.4% COIN:7.4% SOFI:7.1% ARRY:7.0% MARA:7.0%"
+  },
+  "2022-10": {
+   "asOf": 20220930,
+   "pool": 182,
+   "top": "FLNA:11.0% OKTA:9.5% BIIB:7.7% MDB:7.4% PTON:6.6% GTLB:6.4% MARA:6.4% NVAX:5.7% ZS:5.7% LYFT:5.6% MSTR:5.5% COIN:5.5% AFRM:4.8% CAR:4.8% RUN:4.8%"
+  },
+  "2022-11": {
+   "asOf": 20221031,
+   "pool": 182,
+   "top": "MARA:7.7% MEDP:7.3% FIVN:7.2% PTON:6.9% META:6.8% NVAX:6.3% AFRM:6.1% COIN:6.0% RIVN:5.6% ALGN:5.6% UPST:5.5% MSTR:5.2% DKNG:5.2% WING:5.2% WYNN:5.1%"
+  },
+  "2022-12": {
+   "asOf": 20221130,
+   "pool": 184,
+   "top": "DJT:13.9% AFRM:9.5% TEAM:9.3% GTM:9.2% DKNG:9.1% AXSM:8.4% MSTR:8.4% HOOD:7.9% LYFT:7.3% COIN:7.3% ENTG:7.3% UPST:7.2% RUN:7.1% MDB:6.3% RIVN:6.2%"
+  },
+  "2023-01": {
+   "asOf": 20221230,
+   "pool": 174,
+   "top": "MDGL:29.0% NVAX:10.1% SHLS:6.3% MDB:6.0% MRNA:5.9% OKTA:5.9% GTLB:5.3% PTON:5.3% DOCU:5.1% AFRM:4.9% COIN:4.8% TSLA:4.7% CHTR:4.5% TEAM:4.3% ZS:4.1%"
+  },
+  "2023-02": {
+   "asOf": 20230131,
+   "pool": 175,
+   "top": "MARA:11.4% LCID:9.6% COIN:7.7% RIOT:7.2% AFRM:7.1% UPST:5.6% TSLA:5.5% RIVN:5.2% MSTR:5.1% PLUG:4.9% RUN:4.9% PTON:4.7% SMCI:4.5% MDB:4.3% RGEN:4.1%"
+  },
+  "2023-03": {
+   "asOf": 20230228,
+   "pool": 191,
+   "top": "LYFT:10.5% COIN:8.7% UPST:8.7% AFRM:8.7% MARA:8.1% FSLY:7.8% TTD:7.4% RIOT:6.7% PLTR:6.4% GTLB:6.2% PTON:6.1% ALGN:6.0% MSTR:5.3% LCID:5.3% META:5.1%"
+  },
+  "2023-04": {
+   "asOf": 20230331,
+   "pool": 192,
+   "top": "VKTX:13.2% BBIO:11.3% FCNCA:10.3% MARA:8.8% RIOT:8.7% ZION:8.0% MSTR:7.1% GTLB:7.0% COIN:6.9% DOCU:6.6% EWBC:6.3% AFRM:6.1% RUN:5.4% RIVN:5.4% PTON:5.0%"
+  },
+  "2023-05": {
+   "asOf": 20230428,
+   "pool": 173,
+   "top": "CXAI:41.2% ASND:9.0% MARA:7.2% ENPH:7.1% RIOT:6.9% MBLY:4.9% SAIA:4.8% LCID:4.7% CROX:4.7% RUN:4.4% SMCI:4.3% MSTR:4.2% VKTX:4.2% AFRM:4.1% PLUG:4.1%"
+  },
+  "2023-06": {
+   "asOf": 20230531,
+   "pool": 181,
+   "top": "UPST:11.2% SMCI:7.2% RIOT:7.0% ZION:7.0% MRVL:6.9% SRPT:6.8% MARA:6.6% AFRM:6.2% PLTR:6.0% RUN:5.8% PLUG:5.7% SOFI:5.6% FSLR:5.6% COIN:5.6% LYFT:5.5%"
+  },
+  "2023-07": {
+   "asOf": 20230630,
+   "pool": 183,
+   "top": "GTLB:6.9% ENVX:6.8% UPST:6.5% MARA:6.3% LCID:5.8% MDB:5.7% AFRM:5.2% COIN:5.2% OKTA:4.6% PLUG:4.5% RIOT:4.5% SOFI:4.4% MDGL:4.4% MSTR:4.3% RIVN:4.3%"
+  },
+  "2023-08": {
+   "asOf": 20230731,
+   "pool": 175,
+   "top": "RXRX:14.1% BBIO:12.5% SIRI:10.1% COIN:6.6% UPST:6.4% QS:6.0% RIOT:5.8% AFRM:5.7% RIVN:5.2% MARA:5.2% LCID:5.2% SOFI:5.0% CROX:4.6% RUN:4.6% PLUG:4.1%"
+  },
+  "2023-09": {
+   "asOf": 20230831,
+   "pool": 164,
+   "top": "UPST:10.4% MARA:7.6% SMCI:7.2% FTNT:6.6% AFRM:6.5% RIOT:5.8% ARRY:5.7% APP:5.5% PLTR:4.8% DDOG:4.6% PLUG:4.6% CELH:4.5% LYFT:4.5% EXPE:4.4% RUN:4.3%"
+  },
+  "2023-10": {
+   "asOf": 20230929,
+   "pool": 178,
+   "top": "CART:21.0% IMVT:15.2% NXST:4.3% MARA:4.0% RUN:3.7% RIOT:3.6% AFRM:3.4% SMCI:3.4% PLTR:3.4% LYFT:3.3% OKTA:3.2% TSLA:3.2% MRNA:3.0% PTEN:2.9% DXCM:2.9%"
+  },
+  "2023-11": {
+   "asOf": 20231031,
+   "pool": 168,
+   "top": "RVMD:12.0% SRPT:10.5% SEDG:7.7% RIVN:7.0% MARA:6.4% ALGN:6.3% RUN:6.1% AFRM:5.8% ON:5.8% RIOT:5.7% ENPH:5.5% PLUG:5.1% RGEN:5.0% SNY:4.8% LSCC:4.8%"
+  },
+  "2023-12": {
+   "asOf": 20231130,
+   "pool": 174,
+   "top": "UPST:9.3% AFRM:6.7% RUN:5.7% ARRY:5.7% DDOG:5.7% MARA:5.4% PLTR:5.0% RIOT:5.0% PCTY:4.9% TTD:4.9% DUOL:4.8% MTCH:4.5% EXPE:4.4% RIVN:4.3% SMCI:4.2%"
+  },
+  "2024-01": {
+   "asOf": 20231229,
+   "pool": 189,
+   "top": "CCCC:25.1% CYTK:13.9% ALT:11.3% HUT:10.6% CLSK:9.6% MARA:8.6% LNTH:7.8% RUN:7.1% UPST:7.1% RIOT:6.1% AFRM:5.6% SEDG:5.0% COIN:4.5% RIVN:4.4% ENPH:4.3%"
+  },
+  "2024-02": {
+   "asOf": 20240131,
+   "pool": 186,
+   "top": "RVSN:30.0% DJT:16.6% QS:9.1% SMCI:7.1% MARA:6.9% MBLY:6.4% SOFI:6.3% CYTK:6.0% RIOT:5.8% TGTX:5.7% UPST:5.3% JBLU:5.3% CLSK:5.3% PTON:5.1% CROX:4.8%"
+  },
+  "2024-03": {
+   "asOf": 20240229,
+   "pool": 212,
+   "top": "BMR:38.6% VKTX:18.4% LUNR:17.5% SOUN:14.8% CLSK:10.7% SMCI:10.2% MARA:10.0% IOVA:9.3% FSLY:9.0% RXRX:8.9% LYFT:8.3% PANW:8.0% RIOT:7.9% RIVN:7.8% DJT:7.0%"
+  },
+  "2024-04": {
+   "asOf": 20240328,
+   "pool": 200,
+   "top": "DJT:11.3% MSTR:11.2% SOUN:10.6% CLSK:9.7% VKTX:9.3% MARA:7.7% AVAV:6.4% SMCI:6.1% CELH:5.7% GTLB:5.7% RUN:5.7% RIOT:5.5% COIN:5.4% DUOL:5.3% MDGL:4.9%"
+  },
+  "2024-05": {
+   "asOf": 20240430,
+   "pool": 182,
+   "top": "CADL:31.1% DJT:10.9% SMCI:7.2% MSTR:6.9% RIOT:6.7% MARA:5.7% CLSK:5.7% SAIA:5.6% ALAB:5.4% TSLA:5.2% COIN:5.0% RUN:4.9% UAL:4.3% SMTC:4.1% RIVN:4.0%"
+  },
+  "2024-06": {
+   "asOf": 20240531,
+   "pool": 196,
+   "top": "NVAX:17.5% INSM:17.5% ASTS:17.3% MARA:6.8% MSTR:6.2% MDB:6.2% NTNX:6.2% RUN:5.6% PENN:5.5% DUOL:5.4% SOUN:5.3% CLSK:5.3% MRNA:5.2% COIN:5.1% AFRM:5.1%"
+  },
+  "2024-07": {
+   "asOf": 20240628,
+   "pool": 207,
+   "top": "CORZ:8.9% DJT:7.8% NVAX:7.3% MDB:6.7% ALNY:6.7% SRPT:6.6% ASTS:6.1% RIVN:6.1% NTNX:6.1% PENN:5.8% SEDG:5.4% AFRM:4.9% RUN:4.9% MBLY:4.8% SMCI:4.8%"
+  },
+  "2024-08": {
+   "asOf": 20240731,
+   "pool": 199,
+   "top": "LINE:133.2% SERV:26.2% DXCM:11.6% NVAX:9.1% HUT:8.2% LNTH:7.9% QS:7.9% ASTS:7.5% DJT:7.5% VKTX:7.5% SOUN:7.4% SEDG:6.6% FIVE:6.5% MARA:6.3% RIOT:6.2%"
+  },
+  "2024-09": {
+   "asOf": 20240830,
+   "pool": 197,
+   "top": "CING:39.3% FFAI:22.4% LUMN:18.4% ASTS:12.2% FLNA:10.3% UPST:8.5% INTC:7.8% SMCI:7.7% SERV:7.5% ALAB:6.8% AFRM:6.6% CORZ:6.4% RKLB:6.1% CLSK:5.7% LYFT:5.6%"
+  },
+  "2024-10": {
+   "asOf": 20240930,
+   "pool": 219,
+   "top": "APLD:15.3% SMMT:13.1% LUNR:10.2% PCVX:7.0% DJT:6.7% ASTS:6.4% DLTR:6.2% CLSK:5.6% LUMN:5.4% CEG:5.2% ALAB:5.2% GTLB:5.1% ZS:5.0% MSTR:5.0% ASND:5.0%"
+  },
+  "2024-11": {
+   "asOf": 20241031,
+   "pool": 200,
+   "top": "DRUG:64.5% SRRK:34.0% PHUN:18.3% NNE:13.2% EVGO:11.5% DJT:11.3% SMCI:10.0% TMDX:7.9% PTON:6.6% CLSK:6.5% WULF:6.4% JBLU:6.2% COIN:5.9% APLD:5.9% ASTS:5.8%"
+  },
+  "2024-12": {
+   "asOf": 20241129,
+   "pool": 232,
+   "top": "QUBT:24.1% SMCI:12.0% ROOT:11.9% AAOI:10.8% CLSK:10.6% NNE:10.4% MARA:9.9% DJT:9.8% RUN:9.5% COIN:9.4% MSTR:9.4% UPST:9.2% APP:9.1% SOUN:8.9% LUNR:8.8%"
+  },
+  "2025-01": {
+   "asOf": 20241231,
+   "pool": 228,
+   "top": "DFNS:56.7% QMCO:28.6% QUBT:22.3% PDYN:18.0% RGTI:17.9% QBTS:17.2% RUM:15.4% RCAT:11.4% SERV:11.2% SOUN:11.1% AAOI:8.8% WULF:8.4% RXRX:8.1% LUNR:7.3% SMCI:7.2%"
+  },
+  "2025-02": {
+   "asOf": 20250131,
+   "pool": 226,
+   "top": "RGTI:22.0% CRNC:20.9% QUBT:18.9% QBTS:16.6% NNE:13.0% SERV:12.6% FTAI:11.0% APLD:9.6% RCAT:8.9% TEM:8.9% CORZ:8.4% ALAB:8.3% CEG:8.3% AUR:8.2% HUT:8.0%"
+  },
+  "2025-03": {
+   "asOf": 20250228,
+   "pool": 250,
+   "top": "SERV:14.0% WGS:10.3% AUR:10.2% SMTC:9.8% SOUN:9.6% SMCI:9.4% TTD:8.9% TEM:8.4% INOD:7.8% CELH:7.8% UPST:7.4% RXRX:7.4% GDS:7.2% QBTS:7.1% APP:7.0%"
+  },
+  "2025-04": {
+   "asOf": 20250331,
+   "pool": 252,
+   "top": "CORT:16.4% PCVX:13.5% LUNR:12.4% QBTS:12.3% HSAI:11.5% QUBT:9.8% RGTI:8.9% APP:8.8% APLD:8.1% SRPT:8.0% MDB:7.5% ASTS:7.5% MSTR:7.5% HOOD:7.2% MARA:7.2%"
+  },
+  "2025-05": {
+   "asOf": 20250430,
+   "pool": 240,
+   "top": "HTZ:14.5% WGS:13.4% SMMT:13.1% CRWV:11.4% SAIA:9.8% SNDK:8.8% MKSI:8.8% FIVE:8.7% MCHP:8.7% ENTG:8.0% RXRX:8.0% UPST:8.0% MPWR:7.8% LITE:7.7% APA:7.7%"
+  },
+  "2025-06": {
+   "asOf": 20250530,
+   "pool": 245,
+   "top": "SBET:44.8% ASST:44.7% NAKA:32.8% NVTS:23.6% RUN:12.6% QBTS:12.2% QUBT:10.4% SEDG:9.9% RGTI:9.5% CRWV:8.7% SRPT:8.7% SEZL:8.4% HALO:7.7% TEM:7.6% NNE:7.3%"
+  },
+  "2025-07": {
+   "asOf": 20250630,
+   "pool": 263,
+   "top": "TRON:41.7% SBET:31.8% NKTR:23.1% CYN:22.8% RUN:13.6% SRPT:12.3% APLD:11.5% ECHO:11.4% SEDG:10.9% QS:9.9% QUBT:9.5% SMMT:9.5% CRWV:8.6% ENPH:7.8% NVTS:7.6%"
+  },
+  "2025-08": {
+   "asOf": 20250731,
+   "pool": 252,
+   "top": "INKT:49.5% REPL:37.2% SBET:13.4% SRPT:12.4% ALGN:10.2% MEDP:10.0% QS:9.2% RCAT:9.1% RGTI:7.6% APLD:7.5% NVTS:6.8% SEDG:6.6% DAVE:6.2% RUN:5.9% QBTS:5.9%"
+  },
+  "2025-09": {
+   "asOf": 20250829,
+   "pool": 266,
+   "top": "CNTN:29.0% IPDN:27.7% ECHO:13.0% VKTX:12.9% TTD:11.1% WULF:10.8% SEZL:10.0% ONDS:9.8% RUN:9.6% MDB:8.2% CROX:8.0% CRWV:8.0% LNTH:7.9% SBET:7.8% VSAT:7.7%"
+  },
+  "2025-10": {
+   "asOf": 20250930,
+   "pool": 280,
+   "top": "ORBS:78.6% OPEN:16.2% SNPS:10.9% CIFR:8.1% CYTK:7.9% SMMT:7.5% RCAT:7.5% QS:7.3% QUBT:7.3% IONS:6.7% UTHR:6.6% ONDS:6.5% NNE:6.0% SNDK:6.0% RGTI:6.0%"
+  },
+  "2025-11": {
+   "asOf": 20251031,
+   "pool": 293,
+   "top": "SPRB:59.9% STI:33.9% GSIT:24.0% PRAX:23.2% NUAI:21.4% ABAT:17.2% VRNS:14.9% BTQ:14.4% NTLA:13.7% FISV:12.8% FLNC:10.2% NB:10.1% NVTS:10.0% SLDP:9.8% USAR:9.6%"
+  },
+  "2025-12": {
+   "asOf": 20251128,
+   "pool": 288,
+   "top": "OLMA:19.0% COGT:17.3% SLDP:12.5% ONDS:11.3% SRPT:10.6% SYM:9.1% SNDK:8.9% CIFR:8.6% OPEN:8.3% NVTS:8.3% LITE:8.2% HTZ:8.2% SEDG:8.0% EOSE:7.5% HUT:7.4%"
+  },
+  "2026-01": {
+   "asOf": 20251231,
+   "pool": 273,
+   "top": "AMCI:36.1% CAPR:34.3% WVE:20.9% CORT:15.7% TLRY:11.3% DJT:8.8% LUNR:8.6% ASTS:8.4% KYMR:8.3% QBTS:8.0% AAOI:8.0% HUT:7.9% USAR:7.8% SYM:7.8% APLD:7.4%"
+  },
+  "2026-02": {
+   "asOf": 20260130,
+   "pool": 297,
+   "top": "BNAI:40.6% CRVS:22.1% CORT:16.4% ALMS:15.6% HYMC:10.6% IBRX:10.2% AXTI:9.3% AAOI:8.5% CVLT:8.4% RCAT:8.3% NVTS:8.2% FIGR:8.2% USAR:7.9% ASTS:7.9% FLY:7.6%"
+  },
+  "2026-03": {
+   "asOf": 20260227,
+   "pool": 326,
+   "top": "RNA:34.8% GRAL:16.8% FSLY:12.8% EOSE:12.5% AAOI:12.3% IBRX:11.0% RUN:10.6% AXTI:10.6% NKTR:10.2% HYMC:10.1% FLNC:9.8% LUNR:9.4% APP:9.2% FIGR:9.0% SLAB:8.8%"
+  },
+  "2026-04": {
+   "asOf": 20260331,
+   "pool": 298,
+   "top": "AXTI:10.8% AAOI:10.3% SMCI:9.8% IBRX:8.4% HYMC:8.3% RCAT:8.2% LITE:8.0% NVTS:7.6% VICR:7.6% LUNR:7.3% FLY:7.2% APLD:7.0% HUT:7.0% ADMA:7.0% ASTS:6.9%"
+  },
+  "2026-05": {
+   "asOf": 20260430,
+   "pool": 302,
+   "top": "BIRD:44.6% SKYQ:23.2% CAR:21.6% ERAS:16.0% MXL:13.9% AXTI:12.2% LWLG:8.8% FSLY:8.8% NVTS:8.5% RVMD:8.3% AAOI:8.3% EOSE:8.0% TVTX:7.7% FRMI:7.7% RMBS:7.6%"
+  },
+  "2026-06": {
+   "asOf": 20260529,
+   "pool": 344,
+   "top": "ASTC:41.8% RXT:19.5% MNTS:18.3% MRAM:14.9% INOD:14.8% FSLY:12.0% FLNC:11.0% NVTS:10.4% FCEL:10.4% STRL:10.4% LWLG:9.9% ZS:9.5% AXTI:9.5% RGTI:9.1% QBTS:8.8%"
+  },
+  "2026-07": {
+   "asOf": 20260630,
+   "pool": 377,
+   "top": "INHD:79.5% SDOT:52.7% STI:38.0% CAST:31.0% VELO:13.7% FCEL:12.3% FLNC:11.1% TNGX:10.9% AAOI:9.8% SMCI:9.8% MRVL:9.7% OUST:9.4% CBRS:9.4% AXTI:9.3% RXT:8.9%"
+  },
+  "2026-08": {
+   "asOf": 20260731,
+   "pool": 331,
+   "top": "DFNS:46.8% VEEE:41.8% AXTI:12.5% AEHR:11.0% SHAZ:10.8% FCEL:10.8% MXL:10.3% LCID:10.2% CIFR:10.1% SNDK:10.1% PENG:9.4% UCTT:9.3% AAOI:9.2% OUST:9.0% FORM:8.5%"
+  },
+  "2026-09": {
+   "asOf": 20260831,
+   "pool": 310,
+   "top": "MRNA:23.6% AMLX:11.7% SEZL:9.9% AXTI:9.7% SEDG:9.5% AEHR:9.1% IOVA:9.0% AAOI:8.8% FSLY:7.6% SHAZ:7.5% CIFR:7.4% TWST:7.3% SITM:7.2% PURR:7.2% TEM:7.1%"
+  },
+  "2026-10": {
+   "asOf": 20260930,
+   "pool": 319,
+   "top": "GRML:30.4% GLND:24.3% KOD:22.6% LQDA:18.8% RARE:13.4% TTAN:8.9% VKTX:7.9% FRVO:7.7% GRAL:7.0% AXTI:6.9% FCEL:6.9% VICR:6.5% IOVA:6.4% MDB:6.4% ALHC:6.4%"
+  },
+  "2026-11": {
+   "asOf": 20261030,
+   "pool": 323,
+   "top": "SLN:18.2% XP:16.2% IOVA:10.7% BRZE:9.3% TTMI:9.1% SGRY:8.5% INTC:7.8% IRON:7.7% MXL:7.7% AAOI:7.6% TWST:7.6% PENG:7.4% PURR:7.4% NVAX:7.3% FCEL:7.3%"
+  }
+ },
+ "selectedSymbols": 402,
+ "splits": 131,
+ "minute": {
+  "BOLD": {
+   "segs": 1,
+   "bars": 12259
+  },
+  "ARQL": {
+   "segs": 1,
+   "bars": 15268
+  },
+  "AXSM": {
+   "segs": 3,
+   "bars": 58647
+  },
+  "SRPT": {
+   "segs": 7,
+   "bars": 172703
+  },
+  "APA": {
+   "segs": 3,
+   "bars": 95844
+  },
+  "ARWR": {
+   "segs": 2,
+   "bars": 47913
+  },
+  "OLLI": {
+   "segs": 1,
+   "bars": 19156
+  },
+  "PTON": {
+   "segs": 5,
+   "bars": 223517
+  },
+  "TTD": {
+   "segs": 7,
+   "bars": 173510
+  },
+  "ZM": {
+   "segs": 2,
+   "bars": 45849
+  },
+  "DDOG": {
+   "segs": 4,
+   "bars": 84502
+  },
+  "AMRN": {
+   "segs": 2,
+   "bars": 53899
+  },
+  "CRWD": {
+   "segs": 1,
+   "bars": 21090
+  },
+  "TNDM": {
+   "segs": 1,
+   "bars": 18847
+  },
+  "ENPH": {
+   "segs": 6,
+   "bars": 204137
+  },
+  "BYND": {
+   "segs": 3,
+   "bars": 90751
+  },
+  "WW": {
+   "segs": 1,
+   "bars": 19023
+  },
+  "SEDG": {
+   "segs": 7,
+   "bars": 203790
+  },
+  "TSLA": {
+   "segs": 5,
+   "bars": 196417
+  },
+  "FIVE": {
+   "segs": 3,
+   "bars": 75978
+  },
+  "XLNX": {
+   "segs": 1,
+   "bars": 19654
+  },
+  "ZS": {
+   "segs": 5,
+   "bars": 112811
+  },
+  "MRVL": {
+   "segs": 3,
+   "bars": 78829
+  },
+  "AAL": {
+   "segs": 1,
+   "bars": 85765
+  },
+  "WYNN": {
+   "segs": 2,
+   "bars": 69709
+  },
+  "CODX": {
+   "segs": 1,
+   "bars": 55164
+  },
+  "STMP": {
+   "segs": 2,
+   "bars": 29627
+  },
+  "MRNA": {
+   "segs": 7,
+   "bars": 194925
+  },
+  "NTNX": {
+   "segs": 2,
+   "bars": 49239
+  },
+  "DPZ": {
+   "segs": 1,
+   "bars": 18889
+  },
+  "ETFC": {
+   "segs": 1,
+   "bars": 20436
+  },
+  "PENN": {
+   "segs": 2,
+   "bars": 119523
+  },
+  "GH": {
+   "segs": 1,
+   "bars": 18761
+  },
+  "FSLR": {
+   "segs": 2,
+   "bars": 41498
+  },
+  "INO": {
+   "segs": 2,
+   "bars": 138165
+  },
+  "TLRY": {
+   "segs": 6,
+   "bars": 163241
+  },
+  "CZR": {
+   "segs": 1,
+   "bars": 50831
+  },
+  "NBL": {
+   "segs": 1,
+   "bars": 21124
+  },
+  "FANG": {
+   "segs": 2,
+   "bars": 50988
+  },
+  "UAL": {
+   "segs": 2,
+   "bars": 87014
+  },
+  "NVAX": {
+   "segs": 4,
+   "bars": 402588
+  },
+  "ON": {
+   "segs": 2,
+   "bars": 42409
+  },
+  "JBLU": {
+   "segs": 4,
+   "bars": 93936
+  },
+  "LYFT": {
+   "segs": 8,
+   "bars": 215781
+  },
+  "IMMU": {
+   "segs": 2,
+   "bars": 40081
+  },
+  "CACC": {
+   "segs": 1,
+   "bars": 13951
+  },
+  "Z": {
+   "segs": 1,
+   "bars": 20809
+  },
+  "MGNX": {
+   "segs": 1,
+   "bars": 18846
+  },
+  "PTLA": {
+   "segs": 1,
+   "bars": 20060
+  },
+  "MYOK": {
+   "segs": 2,
+   "bars": 31595
+  },
+  "CAR": {
+   "segs": 6,
+   "bars": 126251
+  },
+  "FSLY": {
+   "segs": 8,
+   "bars": 230411
+  },
+  "QDEL": {
+   "segs": 3,
+   "bars": 56998
+  },
+  "FSCT": {
+   "segs": 1,
+   "bars": 19040
+  },
+  "UONE": {
+   "segs": 2,
+   "bars": 31570
+  },
+  "EXE": {
+   "segs": 1,
+   "bars": 12486
+  },
+  "WKHS": {
+   "segs": 3,
+   "bars": 125149
+  },
+  "PLAY": {
+   "segs": 2,
+   "bars": 48436
+  },
+  "PLUG": {
+   "segs": 6,
+   "bars": 310484
+  },
+  "CAKE": {
+   "segs": 1,
+   "bars": 22241
+  },
+  "EQ": {
+   "segs": 1,
+   "bars": 12403
+  },
+  "BLNK": {
+   "segs": 3,
+   "bars": 91049
+  },
+  "ALT": {
+   "segs": 2,
+   "bars": 44579
+  },
+  "NGHC": {
+   "segs": 1,
+   "bars": 15643
+  },
+  "EHTH": {
+   "segs": 1,
+   "bars": 19275
+  },
+  "NXH": {
+   "segs": 2,
+   "bars": 73765
+  },
+  "OPK": {
+   "segs": 1,
+   "bars": 24936
+  },
+  "BNTX": {
+   "segs": 3,
+   "bars": 74631
+  },
+  "RUN": {
+   "segs": 7,
+   "bars": 377890
+  },
+  "LVGO": {
+   "segs": 1,
+   "bars": 23184
+  },
+  "MCRB": {
+   "segs": 1,
+   "bars": 19052
+  },
+  "GRWG": {
+   "segs": 1,
+   "bars": 21763
+  },
+  "MNTA": {
+   "segs": 1,
+   "bars": 19694
+  },
+  "GRPN": {
+   "segs": 1,
+   "bars": 20349
+  },
+  "LAB": {
+   "segs": 1,
+   "bars": 21275
+  },
+  "BMRN": {
+   "segs": 1,
+   "bars": 20139
+  },
+  "IRTC": {
+   "segs": 2,
+   "bars": 26410
+  },
+  "APPS": {
+   "segs": 3,
+   "bars": 82994
+  },
+  "FLNA": {
+   "segs": 5,
+   "bars": 173495
+  },
+  "QS": {
+   "segs": 7,
+   "bars": 246346
+  },
+  "CORT": {
+   "segs": 3,
+   "bars": 60425
+  },
+  "GOGO": {
+   "segs": 1,
+   "bars": 21133
+  },
+  "CMRC": {
+   "segs": 1,
+   "bars": 31208
+  },
+  "SRRK": {
+   "segs": 2,
+   "bars": 29918
+  },
+  "ALGN": {
+   "segs": 5,
+   "bars": 91233
+  },
+  "IPHI": {
+   "segs": 1,
+   "bars": 18493
+  },
+  "VRTX": {
+   "segs": 1,
+   "bars": 20241
+  },
+  "FPRX": {
+   "segs": 2,
+   "bars": 30843
+  },
+  "FABC": {
+   "segs": 1,
+   "bars": 20306
+  },
+  "RIOT": {
+   "segs": 5,
+   "bars": 402844
+  },
+  "FCEL": {
+   "segs": 3,
+   "bars": 149184
+  },
+  "BIIB": {
+   "segs": 3,
+   "bars": 59276
+  },
+  "APPN": {
+   "segs": 1,
+   "bars": 19173
+  },
+  "UPWK": {
+   "segs": 2,
+   "bars": 40735
+  },
+  "SABR": {
+   "segs": 1,
+   "bars": 21321
+  },
+  "PLTR": {
+   "segs": 4,
+   "bars": 166388
+  },
+  "GLSI": {
+   "segs": 1,
+   "bars": 9936
+  },
+  "CRIS": {
+   "segs": 1,
+   "bars": 18886
+  },
+  "SLS": {
+   "segs": 1,
+   "bars": 15453
+  },
+  "ARCT": {
+   "segs": 1,
+   "bars": 19090
+  },
+  "MVIS": {
+   "segs": 1,
+   "bars": 81213
+  },
+  "ARVN": {
+   "segs": 1,
+   "bars": 16442
+  },
+  "VERU": {
+   "segs": 2,
+   "bars": 99452
+  },
+  "MARA": {
+   "segs": 6,
+   "bars": 601437
+  },
+  "EDIT": {
+   "segs": 2,
+   "bars": 48883
+  },
+  "SFIX": {
+   "segs": 2,
+   "bars": 40397
+  },
+  "TGTX": {
+   "segs": 2,
+   "bars": 39107
+  },
+  "KOSS": {
+   "segs": 1,
+   "bars": 31835
+  },
+  "ACRS": {
+   "segs": 1,
+   "bars": 14533
+  },
+  "BNGO": {
+   "segs": 2,
+   "bars": 60440
+  },
+  "GEVO": {
+   "segs": 2,
+   "bars": 77433
+  },
+  "VIR": {
+   "segs": 2,
+   "bars": 52173
+  },
+  "EH": {
+   "segs": 2,
+   "bars": 65911
+  },
+  "SOFI": {
+   "segs": 5,
+   "bars": 166213
+  },
+  "OCGN": {
+   "segs": 2,
+   "bars": 126647
+  },
+  "NAGE": {
+   "segs": 1,
+   "bars": 16135
+  },
+  "LCID": {
+   "segs": 5,
+   "bars": 264882
+  },
+  "MSTR": {
+   "segs": 6,
+   "bars": 312657
+  },
+  "AVXL": {
+   "segs": 2,
+   "bars": 41046
+  },
+  "VANI": {
+   "segs": 1,
+   "bars": 21833
+  },
+  "DLPN": {
+   "segs": 1,
+   "bars": 13860
+  },
+  "SLE": {
+   "segs": 1,
+   "bars": 21512
+  },
+  "UPST": {
+   "segs": 8,
+   "bars": 422576
+  },
+  "ACAD": {
+   "segs": 1,
+   "bars": 21065
+  },
+  "VUZI": {
+   "segs": 1,
+   "bars": 36279
+  },
+  "ZKIN": {
+   "segs": 1,
+   "bars": 20829
+  },
+  "ERNA": {
+   "segs": 1,
+   "bars": 29596
+  },
+  "PLBY": {
+   "segs": 1,
+   "bars": 29356
+  },
+  "CLOV": {
+   "segs": 1,
+   "bars": 63443
+  },
+  "PFPT": {
+   "segs": 1,
+   "bars": 17236
+  },
+  "LEDS": {
+   "segs": 1,
+   "bars": 23539
+  },
+  "ARRY": {
+   "segs": 4,
+   "bars": 85768
+  },
+  "IOVA": {
+   "segs": 3,
+   "bars": 86345
+  },
+  "PPLI": {
+   "segs": 1,
+   "bars": 16409
+  },
+  "ATOS": {
+   "segs": 1,
+   "bars": 28276
+  },
+  "CNST": {
+   "segs": 1,
+   "bars": 12188
+  },
+  "NTLA": {
+   "segs": 2,
+   "bars": 46156
+  },
+  "CLNE": {
+   "segs": 1,
+   "bars": 26284
+  },
+  "WEN": {
+   "segs": 1,
+   "bars": 21223
+  },
+  "NRXP": {
+   "segs": 1,
+   "bars": 18538
+  },
+  "BLIN": {
+   "segs": 1,
+   "bars": 18088
+  },
+  "ALEC": {
+   "segs": 1,
+   "bars": 17186
+  },
+  "CYTK": {
+   "segs": 3,
+   "bars": 64169
+  },
+  "GDS": {
+   "segs": 3,
+   "bars": 62814
+  },
+  "ZSTK": {
+   "segs": 1,
+   "bars": 19566
+  },
+  "FULC": {
+   "segs": 1,
+   "bars": 14617
+  },
+  "SPRT": {
+   "segs": 1,
+   "bars": 22546
+  },
+  "HOOD": {
+   "segs": 4,
+   "bars": 104655
+  },
+  "AFRM": {
+   "segs": 3,
+   "bars": 346814
+  },
+  "FATE": {
+   "segs": 1,
+   "bars": 18474
+  },
+  "OPEN": {
+   "segs": 3,
+   "bars": 137787
+  },
+  "ATER": {
+   "segs": 2,
+   "bars": 56175
+  },
+  "OPAD": {
+   "segs": 1,
+   "bars": 16746
+  },
+  "IPM": {
+   "segs": 1,
+   "bars": 13120
+  },
+  "LIFE": {
+   "segs": 1,
+   "bars": 13220
+  },
+  "ATYR": {
+   "segs": 1,
+   "bars": 13220
+  },
+  "KDMN": {
+   "segs": 1,
+   "bars": 20139
+  },
+  "INDP": {
+   "segs": 1,
+   "bars": 12831
+  },
+  "RKLB": {
+   "segs": 2,
+   "bars": 48549
+  },
+  "MYSE": {
+   "segs": 1,
+   "bars": 34748
+  },
+  "HUT": {
+   "segs": 6,
+   "bars": 164023
+  },
+  "KPLT": {
+   "segs": 1,
+   "bars": 23629
+  },
+  "DJT": {
+   "segs": 5,
+   "bars": 244681
+  },
+  "AVIR": {
+   "segs": 1,
+   "bars": 21437
+  },
+  "JSPR": {
+   "segs": 1,
+   "bars": 12377
+  },
+  "PTGX": {
+   "segs": 1,
+   "bars": 17049
+  },
+  "HAPN": {
+   "segs": 1,
+   "bars": 20439
+  },
+  "MQ": {
+   "segs": 2,
+   "bars": 43500
+  },
+  "LGVN": {
+   "segs": 2,
+   "bars": 31140
+  },
+  "PPSI": {
+   "segs": 1,
+   "bars": 16572
+  },
+  "APVO": {
+   "segs": 1,
+   "bars": 10644
+  },
+  "ISPC": {
+   "segs": 1,
+   "bars": 14136
+  },
+  "BFRI": {
+   "segs": 1,
+   "bars": 27536
+  },
+  "SEV": {
+   "segs": 1,
+   "bars": 12207
+  },
+  "DRNA": {
+   "segs": 1,
+   "bars": 17196
+  },
+  "EVGO": {
+   "segs": 2,
+   "bars": 47710
+  },
+  "IVVD": {
+   "segs": 1,
+   "bars": 21143
+  },
+  "TULP": {
+   "segs": 1,
+   "bars": 16042
+  },
+  "BBIO": {
+   "segs": 3,
+   "bars": 58977
+  },
+  "ARNA": {
+   "segs": 1,
+   "bars": 17528
+  },
+  "DOCU": {
+   "segs": 5,
+   "bars": 106230
+  },
+  "RUM": {
+   "segs": 2,
+   "bars": 41195
+  },
+  "CCMP": {
+   "segs": 1,
+   "bars": 11888
+  },
+  "ZGNX": {
+   "segs": 1,
+   "bars": 16654
+  },
+  "ZNGA": {
+   "segs": 1,
+   "bars": 20763
+  },
+  "NFLX": {
+   "segs": 2,
+   "bars": 45285
+  },
+  "TER": {
+   "segs": 1,
+   "bars": 18375
+  },
+  "RIVN": {
+   "segs": 5,
+   "bars": 295186
+  },
+  "KSCP": {
+   "segs": 1,
+   "bars": 15549
+  },
+  "DKNG": {
+   "segs": 3,
+   "bars": 94287
+  },
+  "GT": {
+   "segs": 1,
+   "bars": 21741
+  },
+  "META": {
+   "segs": 3,
+   "bars": 109011
+  },
+  "DASH": {
+   "segs": 1,
+   "bars": 29409
+  },
+  "PYPL": {
+   "segs": 1,
+   "bars": 26478
+  },
+  "NTRA": {
+   "segs": 1,
+   "bars": 19659
+  },
+  "GTLB": {
+   "segs": 7,
+   "bars": 163076
+  },
+  "BMBL": {
+   "segs": 1,
+   "bars": 20708
+  },
+  "BIDU": {
+   "segs": 1,
+   "bars": 23305
+  },
+  "MDB": {
+   "segs": 8,
+   "bars": 203012
+  },
+  "NKTX": {
+   "segs": 1,
+   "bars": 14790
+  },
+  "SAIL": {
+   "segs": 1,
+   "bars": 19660
+  },
+  "TEAM": {
+   "segs": 2,
+   "bars": 49020
+  },
+  "RDBX": {
+   "segs": 1,
+   "bars": 37501
+  },
+  "SIGA": {
+   "segs": 1,
+   "bars": 42505
+  },
+  "COIN": {
+   "segs": 4,
+   "bars": 311249
+  },
+  "APP": {
+   "segs": 5,
+   "bars": 134019
+  },
+  "TPTX": {
+   "segs": 1,
+   "bars": 17571
+  },
+  "PLRX": {
+   "segs": 1,
+   "bars": 14301
+  },
+  "WING": {
+   "segs": 2,
+   "bars": 34826
+  },
+  "NERV": {
+   "segs": 1,
+   "bars": 12326
+  },
+  "ALNY": {
+   "segs": 2,
+   "bars": 32992
+  },
+  "ENVX": {
+   "segs": 2,
+   "bars": 45001
+  },
+  "OKTA": {
+   "segs": 4,
+   "bars": 83722
+  },
+  "MEDP": {
+   "segs": 2,
+   "bars": 25336
+  },
+  "FIVN": {
+   "segs": 1,
+   "bars": 18920
+  },
+  "GTM": {
+   "segs": 1,
+   "bars": 20953
+  },
+  "ENTG": {
+   "segs": 2,
+   "bars": 40275
+  },
+  "MDGL": {
+   "segs": 3,
+   "bars": 39702
+  },
+  "SHLS": {
+   "segs": 1,
+   "bars": 19299
+  },
+  "CHTR": {
+   "segs": 1,
+   "bars": 18297
+  },
+  "SMCI": {
+   "segs": 5,
+   "bars": 337300
+  },
+  "RGEN": {
+   "segs": 2,
+   "bars": 28282
+  },
+  "VKTX": {
+   "segs": 5,
+   "bars": 132032
+  },
+  "FCNCA": {
+   "segs": 1,
+   "bars": 9346
+  },
+  "ZION": {
+   "segs": 1,
+   "bars": 39394
+  },
+  "EWBC": {
+   "segs": 1,
+   "bars": 18745
+  },
+  "CXAI": {
+   "segs": 1,
+   "bars": 16681
+  },
+  "ASND": {
+   "segs": 2,
+   "bars": 27657
+  },
+  "MBLY": {
+   "segs": 3,
+   "bars": 61968
+  },
+  "SAIA": {
+   "segs": 3,
+   "bars": 40168
+  },
+  "CROX": {
+   "segs": 4,
+   "bars": 80150
+  },
+  "RXRX": {
+   "segs": 3,
+   "bars": 128445
+  },
+  "SIRI": {
+   "segs": 1,
+   "bars": 21336
+  },
+  "FTNT": {
+   "segs": 1,
+   "bars": 21939
+  },
+  "CELH": {
+   "segs": 3,
+   "bars": 65399
+  },
+  "EXPE": {
+   "segs": 2,
+   "bars": 41059
+  },
+  "CART": {
+   "segs": 1,
+   "bars": 12053
+  },
+  "IMVT": {
+   "segs": 1,
+   "bars": 19401
+  },
+  "NXST": {
+   "segs": 1,
+   "bars": 13444
+  },
+  "PTEN": {
+   "segs": 1,
+   "bars": 20767
+  },
+  "DXCM": {
+   "segs": 2,
+   "bars": 42323
+  },
+  "RVMD": {
+   "segs": 2,
+   "bars": 39350
+  },
+  "SNY": {
+   "segs": 1,
+   "bars": 20707
+  },
+  "LSCC": {
+   "segs": 1,
+   "bars": 20127
+  },
+  "PCTY": {
+   "segs": 1,
+   "bars": 14473
+  },
+  "DUOL": {
+   "segs": 2,
+   "bars": 44589
+  },
+  "MTCH": {
+   "segs": 1,
+   "bars": 20697
+  },
+  "CCCC": {
+   "segs": 1,
+   "bars": 20323
+  },
+  "CLSK": {
+   "segs": 2,
+   "bars": 157613
+  },
+  "LNTH": {
+   "segs": 3,
+   "bars": 52527
+  },
+  "RVSN": {
+   "segs": 1,
+   "bars": 14181
+  },
+  "BMR": {
+   "segs": 1,
+   "bars": 17156
+  },
+  "LUNR": {
+   "segs": 4,
+   "bars": 176721
+  },
+  "SOUN": {
+   "segs": 2,
+   "bars": 165366
+  },
+  "PANW": {
+   "segs": 1,
+   "bars": 22968
+  },
+  "AVAV": {
+   "segs": 1,
+   "bars": 11663
+  },
+  "CADL": {
+   "segs": 1,
+   "bars": 15331
+  },
+  "ALAB": {
+   "segs": 3,
+   "bars": 73186
+  },
+  "SMTC": {
+   "segs": 2,
+   "bars": 41230
+  },
+  "INSM": {
+   "segs": 1,
+   "bars": 19711
+  },
+  "ASTS": {
+   "segs": 3,
+   "bars": 165892
+  },
+  "CORZ": {
+   "segs": 2,
+   "bars": 64002
+  },
+  "LINE": {
+   "segs": 1,
+   "bars": 8731
+  },
+  "SERV": {
+   "segs": 2,
+   "bars": 83018
+  },
+  "CING": {
+   "segs": 1,
+   "bars": 11691
+  },
+  "FFAI": {
+   "segs": 1,
+   "bars": 31223
+  },
+  "LUMN": {
+   "segs": 1,
+   "bars": 35851
+  },
+  "INTC": {
+   "segs": 2,
+   "bars": 70772
+  },
+  "APLD": {
+   "segs": 5,
+   "bars": 185444
+  },
+  "SMMT": {
+   "segs": 3,
+   "bars": 85264
+  },
+  "PCVX": {
+   "segs": 2,
+   "bars": 33292
+  },
+  "DLTR": {
+   "segs": 1,
+   "bars": 21338
+  },
+  "CEG": {
+   "segs": 2,
+   "bars": 41533
+  },
+  "DRUG": {
+   "segs": 1,
+   "bars": 10440
+  },
+  "PHUN": {
+   "segs": 1,
+   "bars": 22993
+  },
+  "NNE": {
+   "segs": 3,
+   "bars": 105186
+  },
+  "TMDX": {
+   "segs": 1,
+   "bars": 19556
+  },
+  "WULF": {
+   "segs": 2,
+   "bars": 79204
+  },
+  "QUBT": {
+   "segs": 2,
+   "bars": 151604
+  },
+  "ROOT": {
+   "segs": 1,
+   "bars": 13344
+  },
+  "AAOI": {
+   "segs": 2,
+   "bars": 176769
+  },
+  "DFNS": {
+   "segs": 2,
+   "bars": 34260
+  },
+  "QMCO": {
+   "segs": 1,
+   "bars": 22587
+  },
+  "PDYN": {
+   "segs": 1,
+   "bars": 27184
+  },
+  "RGTI": {
+   "segs": 2,
+   "bars": 195971
+  },
+  "QBTS": {
+   "segs": 3,
+   "bars": 189972
+  },
+  "RCAT": {
+   "segs": 3,
+   "bars": 138062
+  },
+  "CRNC": {
+   "segs": 1,
+   "bars": 21787
+  },
+  "FTAI": {
+   "segs": 1,
+   "bars": 18958
+  },
+  "TEM": {
+   "segs": 3,
+   "bars": 96308
+  },
+  "AUR": {
+   "segs": 1,
+   "bars": 31708
+  },
+  "WGS": {
+   "segs": 1,
+   "bars": 32024
+  },
+  "INOD": {
+   "segs": 2,
+   "bars": 43036
+  },
+  "HSAI": {
+   "segs": 1,
+   "bars": 24072
+  },
+  "HTZ": {
+   "segs": 2,
+   "bars": 45727
+  },
+  "CRWV": {
+   "segs": 1,
+   "bars": 73933
+  },
+  "SNDK": {
+   "segs": 3,
+   "bars": 104314
+  },
+  "MKSI": {
+   "segs": 1,
+   "bars": 18591
+  },
+  "MCHP": {
+   "segs": 1,
+   "bars": 21932
+  },
+  "MPWR": {
+   "segs": 1,
+   "bars": 14904
+  },
+  "LITE": {
+   "segs": 3,
+   "bars": 71132
+  },
+  "SBET": {
+   "segs": 1,
+   "bars": 59632
+  },
+  "ASST": {
+   "segs": 1,
+   "bars": 19565
+  },
+  "NAKA": {
+   "segs": 1,
+   "bars": 14552
+  },
+  "NVTS": {
+   "segs": 2,
+   "bars": 163624
+  },
+  "SEZL": {
+   "segs": 3,
+   "bars": 50515
+  },
+  "HALO": {
+   "segs": 1,
+   "bars": 18755
+  },
+  "TRON": {
+   "segs": 1,
+   "bars": 19584
+  },
+  "NKTR": {
+   "segs": 2,
+   "bars": 34558
+  },
+  "CYN": {
+   "segs": 1,
+   "bars": 10953
+  },
+  "ECHO": {
+   "segs": 1,
+   "bars": 36653
+  },
+  "INKT": {
+   "segs": 1,
+   "bars": 5669
+  },
+  "REPL": {
+   "segs": 1,
+   "bars": 22047
+  },
+  "DAVE": {
+   "segs": 1,
+   "bars": 14790
+  },
+  "CNTN": {
+   "segs": 1,
+   "bars": 11958
+  },
+  "IPDN": {
+   "segs": 1,
+   "bars": 9832
+  },
+  "ONDS": {
+   "segs": 1,
+   "bars": 69466
+  },
+  "VSAT": {
+   "segs": 1,
+   "bars": 21030
+  },
+  "ORBS": {
+   "segs": 1,
+   "bars": 20218
+  },
+  "SNPS": {
+   "segs": 1,
+   "bars": 20694
+  },
+  "CIFR": {
+   "segs": 2,
+   "bars": 97526
+  },
+  "IONS": {
+   "segs": 1,
+   "bars": 20336
+  },
+  "UTHR": {
+   "segs": 1,
+   "bars": 15058
+  },
+  "SPRB": {
+   "segs": 1,
+   "bars": 6890
+  },
+  "STI": {
+   "segs": 2,
+   "bars": 20642
+  },
+  "GSIT": {
+   "segs": 1,
+   "bars": 16538
+  },
+  "PRAX": {
+   "segs": 1,
+   "bars": 14094
+  },
+  "NUAI": {
+   "segs": 1,
+   "bars": 30476
+  },
+  "ABAT": {
+   "segs": 1,
+   "bars": 26940
+  },
+  "VRNS": {
+   "segs": 1,
+   "bars": 18382
+  },
+  "BTQ": {
+   "segs": 1,
+   "bars": 25194
+  },
+  "FISV": {
+   "segs": 1,
+   "bars": 21937
+  },
+  "FLNC": {
+   "segs": 3,
+   "bars": 89017
+  },
+  "NB": {
+   "segs": 1,
+   "bars": 25987
+  },
+  "SLDP": {
+   "segs": 1,
+   "bars": 42568
+  },
+  "USAR": {
+   "segs": 1,
+   "bars": 62099
+  },
+  "OLMA": {
+   "segs": 1,
+   "bars": 19246
+  },
+  "COGT": {
+   "segs": 1,
+   "bars": 19606
+  },
+  "SYM": {
+   "segs": 1,
+   "bars": 29875
+  },
+  "EOSE": {
+   "segs": 2,
+   "bars": 79243
+  },
+  "AMCI": {
+   "segs": 1,
+   "bars": 10796
+  },
+  "CAPR": {
+   "segs": 1,
+   "bars": 18601
+  },
+  "WVE": {
+   "segs": 1,
+   "bars": 20365
+  },
+  "KYMR": {
+   "segs": 1,
+   "bars": 15054
+  },
+  "BNAI": {
+   "segs": 1,
+   "bars": 20784
+  },
+  "CRVS": {
+   "segs": 1,
+   "bars": 17613
+  },
+  "ALMS": {
+   "segs": 1,
+   "bars": 17136
+  },
+  "HYMC": {
+   "segs": 1,
+   "bars": 42220
+  },
+  "IBRX": {
+   "segs": 1,
+   "bars": 46913
+  },
+  "AXTI": {
+   "segs": 1,
+   "bars": 121344
+  },
+  "CVLT": {
+   "segs": 1,
+   "bars": 13866
+  },
+  "FIGR": {
+   "segs": 1,
+   "bars": 29855
+  },
+  "FLY": {
+   "segs": 1,
+   "bars": 41877
+  },
+  "RNA": {
+   "segs": 1,
+   "bars": 16951
+  },
+  "GRAL": {
+   "segs": 2,
+   "bars": 35217
+  },
+  "SLAB": {
+   "segs": 1,
+   "bars": 14069
+  },
+  "VICR": {
+   "segs": 2,
+   "bars": 34730
+  },
+  "ADMA": {
+   "segs": 1,
+   "bars": 20870
+  },
+  "BIRD": {
+   "segs": 1,
+   "bars": 12690
+  },
+  "SKYQ": {
+   "segs": 1,
+   "bars": 18403
+  },
+  "ERAS": {
+   "segs": 1,
+   "bars": 21381
+  },
+  "MXL": {
+   "segs": 3,
+   "bars": 69281
+  },
+  "LWLG": {
+   "segs": 1,
+   "bars": 36815
+  },
+  "TVTX": {
+   "segs": 1,
+   "bars": 18658
+  },
+  "FRMI": {
+   "segs": 1,
+   "bars": 26154
+  },
+  "RMBS": {
+   "segs": 1,
+   "bars": 20726
+  },
+  "ASTC": {
+   "segs": 1,
+   "bars": 10539
+  },
+  "RXT": {
+   "segs": 1,
+   "bars": 38817
+  },
+  "MNTS": {
+   "segs": 1,
+   "bars": 25200
+  },
+  "MRAM": {
+   "segs": 1,
+   "bars": 24210
+  },
+  "STRL": {
+   "segs": 1,
+   "bars": 19321
+  },
+  "INHD": {
+   "segs": 1,
+   "bars": 1624
+  },
+  "SDOT": {
+   "segs": 1,
+   "bars": 17991
+  },
+  "CAST": {
+   "segs": 1,
+   "bars": 16507
+  },
+  "VELO": {
+   "segs": 1,
+   "bars": 23746
+  },
+  "TNGX": {
+   "segs": 1,
+   "bars": 20285
+  },
+  "OUST": {
+   "segs": 1,
+   "bars": 35938
+  },
+  "CBRS": {
+   "segs": 1,
+   "bars": 27598
+  },
+  "VEEE": {
+   "segs": 1,
+   "bars": 8865
+  },
+  "AEHR": {
+   "segs": 1,
+   "bars": 34076
+  },
+  "SHAZ": {
+   "segs": 1,
+   "bars": 29499
+  },
+  "PENG": {
+   "segs": 2,
+   "bars": 46341
+  },
+  "UCTT": {
+   "segs": 1,
+   "bars": 18916
+  },
+  "FORM": {
+   "segs": 1,
+   "bars": 19611
+  },
+  "AMLX": {
+   "segs": 1,
+   "bars": 19010
+  },
+  "TWST": {
+   "segs": 1,
+   "bars": 35733
+  },
+  "SITM": {
+   "segs": 1,
+   "bars": 17500
+  },
+  "PURR": {
+   "segs": 1,
+   "bars": 49874
+  },
+  "GRML": {
+   "segs": 1,
+   "bars": 23204
+  },
+  "GLND": {
+   "segs": 1,
+   "bars": 23392
+  },
+  "KOD": {
+   "segs": 1,
+   "bars": 17716
+  },
+  "LQDA": {
+   "segs": 1,
+   "bars": 20617
+  },
+  "RARE": {
+   "segs": 1,
+   "bars": 22306
+  },
+  "TTAN": {
+   "segs": 1,
+   "bars": 20909
+  },
+  "FRVO": {
+   "segs": 1,
+   "bars": 23942
+  },
+  "ALHC": {
+   "segs": 1,
+   "bars": 21692
+  },
+  "SLN": {
+   "segs": 1,
+   "bars": 15986
+  },
+  "XP": {
+   "segs": 1,
+   "bars": 22539
+  },
+  "BRZE": {
+   "segs": 1,
+   "bars": 19770
+  },
+  "TTMI": {
+   "segs": 1,
+   "bars": 21971
+  },
+  "SGRY": {
+   "segs": 1,
+   "bars": 18037
+  },
+  "IRON": {
+   "segs": 1,
+   "bars": 14398
+  },
+  "SPY": {
+   "segs": 1,
+   "bars": 1152880
+  },
+  "QQQ": {
+   "segs": 1,
+   "bars": 1187315
+  }
+ },
+ "requests": 5346
+}
