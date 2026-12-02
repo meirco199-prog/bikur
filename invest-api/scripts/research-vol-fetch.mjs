@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// מניות תנודתיות (invest/docs/research/volatile/PROTOCOL_v1.0.md) — הורדה למטמון הפרטי של Actions (לא לריפו). עד 31/12/2024 בלבד.
+// מניות תנודתיות (invest/docs/research/volatile/PROTOCOL_v1.0.md) — הורדה למטמון הפרטי של Actions (לא לריפו). עד 30/11/2026 (2025–2026 נפתחו באישור מאיר 2/12/2026, PROTOCOL_v1.1).
 // 1) רשימת מניות נאסד"ק מ-Alpaca (פעילות + שנמחקו). 2) נרות יומיים מתואמים לכולן 2019→2024 → יקום חודשי: 15 התנודתיות ביותר
 //    (סטיית תקן של 21 תשואות יומיות) מבין מניות במחיר ≥ 5$ ומחזור ממוצע ≥ 100 מיליון $ ביום. 3) למניות שנבחרו: נרות יומיים
 //    (מתואמים + גולמיים), נרות דקה גולמיים 04:00–16:00 לחודשי הבחירה (+ 45 יום לפני), פיצולים. 4) SPY ו-QQQ. לריפו: רק data-audit.json.
@@ -10,7 +10,7 @@ import { selectUniverse, UNIVERSE } from '../engine/volatile.js';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const DATA = arg('--data'), AUDIT = 'invest/docs/research/volatile/results';
-const FIRST = '2019-01-01', LAST = '2024-12-31', LAST_KEY = 20241231;
+const FIRST = '2019-01-01', LAST = '2026-11-30', LAST_KEY = 20261130;
 const K = process.env.ALPACA_KEY_ID, S = process.env.ALPACA_SECRET_KEY;
 if (!K || !S){ console.error('חסרים ALPACA_KEY_ID / ALPACA_SECRET_KEY'); process.exit(2); }
 const H = { 'APCA-API-KEY-ID': K, 'APCA-API-SECRET-KEY': S }, B = 'https://data.alpaca.markets';
@@ -60,7 +60,7 @@ async function main(){
   for (const d of ['dall', 'draw', 'daily', 'raw', 'minute']) mkdirSync(join(DATA, d), { recursive: true });
   mkdirSync(AUDIT, { recursive: true });
   if (existsSync(join(DATA, 'complete.flag'))){ log('במטמון'); return; }
-  const audit = { protocol: 'volatile v1.0', fetchedAt: new Date().toISOString(), last: LAST, source: 'Alpaca SIP' };
+  const audit = { protocol: 'volatile v1.1', fetchedAt: new Date().toISOString(), last: LAST, source: 'Alpaca SIP' };
   // 1. רשימת מניות נאסד"ק
   let A = existsSync(join(DATA, 'assets.json')) ? JSON.parse(readFileSync(join(DATA, 'assets.json'), 'utf8')) : null;
   if (!A){ A = await assets(); writeFileSync(join(DATA, 'assets.json'), JSON.stringify(A)); }

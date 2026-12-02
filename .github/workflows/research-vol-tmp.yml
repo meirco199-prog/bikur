@@ -24,12 +24,12 @@ jobs:
       - name: unit tests
         run: node --test invest-api/tests/research-volatile.test.mjs
       - uses: actions/cache/restore@v4
-        with: { path: ~/voldata, key: 'vol-data-v1-${{ github.run_id }}', restore-keys: vol-data-v1- }
+        with: { path: ~/voldata, key: 'vol-data-v2-${{ github.run_id }}', restore-keys: vol-data-v2- }
       - name: fetch (skips what is cached)
         run: node --max-old-space-size=6500 invest-api/scripts/research-vol-fetch.mjs --data ~/voldata
       - uses: actions/cache/save@v4
         if: always()
-        with: { path: ~/voldata, key: 'vol-data-v1-${{ github.run_id }}' }
+        with: { path: ~/voldata, key: 'vol-data-v2-${{ github.run_id }}' }
       - name: run
         if: steps.cmd.outputs.cmd == 'run'
         run: node --max-old-space-size=6500 invest-api/scripts/research-vol-run.mjs --data ~/voldata

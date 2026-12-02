@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// מניות תנודתיות (invest/docs/research/volatile/PROTOCOL_v1.0.md) — הרצה אחת על נתוני המטמון. עד 31/12/2024 בלבד.
+// מניות תנודתיות (invest/docs/research/volatile/PROTOCOL_v1.0.md) — הרצה אחת על נתוני המטמון. תקופה ראשית 2020–2024 (קריטריון נעול), מבחן 2025-01..2026-11 (PROTOCOL_v1.1).
 // לכל משפחה × יקום (15/10/5): עסקאות → חשבון של 100,000$ (עד 5 פוזיציות של 20,000$) + סטטיסטיקה לכל עסקה → דוח מצטבר לריפו.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -9,7 +9,7 @@ import { COST, dailyPnl, seriesStats, tradeStats, holm } from '../engine/volatil
 import { UNIVERSE } from '../engine/volatile.js';
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
-const DATA = arg('--data'), OUT = 'invest/docs/research/volatile/results', LAST_KEY = 20241231;
+const DATA = arg('--data'), OUT = 'invest/docs/research/volatile/results', LAST_KEY = 20261130, P1_END = 20241231;
 const log = (...a) => console.error(new Date().toISOString().slice(11, 19), ...a);
 const rd = (...p) => JSON.parse(readFileSync(join(DATA, ...p), 'utf8'));
 
@@ -82,36 +82,41 @@ async function main(){
     }
     if (++done % 25 === 0) log('intraday', done, '/', Object.keys(stock).length);
   }
-  // ---- סיכום ----
+  // ---- סיכום: תקופה ראשית 2020–2024 (קריטריון נעול, v1.0) ומבחן 2025-01..2026-11 (v1.1) ----
+  const P1 = (x) => x.filter(([k]) => k <= P1_END), P2 = (x) => x.filter(([k]) => k > P1_END);
   const rows = [];
   for (const F of FAMILIES) for (const N of UNIVERSE.SUBS){
     const all = trades[`${F.id}|${N}`] || [];
     const acct = F.kind === 'intraday' ? capacity(all, F.slotN ? N : SLOTS) : all;   // יומיות: הגודל נקבע במשפחה (מנות), בלי תקרת 5
     const ser = Object.fromEntries(COST.BPS.map((b) => [b, dailyPnl(acct, b, cal)]));
-    const st = Object.fromEntries(COST.BPS.map((b) => [b, seriesStats(ser[b], { boot: b === COST.DECIDE ? 2000 : 0 })]));
-    const tr = Object.fromEntries(COST.BPS.map((b) => [b, tradeStats(all, b)]));
-    rows.push({ fam: F.id, name: F.name, N, nAll: all.length, nAcct: acct.length, st, tr });
+    const boot = (b) => ({ boot: b === COST.DECIDE ? 2000 : 0 });
+    const st = Object.fromEntries(COST.BPS.map((b) => [b, seriesStats(P1(ser[b]), boot(b))]));
+    const st2 = Object.fromEntries(COST.BPS.map((b) => [b, seriesStats(P2(ser[b]), boot(b))]));
+    const tr = Object.fromEntries(COST.BPS.map((b) => [b, tradeStats(all.filter((t) => t.key <= P1_END), b)]));
+    const tr2 = Object.fromEntries(COST.BPS.map((b) => [b, tradeStats(all.filter((t) => t.key > P1_END), b)]));
+    const years = seriesStats(ser[COST.DECIDE], { boot: 0 }).years;
+    rows.push({ fam: F.id, name: F.name, N, nAll: all.filter((t) => t.key <= P1_END).length, nAll2: all.filter((t) => t.key > P1_END).length, nAcct: acct.length, st, st2, tr, tr2, years });
   }
-  // בנצ'מרקים: החזקת היקום במשקל שווה (איזון חודשי) ו-QQQ
-  const bench = benchmarks(ctx);
+  const bench = benchmarks(ctx, P1, P2);
   const ps = holm(rows.map((r) => r.st[COST.DECIDE].p ?? 1)); rows.forEach((r, i) => { r.pHolm = ps[i]; });
-  const qqqSharpe = bench.QQQ.sharpe;
   for (const r of rows){
     const d = r.st[COST.DECIDE], hi = r.st[20];
-    r.crit = { A: d.annPct > 0 && r.pHolm < 0.05, B: d.posYears >= 4, C: hi.annPct > 0, D: d.sharpe > qqqSharpe };
+    r.crit = { A: d.annPct > 0 && r.pHolm < 0.05, B: d.posYears >= 4, C: hi.annPct > 0, D: d.sharpe > bench.p1.QQQ.sharpe };
     r.pass = Object.values(r.crit).every(Boolean);
+    const e = r.st2[COST.DECIDE];
+    r.test = e.annPct > 0 && r.st2[20].annPct > 0 && e.sharpe > bench.p2.QQQ.sharpe;   // v1.1: מחזיקה במבחן
   }
-  writeFileSync(join(OUT, 'run1.json'), JSON.stringify({ protocol: 'volatile v1.0', rows, bench }, null, 1));
+  writeFileSync(join(OUT, 'run1.json'), JSON.stringify({ protocol: 'volatile v1.1', rows, bench }, null, 1));
   writeFileSync(join(OUT, 'run1.md'), report(rows, bench));
   console.log(report(rows, bench).slice(0, 6000));
 }
 
-function benchmarks({ cal, months, stock, mkt, ymOf }){
-  const out = {};
-  const ser = (rets) => seriesStats(cal.map((k, i) => [k, (rets[i] || 0) * COST.capital]), { boot: 0 });
+function benchmarks({ cal, months, stock, mkt, ymOf }, P1, P2){
+  const series = {};
   const r = (D, k) => { const j = D.idx.get(k); return j > 0 ? D.daily[j][4] / D.daily[j - 1][4] - 1 : 0; };
-  out.QQQ = ser(cal.map((k) => r(mkt.QQQ, k)));
-  out.SPY = ser(cal.map((k) => r(mkt.SPY, k)));
+  const toSer = (rets) => cal.map((k, i) => [k, (rets[i] || 0) * COST.capital]);
+  series.QQQ = toSer(cal.map((k) => r(mkt.QQQ, k)));
+  series.SPY = toSer(cal.map((k) => r(mkt.SPY, k)));
   for (const N of UNIVERSE.SUBS){
     // משקל שווה, נקנה בסגירת יום ההחלטה; עלות 10 נ"ב לצד על המחזור החודשי
     const rets = cal.map((k, i) => {
@@ -121,24 +126,33 @@ function benchmarks({ cal, months, stock, mkt, ymOf }){
       if (i === 0 || ymOf(cal[i - 1]) !== ymOf(k)){ const prev = i ? new Set((months[ymOf(cal[i - 1])] || []).slice(0, N).map((x) => x.s)) : new Set(); const turn = list.filter((x) => !prev.has(x.s)).length / N; ret -= 2 * turn * COST.DECIDE / 1e4; }
       return ret;
     });
-    out['hold' + N] = ser(rets);
+    series['החזקת ' + N] = toSer(rets);
   }
-  return out;
+  const st = (f) => Object.fromEntries(Object.entries(series).map(([k, v]) => [k, seriesStats(f(v), { boot: 0 })]));
+  return { p1: st(P1), p2: st(P2), years: Object.fromEntries(Object.entries(series).map(([k, v]) => [k, seriesStats(v, { boot: 0 }).years])) };
 }
 
 function report(rows, bench){
   const f = (x, d = 1) => (x == null || !Number.isFinite(x) ? '—' : x.toFixed(d));
+  const YRS = [2020, 2021, 2022, 2023, 2024, 2025, 2026];
   const L = [];
-  L.push('# מניות תנודתיות — הרצה 1 (PROTOCOL_v1.0)', '', `עלות להחלטה: ${COST.DECIDE} נ"ב לצד + עמלה. חשבון 100,000$, עד ${SLOTS} פוזיציות של 20,000$. 2020–2024.`, '');
-  L.push('## השוואה', '', '| | שנתי % | שארפ | ירידה מקס % |', '|---|---|---|---|');
-  for (const [k, v] of Object.entries(bench)) L.push(`| ${k} | ${f(v.annPct)} | ${f(v.sharpe, 2)} | ${f(v.maxDDPct)} |`);
-  L.push('', '## משפחות', '', '| משפחה | N | עסקאות (כולן / בחשבון) | גולמי נ"ב לעסקה | נטו נ"ב לעסקה | PF | שנתי % (0/5/10/20 נ"ב) | שארפ | ירידה % | שנים חיוביות | p | p אחרי Holm | עובר |', '|---|---|---|---|---|---|---|---|---|---|---|---|---|');
+  L.push('# מניות תנודתיות — הרצה 1 (PROTOCOL v1.0 + v1.1)', '', `עלות להחלטה: ${COST.DECIDE} נ"ב לצד + עמלה. חשבון 100,000$; תוך-יומיות: עד ${SLOTS} פוזיציות של 20,000$.`,
+    'תקופה ראשית 01/2020–12/2024 (קריטריון A–D נעול). מבחן 01/2025–11/2026 (נפתח באישור מאיר 2/12/2026).', '');
+  L.push('## השוואה', '', '| | 2020–2024 שנתי % | שארפ | ירידה מקס % | 2025–26 שנתי % | שארפ | ירידה מקס % |', '|---|---|---|---|---|---|---|');
+  for (const k of Object.keys(bench.p1)){ const a = bench.p1[k], b = bench.p2[k]; L.push(`| ${k} | ${f(a.annPct)} | ${f(a.sharpe, 2)} | ${f(a.maxDDPct)} | ${f(b.annPct)} | ${f(b.sharpe, 2)} | ${f(b.maxDDPct)} |`); }
+  L.push('', '## תקופה ראשית 2020–2024', '', '| משפחה | N | עסקאות (כולן / בחשבון, כל התקופות) | גולמי נ"ב לעסקה | נטו נ"ב לעסקה | PF | שנתי % (0/5/10/20 נ"ב) | שארפ | ירידה % | שנים חיוביות | p | p אחרי Holm | עובר |', '|---|---|---|---|---|---|---|---|---|---|---|---|---|');
   for (const r of rows){
     const d = r.st[COST.DECIDE], t = r.tr[COST.DECIDE];
     L.push(`| ${r.name} | ${r.N} | ${r.nAll} / ${r.nAcct} | ${f(r.tr[0].grossBps)} | ${f(t.avgBps)} | ${f(t.pf, 2)} | ${COST.BPS.map((b) => f(r.st[b].annPct)).join(' / ')} | ${f(d.sharpe, 2)} | ${f(d.maxDDPct)} | ${d.posYears}/5 | ${f(d.p, 3)} | ${f(r.pHolm, 3)} | ${r.pass ? '✅' : '❌ ' + Object.entries(r.crit).filter(([, v]) => !v).map(([k]) => k).join('')} |`);
   }
-  L.push('', '## לפי שנה (נטו, 10 נ"ב, % מההון)', '', '| משפחה | N | ' + [2020, 2021, 2022, 2023, 2024].join(' | ') + ' |', '|---|---|---|---|---|---|---|');
-  for (const r of rows) L.push(`| ${r.name} | ${r.N} | ${[2020, 2021, 2022, 2023, 2024].map((y) => f(r.st[COST.DECIDE].years[y])).join(' | ')} |`);
+  L.push('', '## מבחן 2025-01..2026-11', '', '| משפחה | N | עסקאות | גולמי נ"ב לעסקה | נטו נ"ב לעסקה | PF | שנתי % (0/5/10/20 נ"ב) | שארפ | ירידה % | p (בלי תיקון) | מחזיקה במבחן | עברה בראשית |', '|---|---|---|---|---|---|---|---|---|---|---|---|');
+  for (const r of rows){
+    const d = r.st2[COST.DECIDE], t = r.tr2[COST.DECIDE];
+    L.push(`| ${r.name} | ${r.N} | ${r.nAll2} | ${f(r.tr2[0].grossBps)} | ${f(t.avgBps)} | ${f(t.pf, 2)} | ${COST.BPS.map((b) => f(r.st2[b].annPct)).join(' / ')} | ${f(d.sharpe, 2)} | ${f(d.maxDDPct)} | ${f(d.p, 3)} | ${r.test ? '✅' : '❌'} | ${r.pass ? '✅' : '❌'} |`);
+  }
+  L.push('', '## לפי שנה (נטו, 10 נ"ב, % מההון; 2026 = ינואר–נובמבר)', '', '| | N | ' + YRS.join(' | ') + ' |', '|---|---|' + YRS.map(() => '---').join('|') + '|');
+  for (const [k, y] of Object.entries(bench.years)) L.push(`| ${k} | | ${YRS.map((x) => f(y[x])).join(' | ')} |`);
+  for (const r of rows) L.push(`| ${r.name} | ${r.N} | ${YRS.map((y) => f(r.years[y])).join(' | ')} |`);
   return L.join('\n') + '\n';
 }
 
