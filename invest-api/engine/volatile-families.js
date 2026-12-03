@@ -90,7 +90,7 @@ function famB(ctx, day, needSpy){
   const p = pmLast(day, 565); if (p == null || !(p / day.prevClose - 1 <= -0.02)) return null;
   if (needSpy){ const q = ctx.spyPm.get(day.k); if (!(q <= -0.01)) return null; }
   const r = day.rth, e = pxOpenAt(r, 570), x = pxOpenAt(r, 600); if (!e || !x || e.t > 575) return null;
-  return tr(day, e.i, e.px, { px: x.px, t: x.t, why: 'time' });
+  return { ...tr(day, e.i, e.px, { px: x.px, t: x.t, why: 'time' }), pm: p / day.prevClose - 1 };   // pm — לאבחון בלבד
 }
 // מסלול ג' — עלייה של 4%+ שנבנית (pm-virtual.js FROZEN): כניסה ב-10:00 אם מעל הפתיחה ומעל VWAP, יציאה ב-15:55
 function famC(ctx, day){

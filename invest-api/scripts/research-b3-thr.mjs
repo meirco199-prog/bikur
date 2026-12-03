@@ -1,26 +1,18 @@
 #!/usr/bin/env node
-// B3 — רגישות לסף של SPY (בדיעבד, לידיעה בלבד; לא חלק מהפרוטוקול). אותם אותות של B (מניה ≤ −2% עד 09:25), מסוננים לפי SPY ≤ סף.
+// B — ירידת המניה לפני הפתיחה × מצב השוק (SPY) — בדיעבד, לידיעה בלבד (בקשת מאיר 3/12/2026). מחירי דקה 09:30 → 10:00, 15 מניות.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { build } from './research-vol-run.mjs';
-import { capacity, SLOTS } from '../engine/volatile-families.js';
-import { dailyPnl, seriesStats, tradeStats } from '../engine/volatile-stats.js';
+import { tradeStats } from '../engine/volatile-stats.js';
 const DATA = process.argv[process.argv.indexOf('--data') + 1], OUT = 'invest/docs/research/volatile/results';
-const { ctx, trades, cal } = await build(DATA);
-const L = ['# B3 — רגישות לסף SPY (בדיעבד, לידיעה בלבד)', '', 'מחירי דקה (פתיחת נר 09:30 → פתיחת נר 10:00), 10 נ"ב לצד + עמלה, 100,000$, עד 5 × 20,000$. 15 מניות. ימי אירוע = ימים עם אות.', '',
-  '| סף SPY | תקופה | ימים | עסקאות | ברוטו נ"ב | נטו נ"ב | שנתי % | שארפ | ירידה מקס % | p |', '|---|---|---|---|---|---|---|---|---|---|'];
-for (const thr of [-0.01, -0.008, -0.007, -0.005, -0.003]){
-  for (const [lab, lo, hi] of [['2020–2024', 0, 20241231], ['2025–11/2026', 20250101, 99999999], ['הכל', 0, 99999999]]){
-    const all = (trades['or_B|15'] || []).filter((t) => (ctx.spyPm.get(t.key) ?? 0) <= thr && t.key >= lo && t.key <= hi);
-    const acct = capacity(all, SLOTS), c = cal.filter((k) => k >= lo && k <= hi);
-    const st = seriesStats(dailyPnl(acct, 10, c), { boot: 2000 }), tr = tradeStats(all, 10), g = tradeStats(all, 0);
-    L.push(`| ${(thr * 100).toFixed(1)}% | ${lab} | ${new Set(all.map((t) => t.key)).size} | ${all.length} | ${g.grossBps.toFixed(0)} | ${tr.avgBps.toFixed(0)} | ${st.annPct.toFixed(1)} | ${st.sharpe.toFixed(2)} | ${st.maxDDPct.toFixed(1)} | ${(st.p ?? 1).toFixed(3)} |`);
-  }
+const { ctx, trades } = await build(DATA);
+const T = (trades['or_B|15'] || []).map((t) => ({ ...t, spy: ctx.spyPm.get(t.key) }));
+const SB = [['SPY כמעט לא זז (מעל −0.3%)', -0.003, 9], ['SPY −0.3% עד −1%', -0.01, -0.003], ['SPY −1% ומטה', -9, -0.01]];
+const PB = [['מניה −2% עד −5%', -0.05, -0.02], ['מניה −5% עד −8%', -0.08, -0.05], ['מניה −8% ומטה', -9, -0.08]];
+const L = ['# ירידת המניה לפני הפתיחה × מצב השוק (בדיעבד, לידיעה)', '', 'קנייה בפתיחת נר 09:30, מכירה בפתיחת נר 10:00. נטו = 10 נ"ב לצד + עמלה. 15 המניות התנודתיות, 01/2020–11/2026.', '',
+  '| שוק | מניה | תקופה | עסקאות | ימים | ברוטו % | נטו % | מרוויחות % |', '|---|---|---|---|---|---|---|---|'];
+for (const [sl, sa, sb] of SB) for (const [pl, pa, pb] of PB) for (const [yl, lo, hi] of [['2020–2024', 0, 20241231], ['2025–26', 20250101, 99999999]]){
+  const x = T.filter((t) => t.spy != null && t.spy > sa && t.spy <= sb && t.pm > pa && t.pm <= pb && t.key >= lo && t.key <= hi);
+  const g = tradeStats(x, 0), n = tradeStats(x, 10);
+  L.push(`| ${sl} | ${pl} | ${yl} | ${x.length} | ${new Set(x.map((t) => t.key)).size} | ${(g.grossBps / 100).toFixed(2)} | ${(n.avgBps / 100).toFixed(2)} | ${x.length ? (x.filter((t) => t.ret > 0).length / x.length * 100).toFixed(0) : '—'} |`);
 }
-// רצועות: ימים שבהם SPY בין הספים בלבד
-L.push('', '## רק הימים שבין הספים', '', '| SPY בין | ימים | עסקאות | ברוטו נ"ב | נטו נ"ב |', '|---|---|---|---|---|');
-for (const [a, b] of [[-0.01, -0.007], [-0.007, -0.005], [-0.005, -0.003]]){
-  const all = (trades['or_B|15'] || []).filter((t) => { const p = ctx.spyPm.get(t.key) ?? 0; return p > a && p <= b; });
-  const tr = tradeStats(all, 10), g = tradeStats(all, 0);
-  L.push(`| ${(a * 100).toFixed(1)}% עד ${(b * 100).toFixed(1)}% | ${new Set(all.map((t) => t.key)).size} | ${all.length} | ${g.grossBps.toFixed(0)} | ${tr.avgBps.toFixed(0)} |`);
-}
-mkdirSync(OUT, { recursive: true }); writeFileSync(`${OUT}/b3-threshold.md`, L.join('\n') + '\n'); console.log(L.join('\n'));
+mkdirSync(OUT, { recursive: true }); writeFileSync(`${OUT}/b-drop-by-market.md`, L.join('\n') + '\n'); console.log(L.join('\n'));

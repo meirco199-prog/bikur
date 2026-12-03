@@ -1,0 +1,23 @@
+# זמני — ירידת מניה × שוק (בדיעבד, לידיעה). קריאה בלבד מהמטמון. יוסר מיד אחרי הריצה.
+name: research-vol-tmp
+on:
+  push:
+    branches: [research/daytrading]
+    paths: ['.github/volatile/command']
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/cache/restore@v4
+        with: { path: ~/voldata, key: vol-data-v2-none, restore-keys: vol-data-v2- }
+      - run: node --max-old-space-size=6500 invest-api/scripts/research-b3-thr.mjs --data ~/voldata
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add invest/docs/research/volatile/results/b-drop-by-market.md
+          git commit -m "ops: ירידת מניה × שוק (ריצה ${GITHUB_RUN_ID})" || exit 0
+          for i in 1 2 3; do git pull --rebase origin research/daytrading && git push origin HEAD:research/daytrading && break; sleep 5; done
