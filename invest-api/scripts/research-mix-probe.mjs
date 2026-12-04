@@ -1,32 +1,30 @@
 #!/usr/bin/env node
-// בדיקת זמינות מקורות נתונים לבדיקה לאחור של תמהיל החברה (2000–2026). קריאה בלבד, בלי מפתחות.
+// בדיקת זמינות מקורות (סבב 2) — תמהיל החברה. קריאה בלבד, בלי מפתחות.
 import { writeFileSync, mkdirSync } from 'node:fs';
 mkdirSync('invest/docs/research/mix', { recursive: true });
-const T = (d) => d.toISOString().slice(0, 10);
-const today = T(new Date());
+const end = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+const ms = (code, v, cur, freq, start = '19981231') => `https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=${cur}&index_variant=${v}&start_date=${start}&end_date=${end}&data_frequency=${freq}&index_codes=${code}`;
+const B = 'https://edge.boi.org.il/FusionEdgeServer/sdmx/v2';
 const U = {
-  msci_acwi_grtr_ils: `https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=ILS&index_variant=GRTR&start_date=19991231&end_date=${today.replace(/-/g,'')}&data_frequency=DAILY&index_codes=892400`,
-  msci_acwi_netr_usd: `https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=NETR&start_date=19991231&end_date=${today.replace(/-/g,'')}&data_frequency=DAILY&index_codes=892400`,
-  msci_israel_grtr_ils: `https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=ILS&index_variant=GRTR&start_date=19991231&end_date=${today.replace(/-/g,'')}&data_frequency=DAILY&index_codes=937600`,
-  boi_usdils: 'https://edge.boi.org.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/EXR/1.0/RER_USD_ILS?startperiod=1999-12-01&format=csv',
-  boi_dataflows: 'https://edge.boi.org.il/FusionEdgeServer/sdmx/v2/structure/dataflow/BOI.STATISTICS?format=sdmx-json',
-  lbma_gold_pm: 'https://prices.lbma.org.uk/json/gold_pm.json',
-  fred_gold: 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=GOLDPMGBD228NLBM',
-  fred_il_rate: 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01ILM156N',
-  fred_il_cpi: 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=ISRCPIALLMINMEI',
-  tase_openapi: 'https://openapi.tase.co.il/tase/prod/api/v1/indices/eod/history/ten-years/by-index?indexId=137',
-  tase_api: 'https://api.tase.co.il/api/index/historydata?indexId=137&pType=8&cl=0&dFrom=01/01/2000&dTo=31/12/2001',
-  tase_market: 'https://market.tase.co.il/he/market_data/index/137/major_data',
-  stooq_xauusd: 'https://stooq.com/q/d/l/?s=xauusd&i=d',
-  stooq_ta125: 'https://stooq.com/q/d/l/?s=^ta125&i=d',
+  acwi_grtr_usd_d: ms(892400, 'GRTR', 'USD', 'DAILY'),
+  acwi_netr_usd_m: ms(892400, 'NETR', 'USD', 'END_OF_MONTH'),
+  world_netr_usd_d: ms(990100, 'NETR', 'USD', 'DAILY'),
+  acwi_strd_usd_d: ms(892400, 'STRD', 'USD', 'DAILY'),
+  israel_netr_usd_d: ms(937600, 'NETR', 'USD', 'DAILY'),
+  israel_grtr_usd_d: ms(937600, 'GRTR', 'USD', 'DAILY'),
+  boi_zcm: `${B}/data/dataflow/BOI.STATISTICS/ZCM/1.0?startperiod=2026-11-01&format=csv`,
 };
-let out = `# בדיקת זמינות מקורות — ${new Date().toISOString()}\n\n`;
+let out = `# בדיקת זמינות מקורות, סבב 2 — ${new Date().toISOString()}\n\n`;
+async function get(url){ const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (research)' }, signal: AbortSignal.timeout(60000) }); return [r.status, await r.text()]; }
 for (const [k, url] of Object.entries(U)){
-  try {
-    const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (research)', Accept: '*/*' }, signal: AbortSignal.timeout(45000) });
-    const t = await r.text();
-    out += `## ${k}\nHTTP ${r.status}, ${t.length} תווים\n\`\`\`\n${t.slice(0, 600).replace(/```/g, "'''")}\n\`\`\`\n…סוף: \`${t.slice(-200).replace(/`/g, "'").replace(/\n/g, ' ')}\`\n\n`;
+  try { const [s, t] = await get(url); let first = '', last = '', n = '';
+    try { const j = JSON.parse(t); const L = j.indexes.INDEX_LEVELS; n = L.length; first = JSON.stringify(L[0]); last = JSON.stringify(L.at(-1)); } catch { first = t.slice(0, 500); last = t.slice(-300); }
+    out += `## ${k}\nHTTP ${s}, נקודות ${n}\nראשון: ${first}\nאחרון: ${last}\n\n`;
   } catch (e){ out += `## ${k}\nשגיאה: ${e.message}\n\n`; }
 }
-writeFileSync('invest/docs/research/mix/probe.md', out);
-console.log(out.slice(0, 4000));
+// רשימת כל ה-dataflows של בנק ישראל
+try { const [s, t] = await get(`${B}/structure/dataflow/BOI.STATISTICS?format=sdmx-json`); const j = JSON.parse(t);
+  out += `## boi dataflows (${s})\n`; for (const d of j.data.dataflows) out += `- ${d.id}: ${d.names?.en || d.name} | ${d.names?.he || ''}\n`; out += '\n';
+} catch (e){ out += `## boi dataflows\nשגיאה: ${e.message}\n\n`; }
+writeFileSync('invest/docs/research/mix/probe2.md', out);
+console.log(out.slice(0, 6000));
