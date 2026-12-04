@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // בדיקת זמינות מקורות נתונים לבדיקה לאחור של תמהיל החברה (2000–2026). קריאה בלבד, בלי מפתחות.
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, mkdirSync } from 'node:fs';
+mkdirSync('invest/docs/research/mix', { recursive: true });
 const T = (d) => d.toISOString().slice(0, 10);
 const today = T(new Date());
 const U = {
