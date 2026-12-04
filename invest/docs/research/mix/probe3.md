@@ -1,0 +1,3533 @@
+# סבב 3 — SECDWH — 2026-12-04T06:04:55.746Z
+
+## נתונים 20/11/2026 ואילך: HTTP 200, 167 שורות
+כותרת: SERIES_CODE,FREQ,DATA_TYPE,COMP_CATEGORY,COMP_NAME,INDEXATION_TYPE,SEC_RANK_GROUP,TIME_TO_MATURITY,ISSUER_SECTOR,ISSUER_ACTIVITY_TASE,ISSUER_ACTIVITY_CBS_2011,ISSUER_RESIDENCY,SECURITY_TYPE,IR_FV_TYPE,TYPE_PROCESSING,COMP_OWNER,ORIGINAL_CODE,INSTR_ASSET,DATA_SOURCE,TIME_COLLECT,UNIT_MEASURE,UNIT_MULT,CONF_STATUS,PUB_WEBSITE,TIME_PERIOD,OBS_VALUE,RELEASE_STATUS
+
+סדרות שונות: 12
+
+- DWH_SRC_0340,D,YTM,GB_MK,BS103,NI,_Z,M001,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_01M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.341064453125,
+- DWH_SRC_0341,D,YTM,GB_MK,BS104,NI,_Z,M002,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_02M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.13627243042,
+- DWH_SRC_0342,D,YTM,GB_MK,BS105,NI,_Z,M003,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_03M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.1066226959229,
+- DWH_SRC_0345,D,YTM,GB_MK,BS108,NI,_Z,M006,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_06M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.071255683899,
+- DWH_SRC_0343,D,YTM,GB_MK,BS106,NI,_Z,M004,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_04M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.1329917907716,
+- DWH_SRC_0349,D,YTM,GB_MK,BS112,NI,_Z,M010,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_10M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.104751110077,
+- DWH_SRC_0346,D,YTM,GB_MK,BS109,NI,_Z,M007,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_07M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.0938386917115,
+- DWH_SRC_0350,D,YTM,GB_MK,BS113,NI,_Z,M011,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_11M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.1063890457154,
+- DWH_SRC_0344,D,YTM,GB_MK,BS107,NI,_Z,M005,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_05M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.0689954757692,
+- DWH_SRC_0351,D,YTM,GB_MK,BS114,NI,_Z,M012,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_12M.D,F3,BOI,A,PT,0,F,Y,2026-11-20,3.0971717834474,
+- DWH_SRC_0348,D,YTM,GB_MK,BS111,NI,_Z,M009,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_09M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.1297397613526,
+- DWH_SRC_0347,D,YTM,GB_MK,BS110,NI,_Z,M008,S121,_Z,_Z,W2,B08,C,AVG_W_MV,BOI,TSB_BAGR_MAKAM_08M.D,F3,BOI,V,PT,0,F,Y,2026-11-20,3.0987262725831,
+
+## מבנה (HTTP 200)
+### CL_ADJUSTMENT: Adjustment indicator
+- _Z: Not applicable | 
+- T: Trend | 
+- C: Trend-cycle data, calendar adjusted | 
+- R: Trend-cycle data, not calendar adjusted | 
+- K: Calendar component | 
+- X: Seasonal component | 
+- M: Seasonal and calendar components | 
+- I: Irregular component | 
+- N: Neither seasonally adjusted nor calendar adjusted data | 
+- S: Seasonally adjusted data, not calendar adjusted | 
+- W: Calendar adjusted data, not seasonally adjusted | 
+- Y: Calendar and seasonally adjusted data | 
+- N_A1: Neither seasonally adjusted nor calendar adjusted data, Average, period on period | 
+- N_A12: Neither seasonally adjusted nor calendar adjusted data, 12-period moving average | 
+- N_A3: Neither seasonally adjusted nor calendar adjusted data, 3-period moving average | 
+- N_A4: Neither seasonally adjusted nor calendar adjusted data, 4-period moving average | 
+- N_A6: Neither seasonally adjusted nor calendar adjusted data, 6-period moving average | 
+- N_C12: Neither seasonally adjusted nor calendar adjusted data, 12-period cumulated sum | 
+- N_C16: Neither seasonally adjusted nor calendar adjusted data, 16 period cumulated sum | 
+- N_C3: Neither seasonally adjusted nor calendar adjusted data, 3-period cumulated sum | 
+- N_C4: Neither seasonally adjusted nor calendar adjusted data, 4-period cumulated sum | 
+- N_C4G: Neither seasonally adjusted nor calendar adjusted data, Growth rate, period on period, over 4-period cumulated sum | 
+- N_C6: Neither seasonally adjusted nor calendar adjusted data, 6-period cumulated sum | 
+- N_CY: Neither seasonally adjusted nor calendar adjusted data, Cumulated sum, over 1 year | 
+- N_D1: Neither seasonally adjusted nor calendar adjusted data, Differences, period on period, first order | 
+- N_D1D1: Neither seasonally adjusted nor calendar adjusted data, Differences, period on period, second order | 
+- N_D4: Neither seasonally adjusted nor calendar adjusted data, Difference period on 4 periods, first order | 
+- N_DY: Neither seasonally adjusted nor calendar adjusted data, Difference, over 1 year | 
+- N_F1: Neither seasonally adjusted nor calendar adjusted data, Growth rate, flow over stock, period on period | 
+- N_F12: Neither seasonally adjusted nor calendar adjusted data, Growth rate, flow over stock over 12 periods | 
+- N_F3: Neither seasonally adjusted nor calendar adjusted data, Growth rate , flow over stock ,over 3 periods | 
+- N_F4: Neither seasonally adjusted nor calendar adjusted data, Growth rate , flow over stock over 4 periods | 
+- N_F6: Neither seasonally adjusted nor calendar adjusted data, Growth rate, flow over stock over 6 periods | 
+- N_FO1: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, flow over stock, period on period | 
+- N_FO12: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, flow over stock, over 12  periods | 
+- N_FO16: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, flow over stock, over 16 periods | 
+- N_FO3: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, flow over stock, over 3 periods | 
+- N_FO4: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, flow over stock, over 4 periods | 
+- N_FO6: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, flow over stock, over 6 periods | 
+- N_FY: Neither seasonally adjusted nor calendar adjusted data, Growth rate, flow over stock, over 1 year | 
+- N_G1: Neither seasonally adjusted nor calendar adjusted data, Growth rate, period on period | 
+- N_G10: Neither seasonally adjusted nor calendar adjusted data, Growth rate, over 10 periods | 
+- N_G12: Neither seasonally adjusted nor calendar adjusted data, Growth rate over 12 periods | 
+- N_G3: Neither seasonally adjusted nor calendar adjusted data, Growth rate over 3 periods | 
+- N_G3Y: Neither seasonally adjusted nor calendar adjusted data, Growth rate, over 3 years | 
+- N_G4: Neither seasonally adjusted nor calendar adjusted data, Growth rate over 4 periods | 
+- N_G4Y: Neither seasonally adjusted nor calendar adjusted data, Growth rate, over 4 years | 
+- N_G6: Neither seasonally adjusted nor calendar adjusted data, Growth rate over 6 periods | 
+- N_GC10Y: Neither seasonally adjusted nor calendar adjusted data, Compound growth rate, over 10 years | 
+- N_GC5Y: Neither seasonally adjusted nor calendar adjusted data, Compound growth rate, over 5 years | 
+- N_GO1: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, period on period | 
+- N_GO12: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, over 12 periods | 
+- N_GO3: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, over 3 periods | 
+- N_GO4: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, over  4 periods | 
+- N_GO6: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, over 6 periods | 
+- N_GOY: Neither seasonally adjusted nor calendar adjusted data, Contribution to growth rate, over 1 year | 
+- N_GR: Neither seasonally adjusted nor calendar adjusted data, Growth rate, over reference year | 
+- N_GY: Neither seasonally adjusted nor calendar adjusted data, Growth rate, over 1 year | 
+- N_LA: Neither seasonally adjusted nor calendar adjusted data, Annual levels | 
+- N_N: Neither seasonally adjusted nor calendar adjusted data, Non transformed data | 
+- N_R1: Neither seasonally adjusted nor calendar adjusted data, Revisions, difference to last transmission period | 
+- N_R2: Neither seasonally adjusted nor calendar adjusted data, Revisions, difference to last published values | 
+- N_P1: Neither seasonally adjusted nor calendar adjusted data, Period-on-period percentage change | 
+- N_PY: Neither seasonally adjusted nor calendar adjusted data, Year-on-year (annual) percentage change | 
+- N_PQ: Neither seasonally adjusted nor calendar adjusted data, Quarter-on-quarter percentage change | 
+- N_PM: Neither seasonally adjusted nor calendar adjusted data, Month-on-month percentage change | 
+- N_P3M: Neither seasonally adjusted nor calendar adjusted data, 3-month percentage change | 
+- N_P6M: Neither seasonally adjusted nor calendar adjusted data, 6-month percentage change | 
+- N_P3Y: Neither seasonally adjusted nor calendar adjusted data, 3-year percentage change | 
+- N_P5Y: Neither seasonally adjusted nor calendar adjusted data, 5-year percentage change | 
+- N_PT: Neither seasonally adjusted nor calendar adjusted data, Percentage of the total | 
+- S_A1: Seasonally adjusted data, not calendar adjusted, Average, period on period | 
+- S_A12: Seasonally adjusted data, not calendar adjusted, 12-period moving average | 
+- S_A3: Seasonally adjusted data, not calendar adjusted, 3-period moving average | 
+- S_A4: Seasonally adjusted data, not calendar adjusted, 4-period moving average | 
+- S_A6: Seasonally adjusted data, not calendar adjusted, 6-period moving average | 
+- S_C12: Seasonally adjusted data, not calendar adjusted, 12-period cumulated sum | 
+- S_C16: Seasonally adjusted data, not calendar adjusted, 16 period cumulated sum | 
+- S_C3: Seasonally adjusted data, not calendar adjusted, 3-period cumulated sum | 
+- S_C4: Seasonally adjusted data, not calendar adjusted, 4-period cumulated sum | 
+- S_C4G: Seasonally adjusted data, not calendar adjusted, Growth rate, period on period, over 4-period cumulated sum | 
+- S_C6: Seasonally adjusted data, not calendar adjusted, 6-period cumulated sum | 
+- S_CY: Seasonally adjusted data, not calendar adjusted, Cumulated sum, over 1 year | 
+- S_D1: Seasonally adjusted data, not calendar adjusted, Differences, period on period, first order | 
+- S_D1D1: Seasonally adjusted data, not calendar adjusted, Differences, period on period, second order | 
+- S_D4: Seasonally adjusted data, not calendar adjusted, Difference period on 4 periods, first order | 
+- S_DY: Seasonally adjusted data, not calendar adjusted, Difference, over 1 year | 
+- S_F1: Seasonally adjusted data, not calendar adjusted, Growth rate, flow over stock, period on period | 
+- S_F12: Seasonally adjusted data, not calendar adjusted, Growth rate, flow over stock over 12 periods | 
+- S_F3: Seasonally adjusted data, not calendar adjusted, Growth rate , flow over stock ,over 3 periods | 
+- S_F4: Seasonally adjusted data, not calendar adjusted, Growth rate , flow over stock over 4 periods | 
+- S_F6: Seasonally adjusted data, not calendar adjusted, Growth rate, flow over stock over 6 periods | 
+- S_FO1: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, flow over stock, period on period | 
+- S_FO12: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, flow over stock, over 12  periods | 
+- S_FO16: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, flow over stock, over 16 periods | 
+- S_FO3: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, flow over stock, over 3 periods | 
+- S_FO4: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, flow over stock, over 4 periods | 
+- S_FO6: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, flow over stock, over 6 periods | 
+- S_FY: Seasonally adjusted data, not calendar adjusted, Growth rate, flow over stock, over 1 year | 
+- S_G1: Seasonally adjusted data, not calendar adjusted, Growth rate, period on period | 
+- S_G10: Seasonally adjusted data, not calendar adjusted, Growth rate, over 10 periods | 
+- S_G12: Seasonally adjusted data, not calendar adjusted, Growth rate over 12 periods | 
+- S_G3: Seasonally adjusted data, not calendar adjusted, Growth rate over 3 periods | 
+- S_G3Y: Seasonally adjusted data, not calendar adjusted, Growth rate, over 3 years | 
+- S_G4: Seasonally adjusted data, not calendar adjusted, Growth rate over 4 periods | 
+- S_G4Y: Seasonally adjusted data, not calendar adjusted, Growth rate, over 4 years | 
+- S_G6: Seasonally adjusted data, not calendar adjusted, Growth rate over 6 periods | 
+- S_GC10Y: Seasonally adjusted data, not calendar adjusted, Compound growth rate, over 10 years | 
+- S_GC5Y: Seasonally adjusted data, not calendar adjusted, Compound growth rate, over 5 years | 
+- S_GO1: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, period on period | 
+- S_GO12: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, over 12 periods | 
+- S_GO3: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, over 3 periods | 
+- S_GO4: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, over  4 periods | 
+- S_GO6: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, over 6 periods | 
+- S_GOY: Seasonally adjusted data, not calendar adjusted, Contribution to growth rate, over 1 year | 
+- S_GR: Seasonally adjusted data, not calendar adjusted, Growth rate, over reference year | 
+- S_GY: Seasonally adjusted data, not calendar adjusted, Growth rate, over 1 year | 
+- S_LA: Seasonally adjusted data, not calendar adjusted, Annual levels | 
+- S_N: Seasonally adjusted data, not calendar adjusted, Non transformed data | 
+- S_R1: Seasonally adjusted data, not calendar adjusted, Revisions, difference to last transmission period | 
+- S_R2: Seasonally adjusted data, not calendar adjusted, Revisions, difference to last published values | 
+- S_P1: Seasonally adjusted data, not calendar adjusted, Period-on-period percentage change | 
+- S_PY: Seasonally adjusted data, not calendar adjusted, Year-on-year (annual) percentage change | 
+- S_PQ: Seasonally adjusted data, not calendar adjusted, Quarter-on-quarter percentage change | 
+- S_PM: Seasonally adjusted data, not calendar adjusted, Month-on-month percentage change | 
+- S_P3M: Seasonally adjusted data, not calendar adjusted, 3-month percentage change | 
+- S_P6M: Seasonally adjusted data, not calendar adjusted, 6-month percentage change | 
+- S_P3Y: Seasonally adjusted data, not calendar adjusted, 3-year percentage change | 
+- S_P5Y: Seasonally adjusted data, not calendar adjusted, 5-year percentage change | 
+- S_PT: Seasonally adjusted data, not calendar adjusted, Percentage of the total | 
+- S_ANN: Seasonally adjusted data, not calendar adjusted, Annualisation | 
+- S_L0: Seasonally adjusted data, not calendar adjusted, Level | 
+- S_INX: Seasonally adjusted data, not calendar adjusted, Index | 
+- S_T: Seasonally adjusted data, not calendar adjusted, Ratio | 
+- Y_A1: Calendar and seasonally adjusted data, Average, period on period | 
+- Y_A12: Calendar and seasonally adjusted data, 12-period moving average | 
+- Y_A3: Calendar and seasonally adjusted data, 3-period moving average | 
+- Y_A4: Calendar and seasonally adjusted data, 4-period moving average | 
+- Y_A6: Calendar and seasonally adjusted data, 6-period moving average | 
+- Y_C12: Calendar and seasonally adjusted data, 12-period cumulated sum | 
+- Y_C16: Calendar and seasonally adjusted data, 16 period cumulated sum | 
+- Y_C3: Calendar and seasonally adjusted data, 3-period cumulated sum | 
+- Y_C4: Calendar and seasonally adjusted data, 4-period cumulated sum | 
+- Y_C4G: Calendar and seasonally adjusted data, Growth rate, period on period, over 4-period cumulated sum | 
+- Y_C6: Calendar and seasonally adjusted data, 6-period cumulated sum | 
+- Y_CY: Calendar and seasonally adjusted data, Cumulated sum, over 1 year | 
+- Y_D1: Calendar and seasonally adjusted data, Differences, period on period, first order | 
+- Y_D1D1: Calendar and seasonally adjusted data, Differences, period on period, second order | 
+- Y_D4: Calendar and seasonally adjusted data, Difference period on 4 periods, first order | 
+- Y_DY: Calendar and seasonally adjusted data, Difference, over 1 year | 
+- Y_F1: Calendar and seasonally adjusted data, Growth rate, flow over stock, period on period | 
+- Y_F12: Calendar and seasonally adjusted data, Growth rate, flow over stock over 12 periods | 
+- Y_F3: Calendar and seasonally adjusted data, Growth rate , flow over stock ,over 3 periods | 
+- Y_F4: Calendar and seasonally adjusted data, Growth rate , flow over stock over 4 periods | 
+- Y_F6: Calendar and seasonally adjusted data, Growth rate, flow over stock over 6 periods | 
+- Y_FO1: Calendar and seasonally adjusted data, Contribution to growth rate, flow over stock, period on period | 
+- Y_FO12: Calendar and seasonally adjusted data, Contribution to growth rate, flow over stock, over 12  periods | 
+- Y_FO16: Calendar and seasonally adjusted data, Contribution to growth rate, flow over stock, over 16 periods | 
+- Y_FO3: Calendar and seasonally adjusted data, Contribution to growth rate, flow over stock, over 3 periods | 
+- Y_FO4: Calendar and seasonally adjusted data, Contribution to growth rate, flow over stock, over 4 periods | 
+- Y_FO6: Calendar and seasonally adjusted data, Contribution to growth rate, flow over stock, over 6 periods | 
+- Y_FY: Calendar and seasonally adjusted data, Growth rate, flow over stock, over 1 year | 
+- Y_G1: Calendar and seasonally adjusted data, Growth rate, period on period | 
+- Y_G10: Calendar and seasonally adjusted data, Growth rate, over 10 periods | 
+- Y_G12: Calendar and seasonally adjusted data, Growth rate over 12 periods | 
+- Y_G3: Calendar and seasonally adjusted data, Growth rate over 3 periods | 
+- Y_G3Y: Calendar and seasonally adjusted data, Growth rate, over 3 years | 
+- Y_G4: Calendar and seasonally adjusted data, Growth rate over 4 periods | 
+- Y_G4Y: Calendar and seasonally adjusted data, Growth rate, over 4 years | 
+- Y_G6: Calendar and seasonally adjusted data, Growth rate over 6 periods | 
+- Y_GC10Y: Calendar and seasonally adjusted data, Compound growth rate, over 10 years | 
+- Y_GC5Y: Calendar and seasonally adjusted data, Compound growth rate, over 5 years | 
+- Y_GO1: Calendar and seasonally adjusted data, Contribution to growth rate, period on period | 
+- Y_GO12: Calendar and seasonally adjusted data, Contribution to growth rate, over 12 periods | 
+- Y_GO3: Calendar and seasonally adjusted data, Contribution to growth rate, over 3 periods | 
+- Y_GO4: Calendar and seasonally adjusted data, Contribution to growth rate, over  4 periods | 
+- Y_GO6: Calendar and seasonally adjusted data, Contribution to growth rate, over 6 periods | 
+- Y_GOY: Calendar and seasonally adjusted data, Contribution to growth rate, over 1 year | 
+- Y_GR: Calendar and seasonally adjusted data, Growth rate, over reference year | 
+- Y_GY: Calendar and seasonally adjusted data, Growth rate, over 1 year | 
+- Y_LA: Calendar and seasonally adjusted data, Annual levels | 
+- Y_N: Calendar and seasonally adjusted data, Non transformed data | 
+- Y_R1: Calendar and seasonally adjusted data, Revisions, difference to last transmission period | 
+- Y_R2: Calendar and seasonally adjusted data, Revisions, difference to last published values | 
+- Y_P1: Calendar and seasonally adjusted data, Period-on-period percentage change | 
+- Y_PY: Calendar and seasonally adjusted data, Year-on-year (annual) percentage change | 
+- Y_PQ: Calendar and seasonally adjusted data, Quarter-on-quarter percentage change | 
+- Y_PM: Calendar and seasonally adjusted data, Month-on-month percentage change | 
+- Y_P3M: Calendar and seasonally adjusted data, 3-month percentage change | 
+- Y_P6M: Calendar and seasonally adjusted data, 6-month percentage change | 
+- Y_P3Y: Calendar and seasonally adjusted data, 3-year percentage change | 
+- Y_P5Y: Calendar and seasonally adjusted data, 5-year percentage change | 
+- Y_PT: Calendar and seasonally adjusted data, Percentage of the total | 
+- Y_ANN: Calendar and seasonally adjusted data, Annualisation | 
+- Y_L0: Calendar and seasonally adjusted data, Level | 
+- Y_INX: Calendar and seasonally adjusted data, Index | 
+- Y_T: Calendar and seasonally adjusted data, Ratio | 
+- WWWW: A new code | 
+### CL_CONF_STATUS: Confidentiality Status
+- D: Secondary confidentiality set by the sender, not for publication | 
+- S: Secondary confidentiality set and managed by the receiver, not for publication | 
+- A: Primary confidentiality due to small counts | 
+- O: Primary confidentiality due to dominance by one unit | 
+- T: Primary confidentiality due to dominance by two units | 
+- G: Primary confidentiality due to dominance by one or two units | 
+- M: Primary confidentiality due to data declared confidential based on other measures of concentration | 
+- F: Free (free for publication) | לא סודי
+- N: Not for publication, restricted for internal use only | סודי-פנימי (בתוך בנק ישראל)
+- C: Confidential statistical information | סודי
+- E: Not for publication, restricted for internal use only (equivalent to the code N) until the embargo time elapses, Free for publication (equivalent to the code F) after the embargo time elapses | 
+- RE: Confidential - Real economics unit, Information and Statistics department | סודי-היחידה לכלכלה הריאלית, מו"ס
+- _X: Not allocated | לא מוגדר באופן ספציפי
+- C_SUP_D821: Directive 821 | הוראה 821
+- C_SUP_D823: Directive 823 | הוראה 823
+- C_SUP_D838: Directive 838 | הוראה 838
+- C_SUP_D831: Directive 831 | הוראה 831
+- C_SUP_D876_D877: Directives 876, 877 | הוראות 876, 877
+- C_SUP_D827: Directive 827 | הוראה 827
+- CUR: Confidential - Currency department | סודי-מחלקת המטבע
+- C_SUP_D836: Directive 836 | הוראה 836
+- C_SUP_D856: Directive 856 | הוראה 856
+- C_SUP_D809: Directive 809 | הוראה 809
+- C_SUP_D844: Directive 844 | הוראה 844
+- C_SUP_820: Directive 820 | הוראה 820
+- C_SUP_D810C: Directive 810C | הוראה 810
+- C_SUP_D820: Directive 820 | הוראה 820
+- C_SUP_G: Banking Supervision - manual series | סדרות פיקוח ידניות שלא משויכות להוראה ספציפית
+- C_SUP_D828: Directive 828 | הוראה 828
+- C_SUP_D832: Directive 832 | הוראה 832
+- C_SUP_D842: Directive 842 | הוראה 842
+- IS: Confidential - Information and Statistics department | סודי-חטיבת מו"ס
+- C_SUP_D825: Directive 825 | הוראה 825
+- C_SUP_D869: Directive 869 | הוראה 869
+- C_SUP_D822: Directive 822 | הוראה 822
+- MON_B_D: Daily data for Monetary base | סדרות יומיות לבסיס הכסף
+- C_SUP_D839: Directive 839 | הוראה 839
+- C_SUP_D826: Directive 826 | הוראה 826
+- C_SUP_D884: Directive 884 | הוראה 884
+- PMT: Confidential - Payments and settlement systems dept | סודי - מחלקת מערכות תשלומים וסליקה
+- MRKT_LIQ: נתוני נזילות חטיבת השווקים | נתוני נזילות חטיבת השווקים
+- C_SUP_D810ED: Directive 810E and 810E | הוראה 810D והוראה 810E
+- MRKT_ITR: תיק היתרות - חטיבת השווקים | תיק היתרות - חטיבת השווקים
+- FC: Foreign Currency data | נתוני שוק מטח סודיים
+- C_SUP_871: Directive 871 | הוראה 871
+- C_SUP_D871: Directive 871D | הוראה 871D
+- FCU: Confidential - Foreign Currency markets unit, Information and Statistics department | סודי-היחידה לשוק מט"ח, מו"ס
+- MFN: Confidential - Mafan read only | סודי - מורשים לנתוני מפ"ן
+- C_SUP_D882: Directive 882D | הוראה 882D
+- C_SUP_D868: Directive 868D | הוראה 868D
+- CS: Credit Survey | סקר קציני אשראי
+- CCR_R: מאגר אשראי קמעונאי | מאגר אשראי קמעונאי
+- C_SUP_D899: הוראה 899 | הוראה 899
+- C_SUP_878: Directive 878 | הוראה 878
+- SHS_IIP: נתוני מערכת החזקות בני"ע הנדרשים ל-IIP | נתוני מערכת החזקות בני"ע הנדרשים ל-IIP
+- C_SUP_D824: Directive 824 | הוראה 824
+### CL_DATA_SOURCE: Data Source
+- BOI: Bank of Israel | 
+- CBS: Central Bureau of Statistics | 
+- NII: National Insurance Institute | 
+- II: Institutional Investors | 
+- MF: Ministry of Finance | 
+- TE: Tel Aviv Stock Exchange | 
+- CL: Bloomberg | 
+- NDS: New Data Source | 
+### CL_DATA_TYPE: Data Type
+- BAL: Balance | 
+- FLOW: Flow | 
+- INDEX: Index | 
+### CL_FREQ: Frequency
+- A: Annual | שנתי
+- S: Half-yearly, semester | חצי שנתי
+- Q: Quarterly | רבעוני
+- M: Monthly | חודשי
+- W: Weekly | שבועי
+- D: Daily | יומי
+- H: Hourly | שעתי
+- B: Daily – businessweek | 
+- N: Minutely | 
+- W2: Biweekly | דו שבועי
+- M_2: Semimonthly | חצי חודשי
+### CL_PRICE_BASE: Price Base
+- CUR: Current Prices | 
+- FIX: Fixed Prices | 
+- _Z: Not Applicable | 
+### CL_PUB_WEBSITE: Published on the website
+- Y: Yes | כן
+- N: No | לא
+- TBD: To be determined | להמשך טיפול
+### CL_SECTOR: Sector
+- II: Institutional Investors | 
+- NON_RES: Nonresidents | 
+- BS: Business Sector | 
+- HH: Households | 
+- BANK: Banks | 
+- GOV: Public Sector | 
+- NON_FIN_PRIV: Nonfinancial Private Sector | 
+- PRIV: Private (including financial) Sector | 
+- TOTAL_ECON: Total Economy | 
+- FIN: Financial Sector | 
+- BOI: Bank of Israel | 
+### CL_SERIES_TYPE: Series Type
+- RAW: Raw Series | 
+- CALC: Calculated Series | 
+- SA: Seasonally adjusted | 
+- O: Original | 
+### CL_SUBJECT: Subject
+- MAAMT: Money aggregates and monetary tools | 
+- PI: Price indices | 
+- IEAF: Inflation expectations and forecasts | 
+- IFM: International financial markets | 
+- REAAMP: Real economic activity and monetary policy | 
+- ED: External debt | 
+- BOP: Balance of payments - financial account | 
+- AAL: Assets and Liabilities | 
+- MF: Mutual Funds | 
+- PF: Pension Funds | 
+- IC: Insurance Companies | 
+- TDOE: Total debt of the economy | 
+- HHD: Household debt | 
+- BSD: Business sector debt | 
+- SHI: Securities - holdings and issuances | 
+- TC: Trading cycles | 
+- GOV_AP: The Public's Assets Portfolio | 
+- CUR_ACCOUNT: Current Account | 
+- NA: National Accounts | 
+- GOV_EXP: Government Expenditure | 
+- GOV_REV_TAX: Government Revenues and taxes | 
+- TI: Tourism Industry | 
+- CI: Construction Industry | 
+- POP: Population | 
+- LF: Labor force | 
+- EMP: Employment | 
+- IIAMF: Institutional Investors and mutual funds | 
+- CR_MKT: Credit Market | 
+- CAP_MKT: Capital Markets | 
+- GOV_SECTOR: Public Sector | 
+- BSA: Business Sector Activity | 
+- LM: The Labor Market | 
+- DIST_TAP: Distribution of the total assets portfolio of the public | 
+- CUR_ACCOUNT_FT: Current account and foreign trade | 
+- GDP: GDP and Uses | 
+### CL_UNIT: Units
+- NIS: NIS, million | 
+- FC: Foreign currency | 
+- PT: Percent | 
+- NB: Number | 
+### CL_ACTIVITY_CBS_2011: Activity - CBS 2011
+- _Z: Not applicable | לא רלוונטי
+- A: Agriculture, forestry and fishing | חקלאות, ייעור ודיג
+- A01: Crop production | גידולים צמחיים
+- A011: Growing of non-perennial crops | גידול יבולים עונתיים
+- A0111: Growing of cereals (except rice), leguminous crops and oil seeds | גידול דגנים (פרט לאורז), קטניות וזרעי שמנים
+- A0112: Growing of rice | גידול אורז
+- A0113: Growing of vegetables and melons, roots and tubers | גידול ירקות, מלונים (פירות מקשה), שורשים ופקעות
+- A0114: Growing of sugar cane | גידול קני סוכר
+- A0115: Growing of tobacco | גידול טבק
+- A0116: Growing of fibre crops | גידול יבולים סיביים
+- A0117: Growing of flowers | גידול פרחים
+- A0118: Mixed crop farming | משקים מעורבים בתחום גידולים צמחיים
+- A0119: Growing of other non-perennial crops and crops for fodder | גידול יבולים עונתיים אחרים ויבולים למספוא
+- A012: Growing of perennial crops | גידול יבולים רב שנתיים
+- A0120: Growing of olives | גידול זיתים
+- A0121: Growing of grapes | גידול ענבים
+- A0122: Growing of tropical and subtropical fruits | גידול פירות טרופיים ופירות סוב-טרופיים
+- A0123: Growing of citrus fruits | גידול הדרים
+- A0124: Growing of pome fruits and stone fruits | גידול פירות חרצניים ופירות גלעיניים
+- A0125: Growing of other tree and bush fruits and nuts | גידול עצי פרי אחרים, פירות יער ואגוזים
+- A0126: Growing of oleaginous fruits | גידול פירות המשמשים להפקת שמנים
+- A0127: Growing of beverage crops | גידול צמחים להכנת משקאות
+- A0128: Growing of spices, aromatic, drug and pharmaceutical crops | גידול תבלינים, צמחים ארומטיים וצמחי מרפא
+- A0129: Growing of other perennial crops | גידול יבולים רב-שנתיים אחרים
+- A013: Plant propagation | הרביית צמחים
+- A0130: Plant propagation | הרביית צמחים
+- A015: Mixed farming | ניהול משק חקלאי מעורב
+- A0150: Mixed farming | ניהול משק חקלאי מעורב
+- A0151: Employment agencies for agriculture | חברות המגייסות כוח אדם לחקלאות
+- A016: Support activities for agriculture and post-harvest crop activities | עבודות עזר לייצור חקלאי ועבודות של לאחר הקציר
+- A0161: Support activities for crop production | עבודות עזר לגידול יבולים
+- A0163: Post-harvest crop activities | עבודות שמתבצעות לאחר הקציר, הקטיף, הבציר וכד'
+- A0164: Seed processing for propagation | עיבוד זרעים להרביה
+- A02: Forestry and logging | ייעור וכריתת עצים
+- A021: Silviculture and other forestry activities | גידול וטיפוח עצים ושאר עבודות ייעור
+- A0210: Silviculture and other forestry activities | גידול עצים וטיפוחם ופעילויות ייעור אחרות
+- A022: Logging | כריתת עצים
+- A0220: Logging | כריתת עצים
+- A023: Gathering of non-wood forest products | ליקוט פטריות ופירות יער ואיסוף חומרים שמופקים ביערות, פרט לעצים
+- A0230: Gathering of non-wood forest products | ליקוט תוצרי יער, פרט לעצים
+- A024: Support services for forestry | עבודות עזר בתחום הייעור
+- A0240: Support services for forestry | עבודות עזר בתחום הייעור
+- A03: Fishing and aquaculture | דיג וחקלאות מים
+- A031: Fishing | דיג
+- A0311: Marine fishing | דיג במי ים
+- A0312: Freshwater fishing | דיג במים מתוקים
+- A032: Aquaculture | חקלאות ימית
+- A0321: Marine aquaculture | חקלאות ימית במי ים
+- A0322: Freshwater aquaculture | חקלאות ימית במים מתוקים
+- A0323: Farming of marine ornamental fish | גידול דגי נוי במי ים
+- A0324: Farming of freshwater ornamental fish | גידול דגי נוי במים מתוקים
+- A04: Animal production, hunting and related activities | גידול בעלי חיים, ציד ופעילויות נלוות
+- A040: Animal production | גידול בעלי חיים
+- A0401: Raising of cattle and buffaloes | גידול בקר ושוורים
+- A0402: Raising of horses and other equines | גידול סוסים וחיות אחרות ממשפחת הסוסיים
+- A0403: Raising of camels and camelids | גידול גמלים וחיות אחרות ממשפחת הגמליים
+- A0404: Raising of sheep and goats | גידול צאן
+- A0405: Raising of swine/pigs | גידול חזירים
+- A0406: Raising of poultry | גידול עופות
+- A0407: Raising of bees (apiaries) | (גידול דבורים (מכוורות
+- A0408: Mixed farming in animal production | משקים מעורבים בתחום גידול בעלי חיים
+- A0409: Raising of other animals | גידול בעלי חיים אחרים
+- A041: Support activities for animal production | עבודות עזר לגידול בעלי חיים
+- A0410: Support activities for animal production | פעילויות עזר לגידול בעלי חיים
+- A042: Hunting, trapping and related service activities | ציד, לכידה, ועיסוקים נלווים
+- A0420: Hunting, trapping and related service activities | ציד, לכידה ופעילויות נלוות
+- B: Mining and quarrying | כרייה וחציבה
+- B05: Mining of coal and lignite | כריית פחם ופחם חום
+- B051: Mining of hard coal | כריית פחם אבן
+- B0510: Mining of hard coal | כריית פחם אבן
+- B052: Mining of lignite | כריית פחם חום
+- B0520: Mining of lignite | כריית פחם חום
+- B06: Extraction of crude petroleum and natural gas | הפקת נפט גולמי וגז טבעי
+- B061: Extraction of crude petroleum | הפקת נפט גולמי
+- B0610: Extraction of crude petroleum | הפקת נפט גולמי
+- B062: Extraction of natural gas | הפקת גז טבעי
+- B0620: Extraction of natural gas | הפקת גז טבעי
+- B07: Mining of metal ores | כריית עפרות מתכת
+- B071: Mining of iron ores | כריית עפרות ברזל
+- B0710: Mining of iron ores | כריית עפרות ברזל
+- B072: Mining of non-ferrous metal ores | כריית עפרות מתכת אל-ברזליות
+- B0721: Mining of uranium and thorium ores | כריית עפרות אורניום ועפרות תוריום
+- B0729: Mining of other non-ferrous metal ores | כריית סוגים אחרים של עפרות מתכת אל-ברזליות
+- B08: Other mining and quarrying | סוגים אחרים של כרייה וחציבה
+- B081: Quarrying of stone, sand and clay | חציבת אבן, חול ושיש
+- B0810: Quarrying of stone, sand and clay | חציבת אבן, חול וחומר
+- B089: Mining and quarrying n.e.c. | חציבה וכרייה לנמא
+- B0891: Mining of chemical and fertilizer minerals | כריית מינרלים לכימיקלים ולדשנים
+- B0892: Extraction of peat | הפקת כבול
+- B0893: Extraction of salt | הפקת מלחים
+- B0894: Mining of diamonds | כריית יהלומים
+- B0899: Other mining and quarrying n.e.c. | סוגים אחרים של כרייה וחציבה, לנמא
+- B09: Mining support service activities | פעילויות עזר לכרייה
+- B091: Support activities for petroleum and natural gas extraction | עבודות עזר להפקת נפט גולמי וגז טבעי
+- B0910: Support activities for petroleum and natural gas extraction | פעילויות עזר להפקת נפט גולמי וגז טבעי
+- B099: Support activities for other mining and quarrying | עבודות עזר לסוגי כרייה וחציבה נוספים
+- B0990: Support activities for other mining and quarrying | פעילויות עזר לסוגים אחרים של כרייה וחציבה
+- C: Manufacturing | תעשייה
+- C10: Manufacture of food products | ייצור מוצרי מזון
+- C101: Processing and preserving of meat, slaughterhouses for cattle and poultry | עיבוד ושימור בשר
+- C1010: Processing and preserving of meat | עיבוד בשר ושימורו
+- C1011: Slaughterhouses for cattle and poultry | משחטות ובתי מטבחיים
+- C102: Processing and preserving of fish, crustaceans and molluscs | עיבוד ושימור דגים, סרטנים, ורכיכות
+- C1020: Processing and preserving of fish, crustaceans and molluscs | עיבוד דגים, סרטנים ורכיכות ושימורם
+- C103: Processing and preserving of fruit and vegetables | עיבוד ושימור פירות וירקות
+- C1030: Processing and preserving of fruit and vegetables | עיבוד פירות וירקות ושימורם
+- C104: Manufacture of vegetable and animal oils and fats | ייצור שומנים מן החי ושמנים מן הצומח
+- C1040: Manufacture of vegetable and animal oils and fats | ייצור שומנים ושמנים מן החי ומן הצומח
+- C105: Manufacture of dairy products | ייצור מוצרי חלב
+- C1050: Manufacture of dairy products | ייצור מוצרי חלב
+- C106: Manufacture of grain mill products, starches and starch products | ייצור מיני דגנים (טחינת תבואה וגריסתה), עמילנים ומוצרים עמילניים
+- C1061: Manufacture of grain mill products | טחינת תבואת דגנים וגריסתה
+- C1062: Manufacture of starches and starch products | ייצור עמילן ומוצריו
+- C107: Manufacture of other food products | ייצור מוצרי מזון אחרים
+- C1070: Manufacture of matzot (unleavened bread) | ייצור מצות
+- C1071: Manufacture of bakery products | ייצור דברי מאפה
+- C1072: Manufacture of sugar | ייצור סוכר
+- C1073: Manufacture of cocoa, chocolate and sugar confectionery | ייצור קקאו, שוקולד וממתקים
+- C1074: Manufacture of macaroni, noodles, couscous and similar farinaceous products | ייצור מקרוני, אטריות, קוסקוס ומזונות עמילניים דומים
+- C1075: Manufacture of prepared meals and dishes | ייצור מזון מוכן
+- C1079: Manufacture of other food products n.e.c. | ייצור מוצרי מזון אחרים, לנמא
+- C108: Manufacture of prepared animal feeds | ייצור מזון מוכן לבעלי חיים
+- C1080: Manufacture of prepared animal feeds | ייצור מזון מוכן לבעלי חיים
+- C11: Manufacture of beverages | ייצור משקאות
+- C110: Manufacture of beverages | ייצור משקאות
+- C1101: Distilling, rectifying and blending of spirits | זיקוק וערבוב של אלכוהול
+- C1102: Manufacture of wines | ייצור יינות
+- C1103: Manufacture of malt liquors and malt | ייצור בירה ומיני שכר, על בסיס לתת
+- C1104: Manufacture of soft drinks, production of mineral waterand other bottled water | ייצור משקאות קלים, מים מינרליים וסוגים אחרים של מים בבקבוקים
+- C12: Manufacture of tobacco products | ייצור מוצרי טבק
+- C120: Manufacture of tobacco products | ייצור מוצרי טבק
+- C1200: Manufacture of tobacco products | ייצור מוצרי טבק
+- C13: Manufacture of textiles | ייצור טקסטיל
+- C131: Spinning, weaving and finishing of textiles | טוויה, אריגה וגימור טקסטיל
+- C1311: Preparation and spinning of cotton thread and textile fibres | טווייה, סלילה ושזירה של חוטי כותנה וסיבי טקסטיל
+- C1312: Weaving of textiles | אריגת טקסטיל
+- C1313: Finishing of textiles | גימור טקסטיל
+- C139: Manufacture of other textiles | ייצור סוגים אחרים של טקסטיל
+- C1391: Manufacture of knitted and crocheted fabrics | ייצור אריגים סרוגים ואריגי קרושה
+- C1392: Manufacture of made-up textile articles, except apparel | ייצור פריטי טקסטיל מוכנים, פרט לפריטי לבוש
+- C1393: Manufacture of carpets and rugs | ייצור שטיחים ומרבדים
+- C1394: Manufacture of cordage, rope, twine and netting | ייצור חבלים, חוטים שזורים ורשתות
+- C1399: Manufacture of other textiles n.e.c. | ייצור סוגים אחרים של טקסטיל, לנמא
+- C14: Manufacture of wearing apparel | ייצור מוצרי הלבשה
+- C141: Manufacture of wearing apparel (except fur apparel),underwear and swimsuits | ייצור בגדים
+- C1410: Manufacture of wearing apparel (except fur apparel) | ייצור בגדים (פרט לבגדי פרווה)
+- C1411: Manufacture of underwear | ייצור הלבשה תחתונה
+- C1412: Manufacture of swimsuits | ייצור בגדי ים
+- C142: Manufacture of articles of fur (including fur apparel) | ייצור מוצרים מפרווה (כולל בגדי פרווה)
+- C1420: Manufacture of articles of fur (including fur apparel) | ייצור מוצרים מפרווה (כולל בגדי פרווה)
+- C143: Manufacture of knitted and crocheted apparel | ייצור בגדים סרוגים ובגדי קרושה
+- C1430: Manufacture of knitted and crocheted apparel | ייצור בגדים סרוגים ובגדי קרושה
+- C15: Manufacture and processing of leather and related products | ייצור ועיבוד של מוצרי עור ושל אביזרים נלווים
+- C151: Tanning and dressing of leather, manufacture of luggage, handbags,saddlery and harness, dressing and dyeing of fur | עיבוד עורות, ייצור מזוודות, תיקים, אוכפים ורתמות, עיבוד וצביעת פרוות
+- C1511: Tanning and dressing of leather, dressing and dyeing of fur | עיבוד עורות ועיבוד פרוות וצביעתן
+- C1512: Manufacture of luggage, handbags and the like (except clothes and shoes),saddlery and harness | ייצור מזוודות, תיקים ומוצרים דומים (פרט לבגדים ולנעליים), אוכפים ורתמות
+- C152: Manufacture of footwear | ייצור נעליים
+- C1520: Manufacture of footwear | ייצור נעליים
+- C16: Manufacture of wood and of products of wood and cork, except furniture, manufacture of articles of straw and plaiting materials | ייצור מוצרי עץ ומוצרי עץ ושעם, פרט לרהיטים, ייצור מוצרי קש ומוצרים מחומרי קליעה
+- C161: Sawmilling and planing of wood | ניסור ושיוף עץ
+- C1610: Sawmilling and planing of wood | ניסור עץ ושיופו
+- C162: Manufacture of products of wood, cork, straw and plaiting materials | ייצור מוצרי עץ, שעם, קש וחומרים לקליעה
+- C1621: Manufacture of veneer sheets and wood-based panels | ייצור לוחות פורניר ופנלים מעץ
+- C1622: Manufacture of builders' carpentry and joinery | תעשיית נגרות בניין
+- C1623: Manufacture of wooden containers | ייצור מכלי עץ
+- C1629: Manufacture of other products of wood, manufacture of articles of cork, strawand plaiting materials | ייצור מוצרי עץ אחרים, ייצור מוצרי שעם, קש וחומרים לקליעה
+- C17: Manufacture of paper and paper products | ייצור נייר ומוצריו
+- C170: Manufacture of paper and paper products | ייצור נייר ומוצריו
+- C1701: Manufacture of pulp, paper and paperboard | ייצור עיסת עץ, נייר ונייר קרטון
+- C1702: Manufacture of corrugated paper and paperboard and of containers of paperand paperboard | ייצור נייר וקרטון גליים וייצור מכלים מנייר ומקרטון
+- C1709: Manufacture of other articles of paper and paperboard | ייצור מוצרים אחרים מנייר ומקרטון
+- C18: Printing and reproduction of recorded media | הדפסה ושכפול של חומר תקשורתי מוקלט
+- C181: Printing and service activities related to printing | הדפסה ושירותים נלווים
+- C1811: Printing | הדפסה
+- C1812: Service activities related to printing | שירותים נלווים להדפסה
+- C182: Reproduction of recorded media | העתקת חומר תקשורתי מוקלט
+- C1820: Reproduction of recorded media | שכפול חומר תקשורתי מוקלט
+- C19: Manufacture of coke and refined petroleum products | ייצור מוצרי נפט מזוקק
+- C191: Manufacture of coke oven products | ייצור מוצרים מפחם אבן
+- C1910: Manufacture of coke oven products | ייצור מוצרים מתנורי קוק
+- C192: Manufacture of refined petroleum products | ייצור מוצרים מנפט מזוקק
+- C1920: Manufacture of refined petroleum products | ייצור מוצרי נפט מזוקק
+- C20: Manufacture of chemicals and chemical products | ייצור כימיקלים ומוצריהם
+- C201: Manufacture of basic chemicals | ייצור כימיקלים בסיסיים, דשנים, תרכובות חנקן, וכן מיני פלסטיק וגומי סינתטי בצורתם הראשונית
+- C2011: Manufacture of basic chemicals | ייצור כימיקלים בסיסיים
+- C202: Manufacture of other chemical products | ייצור מוצרי כימיקלים אחרים
+- C2021: Manufacture of pesticides and disinfectants for domestic and agricultural uses | ייצור חומרי הדברה וחיטוי לשימוש ביתי ולחקלאות
+- C203: Manufacture of man-made fibres | ייצור סיבים סינתטיים
+- C2030: Manufacture of man-made fibres | ייצור סיבים סינתטיים
+- C204: Manufacture of fertilizers and nitrogen compounds | ייצור דשנים ותרכובות חנקן
+- C2040: Manufacture of fertilizers and nitrogen compounds | ייצור דשנים ותרכובות חנקן
+- C205: Manufacture of plastics and synthetic rubber in primary forms(petrochemical manufacturing) | ייצור מיני פלסטיק וגומי סינתטי, בצורתם הראשונית
+- C2050: Manufacture of plastics and synthetic rubber in primary forms(petrochemical manufacturing) | ייצור פלסטיק וגומי סינתטי בצורתם הראשונית (תעשייה פטרוכימית)
+- C206: Manufacture of paints, varnishes and similar coatings, printing ink and mastics | ייצור צבעים, לכות וחומרי ציפוי דומים
+- C2060: Manufacture of paints, varnishes and similar coatings, printing ink and mastics | ייצור צבעים, לכות וחומרי ציפוי דומים, דיו להדפסה ושרף
+- C207: Manufacture of soap and detergents, cleaning and polishing preparations,perfumes and toilet preparations | ייצור סבון ואבקות כביסה, חומרי ניקוי והברקה, ותכשירי ניקוי ותמרוקים
+- C2070: Manufacture of soap and detergents, cleaning and polishing preparations,perfumes and toilet preparations | ייצור סבון ואבקות כביסה, חומרי ניקוי והברקה, ותכשירי ניקוי ותמרוקים
+- C208: Manufacture of other chemical products n.e.c. | תעשיית מוצרים כימיים אחרים, לנמא
+- C2080: Manufacture of other chemical products n.e.c. | תעשיית מוצרים כימיקליים אחרים, לנמא
+- C21: Manufacture of pharmaceutical products,including homeopathic preparations | ייצור תרופות, כולל תרופות הומאופתיות
+- C210: Manufacture of pharmaceutical products,including homeopathic preparations for human and veterinary uses | ייצור תרופות קונבנציונאליות ותרופות הומיאופתיות לבני אדם ולשימוש וטרינרי
+- C2100: Manufacture of pharmaceutical products,including homeopathic preparations for human and veterinary uses | ייצור תרופות קונבנציונליות ותרופות הומאופתיות לבני אדם ולשימוש וטרינרי
+- C22: Manufacture of rubber and plastics products | ייצור מוצרי גומי ופלסטיק
+- C221: Manufacture of rubber products | ייצור מוצרי גומי
+- C2211: Manufacture of rubber tyres and tubes, retreadingand rebuilding of rubber tyres | ייצור צמיגים ואבובים,שיקום צמיגים פגומים
+- C2219: Manufacture of other rubber products | ייצור מוצרי גומי אחרים
+- C222: Manufacture of plastic sleeves and sheets | ייצור שרוולים ויריעות מפלסטיק
+- C2220: Manufacture of plastic sleeves and sheets | ייצור שרוולים ויריעות מפלסטיק
+- C223: Manufacture of plastic plates, tubes and pipes | ייצור לוחות וצינורות מפלסטיק
+- C2230: Manufacture of plastic plates, tubes and pipes | ייצור לוחות וצינורות מפלסטיק
+- C224: Manufacture of plastic containers and bottles | ייצור מיכלים ובקבוקים מפלסטיק
+- C2240: Manufacture of plastic containers and bottles | ייצור מכלים ובקבוקים מפלסטיק
+- C225: Manufacture of reinforced plastic products | יצור מוצרים מפלסטיק משוריין
+- C2250: Manufacture of reinforced plastic products | ייצור מוצרים מפלסטיק משוריין
+- C226: Manufacture of plastic kitchenware, tableware and household products | ייצור מוצרים מפלסטיק למטבח, לשולחן ולבית
+- C2260: Manufacture of plastic kitchenware, tableware and household products | ייצור מוצרים מפלסטיק למטבח, לשולחן ולבית
+- C227: Manufacture of plastic products for technical, agricultural and industrial uses | ייצור מוצרים מפלסטיק לשימושים טכניים, חקלאיים ותעשייתיים
+- C2270: Manufacture of plastic products for technical, agricultural and industrial uses | ייצור מוצרים מפלסטיק לשימושים טכניים, חקלאיים ותעשייתיים
+- C228: Manufacture of plastic products n.e.c. | ייצור מוצרים מפלסטיק לנמא
+- C2280: Manufacture of plastic products n.e.c. | ייצור מוצרים מפלסטיק לנמא
+- C23: Manufacture of other non-metallic mineral products | ייצור מוצרים אחרים על בסיס מינרלים אל-מתכתיים
+- C231: Manufacture of glass and glass products | ייצור זכוכית ומוצרים מזכוכית
+- C2310: Manufacture of glass and glass products | ייצור זכוכית ומוצרים מזכוכית
+- C239: Manufacture of non-metallic mineral products n.e.c. | ייצור מוצרים ממינרלים אל-מתכתיים, לנמא
+- C2391: Manufacture of ceramic (refractory) products | ייצור מוצרי קרמיקה (חסיני אש)
+- C2392: Manufacture of clay building materials | ייצור חומרי בנייה מחרס
+- C2393: Manufacture of other porcelain and ceramic products | ייצור מוצרים אחרים מקרמיקה ומחרסינה
+- C2394: Manufacture of cement, lime and plaster | ייצור צמנט, סיד וטיח
+- C2395: Manufacture of articles of concrete, cement and plaster | ייצור מוצרי בטון, צמנט וטיח
+- C2396: Cutting, shaping and finishing of stone | חיתוך, עיצוב וליטוש של אבנים
+- C2397: Manufacture of ready-made concrete | ייצור בטון מוכן ליציקה
+- C2398: Manufacture of bricks | ייצור בלוקים
+- C2399: Manufacture of other non-metallic mineral products n.e.c. | ייצור מוצרים אחרים ממינרלים אל-מתכתיים, לנמא
+- C24: Manufacture of basic metals | תעשיית מתכות בסיסיות
+- C241: Manufacture of basic iron and steel | ייצור ברזל ופלדה בסיסיים
+- C2410: Manufacture of basic iron and steel | ייצור ברזל ופלדה בסיסיים
+- C242: Manufacture of basic precious and other non-ferrous metals | ייצור מתכות יקרות ושאר מתכות אל-ברזיליות
+- C2420: Manufacture of basic precious and other non-ferrous metals | ייצור מתכות יקרות בסיסיות ומתכות אל-ברזליות אחרות
+- C243: Casting of metals | יציקת מתכות
+- C2431: Casting of iron and steel | יציקות ברזל ופלדה
+- C2432: Casting of non-ferrous metals | יציקות מתכות אל-ברזליות
+- C25: Manufacture of fabricated metal products,except machinery and equipment | ייצור מוצרי מתכת בהרכבה, פרט למכונות ולציוד
+- C251: Manufacture of structural metal products, tanks, reservoirsand steam generators | ייצור שלדי מתכת, מיכלים וכלי אגירה ממתכת
+- C2511: Manufacture of structural metal products | ייצור שלדי מתכת
+- C2512: Manufacture of tanks, reservoirs and containers of metal | ייצור מכלים וכלי אגירה ממתכת
+- C2513: Manufacture of steam generators, except central heating hot water boilers | ייצור מחוללי קיטור, פרט לדודי מים למערכות חימום מרכזיות
+- C252: Manufacture of weapons and ammunition | ייצור נשק ותחמושת
+- C2520: Manufacture of weapons and ammunition | ייצור נשק ותחמושת
+- C259: Manufacture of other fabricated metal products, metalworking service activities | ייצור סוגים נוספים של מוצרי מתכת בהרכבה, שירותי פחחות
+- C2591: Treatment and coating, forging, pressing, stamping and roll-forming of metal, powder metallurgy | עיבוד מתכות וציפוין, חישול, לחיצה, הטבעה וגלגול של מתכות, מטלורגיית אבקות
+- C2592: Welding workshops and machining | מסגריות, עיבוד מכני ועיבוד שבבי
+- C2593: Manufacture of hand tools, general hardware and cutlery | ייצור כלי עבודה ידניים, ציוד מכני כללי וסכום
+- C2594: Manufacture of tin containers and packing products, electronic packagingand other tinware products n.e.c. | ייצור אריזות ומכלים מפח, זיווד אלקטרוני ומוצרי פח לנמא
+- C2595: Manufacture of wire fencing, cables, wires and wire products from ferrousand non-ferrous metals | ייצור רשתות, כבלים, חוטים ותיל, ממתכת ברזלית ואל-ברזלית
+- C2596: Manufacture of metal cookingware, dies and moulds | ייצור כלי בישול, מבלטים ותבניות ממתכת
+- C2599: Manufacture of other fabricated metal products n.e.c. | ייצור מוצרי מתכת לנמא
+- C26: Manufacture of computer, electronic and optical products | ייצור מחשבים, מכשור אלקטרוני ואופטי
+- C261: Manufacture of electronic components and boards | ייצור רכיבים ולוחות אלקטרוניים
+- C2610: Manufacture of electronic components and boards | ייצור רכיבים ולוחות אלקטרוניים
+- C262: Manufacture of computers and peripheral equipment | ייצור מכונות לעיבוד נתונים אוטומטי ושרתים
+- C2621: Manufacture of computers and peripheral equipment | ייצור מחשבים וציוד היקפי
+- C263: Manufacture of communication equipment | ייצור ציוד תקשורת
+- C2630: Manufacture of communication equipment | ייצור ציוד תקשורת
+- C264: Manufacture of consumer electronics | ייצור מוצרי צריכה אלקטרוניים
+- C2640: Manufacture of consumer electronics | ייצור מוצרי צריכה אלקטרוניים
+- C265: Manufacture of measuring, testing, navigating and control equipment,watches and clocks | ייצור מכשירי מדידה, בדיקה, ניווט, ובקרה, שעונים ושעוני יד
+- C2651: Manufacture of measuring, testing, navigating and control equipment | ייצור מכשירי מדידה, בדיקה, ניווט ובקרה
+- C2652: Manufacture of watches and clocks | ייצור שעונים
+- C266: Manufacture of irradiation, electromedical, electrotherapeuticand surgical equipment | ייצור מכשור אלקטרוני רפואי לטיפול באמצעות זרם חשמלי ובאמצעות הקרנות, ייצור מכשור רפואי וכירורגי
+- C2660: Manufacture of irradiation, electromedical, electrotherapeuticand surgical equipment | ייצור ציוד הקרנה, מכשור אלקטרוני רפואי, מכשור אלקטרוני טיפולי ומכשור רפואי כירורגי
+- C267: Manufacture of optical instruments and photographic equipment | ייצור מכשור אופטי וציוד צילום
+- C2670: Manufacture of optical instruments and photographic equipment | ייצור מכשור אופטי וציוד צילום
+- C268: Manufacture of magnetic and optical media | ייצור מדיה מגנטית ואופטית (קלטות, דיסקים, דיסקטים)
+- C2680: Manufacture of magnetic and optical media | ייצור מדיה מגנטית ואופטית
+- C27: Manufacture of electrical equipment | ייצור ציוד חשמלי
+- C271: Manufacture of electric motors, generators, transformersand electricity distribution and control apparatus | ייצור מנועים חשמליים, גנראטורים, שנאים, ומכשירים לאספקה ולוויסות חשמל
+- C2711: Manufacture of electric motors | ייצור מנועים חשמליים
+- C2712: Manufacture of transformers | ייצור שנאים
+- C2713: Manufacture of electricity distribution and control apparatus | ייצור אביזרים לחלוקה ולבקרה של חשמל
+- C272: Manufacture of batteries and accumulators | ייצור סוללות ומצברים
+- C2720: Manufacture of batteries and accumulators | ייצור סוללות ומצברים
+- C273: Manufacture of wiring and wiring devices | ייצור מוליכים חשמליים וחיבור חוטי חשמל (חיווט)
+- C2731: Manufacture of fibre optic cables | ייצור כבלי סיבים אופטיים
+- C2732: Manufacture of other electronic and electric wires and cables | ייצור סוגים אחרים של חוטים וכבלים חשמליים ואלקטרוניים
+- C2733: Manufacture of wiring devices | ייצור מתקני חיווט
+- C274: Manufacture of electric lighting equipment | ייצור ציוד תאורה חשמלית
+- C2740: Manufacture of electric lighting equipment | ייצור ציוד תאורה חשמלית
+- C275: Manufacture of domestic appliances | ייצור מכשירי חשמל ביתיים
+- C2750: Manufacture of domestic appliances | ייצור מכשירי חשמל ביתיים
+- C279: Manufacture of other electrical equipment | ייצור ציוד חשמלי מסוגים אחרים
+- C2790: Manufacture of other electrical equipment | ייצור ציוד חשמלי אחר
+- C28: Manufacture of machinery and equipment n.e.c. | ייצור מכונות וציוד לנמ"א
+- C281: Manufacture of general-purpose machinery | ייצור מכונות רב שימושיות
+- C2811: Manufacture of engines and turbines, except aircraft, vehicleand cycle engines | ייצור מנועים וטורבינות, פרט למנועים לכלי טיס, לכלי רכב מנועיים ולאופנועים
+- C2812: Manufacture of equipment for hydraulic and pneumatic systems | ייצור ציוד למערכות הידראוליות ופנאומטיות
+- C2813: Manufacture of other pumps, compressors, taps and valves | ייצור משאבות, מדחסים, ברזים ושסתומים אחרים
+- C2814: Manufacture of bearings, gears, gearing and driving elements | ייצור מסבים, ממסרות וציוד הנעה
+- C2815: Manufacture of ovens, furnaces, furnace burners and solar energy systems | ייצור תנורים מקובעים, כבשנים, מבערים ומערכות אנרגיה סולרית
+- C2816: Manufacture of lifting and handling equipment | ייצור ציוד הרמה, שינוע, פריקה וטעינה
+- C2817: Manufacture of office machinery and equipment(except computers and peripheral equipment) | ייצור מכונות וציוד למשרד (פרט למחשבים ולציוד היקפי)
+### CL_ACTIVITY_TASE: TASE Branch
+- 84_CC: שירותים פיננסיים - חברות כרטיסי אשראי | שירותים פיננסיים - חברות כרטיסי אשראי
+- 96: תעשיה | תעשיה
+- 95: Real estate and construction | נדל"ן ובינוי
+- 97: השקעה ואחזקות | השקעה ואחזקות
+- 94: מסחר ושרותים | מסחר ושרותים
+- 88: טכנולוגיה | טכנולוגיה
+- 87: ביומד | ביומד
+- 84: שרותים פיננסיים | שרותים פיננסיים
+- 98: חיפושי נפט וגז | חיפושי נפט וגז
+- 93: ביטוח | ביטוח
+- 90: Banks | בנקים
+- 85: אג"ח מובנות | אג"ח מובנות
+- _Z: Not applicable | לא רלוונטי
+- T: All industries | כל הענפים
+- 95_6: נדל"ן מניב בחו"ל | נדל"ן מניב בחו"ל
+- 95_5: נדל"ן מניב בישראל | נדל"ן מניב בישראל
+- 95_4: בנייה | בנייה
+- 90_93: בנקים וביטוח | בנקים וביטוח
+- N_90_93: כל הענפים מלבד בנקים וביטוח | כל הענפים מלבד בנקים וביטוח
+- 85_FI: Financial Instruments | מכשירים פיננסיים
+- T_X_627: כל החברות ללא חברת טבע | כל החברות ללא חברת טבע
+- 84_87_88_90_93_94_96_X_627: כל החברות ללא נדל"ן ובינוי, חיפושי נפט וגז, השקעה ואחזקות וחברת טבע | כל החברות ללא נדל"ן ובינוי, חיפושי נפט וגז, השקעה ואחזקות וחברת טבע
+- 84_87_88_90_93_94_96: כל החברות ללא נדל"ן ובינוי, חיפושי נפט וגז, השקעה ואחזקות | כל החברות ללא נדל"ן ובינוי, חיפושי נפט וגז, השקעה ואחזקות
+- 87_88_94_95_96_98_X_627: חברות ריאליות ללא חברת טבע | חברות ריאליות ללא חברת טבע
+- 87_88_94_95_96_98: חברות ריאליות | חברות ריאליות
+- 84_90_93_97: חברות פיננסיות | חברות פיננסיות
+- 87_88_94_96: חברות ריאליות ללא נדלן ובינוי, חיפושי נפט וגז | חברות ריאליות ללא נדלן ובינוי, חיפושי נפט וגז
+- 87_88_94_96_X_627: חברות ריאליות ללא נדלן ובינוי, חיפושי נפט וגז, ללא חברת טבע | חברות ריאליות ללא נדלן ובינוי, חיפושי נפט וגז, ללא חברת טבע
+### CL_AREA: Area
+- _X: Not allocated | לא מוגדר באופן ספציפי
+- _Z: Not applicable | לא רלוונטי
+- 1A: International organisations | 
+- 1B: UN organisations | 
+- 1C: IMF (International Monetary Fund) | 
+- 1D: WTO (World Trade Organisation) | 
+- 1E: IBRD (International Bank for Reconstruction and Development) | 
+- 1F: IDA (International Development Association) | 
+- 1G: ICSID (International Centre for Settlement of Investment Disputes) | 
+- 1H: UNESCO (United Nations Educational, Scientific and Cultural Organisation) | 
+- 1J: FAO (Food and Agriculture Organisation) | 
+- 1K: WHO (World Health Organisation) | 
+- 1L: IFAD (International Fund for Agricultural Development) | 
+- 1M: IFC (International Finance Corporation) | 
+- 1N: MIGA (Multilateral Investment Guarantee Agency) | 
+- 1O: UNICEF (United Nations Children Fund) | 
+- 1P: UNHCR (United Nations High Commissioner for Refugees) | 
+- 1Q: UNRWA (United Nations Relief and Works Agency for Palestine) | 
+- 1R: IAEA (International Atomic Energy Agency) | 
+- 1S: ILO (International Labour Organisation) | 
+- 1T: ITU (International Telecommunication Union) | 
+- 1U: Rest of UN Organisations n.i.e. | 
+- 1U1: UNECE (United Nations Economic Commission for Europe) | 
+- 1V: Universal Postal Union | 
+- 1W: World Bank Group | 
+- 4A: All the European Union Institutions excluding the institutions of the euro area (changing composition) | 
+- 4AA: All the European Union Institutions excluding the ECB | 
+- 4B: EMS (European Monetary System) | 
+- 4C: EIB (European Investment Bank) | 
+- 4D: European Commission | 
+- 4DJ: All the European Union Institutions financed via the EU Budget | 
+- 4E: EDF (European Development Fund) | 
+- 4F: ECB (European Central Bank) | 
+- 4G: EIF (European Investment Fund) | 
+- 4H: European Coal and Steel Community | 
+- 4I: Neighbourhood Investment Facility | 
+- 4J: Other European Union Institutions, Organs and Organisms covered by General budget | 
+- 4J1: European Parliament | 
+- 4J2: Council of the European Union | 
+- 4J3: Court of Justice | 
+- 4J4: Court of Auditors | 
+- 4J5: European Council | 
+- 4J6: Economic and Social Committee | 
+- 4J7: Committee of Regions | 
+- 4J8: Other small European Union Institutions and agencies (Ombudsman, Data Protection Supervisor etc.) | 
+- 4J81: Agency for the Cooperation of Energy Regulators | 
+- 4J810: European Centre for Disease Prevention and Control | 
+- 4J811: European Centre for the Development of Vocational Training | 
+- 4J812: European Chemicals Agency | 
+- 4J813: European Data Protection Supervisor | 
+- 4J814: European Defence Agency | 
+- 4J815: European Environment Agency | 
+- 4J816: European External Action Service | 
+- 4J817: European Fisheries Control Agency | 
+- 4J818: European Food Safety Authority | 
+- 4J819: European Foundation for the Improvement of Living and Working Conditions | 
+- 4J82: Body of European Regulators for Electronic Communications | 
+- 4J820: European GNSS Agency | 
+- 4J821: European Institute for Gender Equality | 
+- 4J822: European Institute of Innovation and Technology | 
+- 4J823: European Maritime Safety Agency | 
+- 4J824: European Medicines Agency | 
+- 4J825: European Monitoring Centre for Drugs and Drug Addiction | 
+- 4J826: European Network and Information Security Agency | 
+- 4J827: European Ombudsman | 
+- 4J828: European Personnel Selection Office | 
+- 4J829: European Police College | 
+- 4J83: Community Plant Variety Office | 
+- 4J830: European Police Office | 
+- 4J831: European Public Prosecutor's Office (in preparation) | 
+- 4J832: European Railway Agency | 
+- 4J833: European School of Administration | 
+- 4J834: European Training Foundation | 
+- 4J835: European Union Agency for Fundamental Rights | 
+- 4J836: European Union Institute for Security Studies | 
+- 4J837: European Union Intellectual Property Office | 
+- 4J838: European Union Satellite Centre | 
+- 4J839: Publications Office of the European Union | 
+- 4J84: Computer Emergency Response Team | 
+- 4J840: The European Union’s Judicial Cooperation Unit | 
+- 4J841: Translation Centre for the Bodies of the European Union | 
+- 4J842: ATHENA Mechanism | 
+- 4J85: European Agency for Safety and Health at Work | 
+- 4J86: European Agency for the Management of Operational Cooperation at the External Borders | 
+- 4J87: European Agency for the operational management of large-scale IT systems in the area of freedom, security and justice | 
+- 4J88: European Asylum Support Office | 
+- 4J89: European Aviation Safety Agency | 
+- 4M: SRB (Single Resolution Board) | 
+- 4R: EU-Africa Infrastructure Trust Fund | 
+- 4S: ESM (European Stability Mechanism) | 
+- 4T: Joint Committee of the European Supervisory Authorities (ESAs) | 
+- 4T1: EBA (European Banking Authority) | 
+- 4T2: ESMA (European Securities and Markets Authority) | 
+- 4T3: EIOPA (European Insurance and Occupational Pensions Authority) | 
+- 4U: EURATOM | 
+- 4V: FEMIP (Facility for Euro-Mediterranean Investment and Partnership) | 
+- 4X: All the European Union Institutions not financed via the EU Budget | 
+- 4Y: All European Community Institutions, Organs and Organisms, including ECB, ESM and EFSF | 
+- 5A: Other International Organisations (financial institutions) | 
+- 5AA: Multilateral Lending Agencies | 
+- 5B: BIS (Bank for International Settlements) | 
+- 5C: IADB (Inter-American Development Bank) | 
+- 5D: AfDB (African Development Bank) | 
+- 5E: AsDB (Asian Development Bank) | 
+- 5F: EBRD (European Bank for Reconstruction and Development) | 
+- 5G: IIC (Inter-American Investment Corporation) | 
+- 5H: NIB (Nordic Investment Bank) | 
+- 5I: ECCB (Eastern Caribbean Central Bank) | 
+- 5J: IBEC (International Bank for Economic Co-operation) | 
+- 5K: IIB (International Investment Bank) | 
+- 5L: CDB (Caribbean Development Bank) | 
+- 5M: AMF (Arab Monetary Fund) | 
+- 5N: BADEA (Banque arabe pour le développement économique en Afrique) | 
+- 5O: BCEAO (Banque Centrale des Etats de l`Afrique de l`Ouest) | 
+- 5P: CASDB (Central African States Development Bank) | 
+- 5Q: African Development Fund | 
+- 5R: Asian Development Fund | 
+- 5S: Fonds spécial unifié de développement | 
+- 5T: CABEI (Central American Bank for Economic Integration) | 
+- 5U: ADC (Andean Development Corporation) | 
+- 5W: BEAC (Banque des Etats de l`Afrique Centrale) | 
+- 5X: Asian Infrastructure Investment Bank | 
+- 5Z: Other International Financial Organisations n.i.e. | 
+- 5Z1: Africa Finance Corporation | 
+- 5Z10: International Civil Aviation Organization | 
+- 5Z11: International Cocoa Organization | 
+- 5Z12: International Coffee Organization | 
+- 5Z13: International Copper Study Group | 
+- 5Z14: International Cotton Advisory Committee | 
+- 5Z15: International Grains Council | 
+- 5Z16: International Jute Study Group | 
+- 5Z17: International Lead and Zinc Study Group | 
+- 5Z18: International Maritime Organization | 
+- 5Z19: International Maritime Satellite Organization | 
+- 5Z2: African Development Bank Group | 
+- 5Z20: International Olive Oil Council | 
+- 5Z21: International Rubber Study Group | 
+- 5Z22: International Sugar Organization | 
+- 5Z23: Latin American and the Caribbean Economic System | 
+- 5Z24: Latin American Energy Organization | 
+- 5Z25: Latin American Integration Association | 
+- 5Z26: League of Arab States | 
+- 5Z27: Organisation of Eastern Caribbean States | 
+- 5Z28: Organization of American States | 
+- 5Z29: Organization of Arab Petroleum Exporting Countries | 
+- 5Z30: Organization of Central American States | 
+- 5Z31: Organization of the Petroleum Exporting Countries | 
+- 5Z33: South Asian Association for Regional Cooperation | 
+- 5Z34: United Nations Conference on Trade and Development | 
+- 5Z35: West African Economic Community | 
+- 5Z36: West African Health Organisation | 
+- 5Z37: West African Monetary Agency | 
+- 5Z38: West African Monetary Institute | 
+- 5Z39: World Council of Churches | 
+- 5Z4: Asian Clearing Union | 
+- 5Z40: World Intellectual Property Organization | 
+- 5Z41: World Meteorological Organization | 
+- 5Z42: World Tourism Organization | 
+- 5Z5: Colombo Plan | 
+- 5Z6: Economic Community of West African States | 
+- 5Z7: European Free Trade Association | 
+- 5Z8: Fusion for Energy | 
+- 5Z9: Intergovernmental Council of Copper Exporting Countries | 
+- 6A: Other International Organisations (non-financial institutions) | 
+- 6A1: African Union | 
+- 6A2: Association of Southeast Asian Nations | 
+- 6A3: Caribbean Community and Common Market | 
+- 6A4: Central American Common Market | 
+- 6A5: East African Development Bank | 
+- 6A6: ECOWAS Bank for Investment and Development | 
+- 6A7: Latin American Association of Development Financing Institutions | 
+- 6A8: OPEC Fund for International Development | 
+- 6B: NATO (North Atlantic Treaty Organisation) | 
+- 6C: Council of Europe | 
+- 6D: ICRC (International Committee of the Red Cross) | 
+- 6E: ESA (European Space Agency) | 
+- 6F: EPO (European Patent Office) | 
+- 6G: EUROCONTROL (European Organisation for the Safety of Air Navigation) | 
+- 6H: EUTELSAT (European Telecommunications Satellite Organisation) | 
+- 6I: EMBL (European Molecular Biology Laboratory) | 
+- 6J: ITSO (International Telecommunications Satellite Organisation) | 
+- 6K: EBU/UER (European Broadcasting Union/Union européenne de radio-télévision) | 
+- 6L: EUMETSAT (European Organisation for the Exploitation of Meteorological Satellites) | 
+- 6M: ESO (European Southern Observatory) | 
+- 6N: ECMWF (European Centre for Medium-Range Weather Forecasts) | 
+- 6O: OECD (Organisation for Economic Co-operation and Development) | 
+- 6P: CERN (European Organisation for Nuclear Research) | 
+- 6Q: IOM (International Organisation for Migration) | 
+- 6Z: Other International Non-Financial Organisations n.i.e. | 
+- 7A: WAEMU (West African Economic and Monetary Union) | 
+- 7B: IDB (Islamic Development Bank) | 
+- 7C: EDB (Eurasian Development Bank ) | 
+- 7D: Paris Club Creditor Institutions | 
+- 7E: CEB (Council of Europe Development Bank) | 
+- 7F: International Union of Credit and Investment Insurers | 
+- 7G: Black Sea Trade and Development Banks | 
+- 7H: AFREXIMBANK (African Export-Import Bank) | 
+- 7I: BLADEX (Banco Latino Americano De Comercio Exterior) | 
+- 7J: FLAR (Fondo Latino Americano de Reservas) | 
+- 7K: Fonds Belgo-Congolais d'Amortissement et de Gestion | 
+- 7L: IFFIm (International finance Facility for Immunisation) | 
+- 7M: EUROFIMA (European Company for the Financing of Railroad Rolling Stock) | 
+- 7N: Development Bank of Latin America (Banco de Desarrollo de America Latina) | 
+- 7O: The Eastern and Southern African Trade and Development Bank | 
+- 9A: International Organisations excluding European Union Institutions | 
+- 9B: International organization excluding the BIS and the IMF | 
+- A1: America | אמריקה
+- A10: Western Hemisphere | 
+- A109: Western Hemisphere not allocated | 
+- A19: America not allocated | 
+- A1X: America Excluding OECD countries | 
+- A1X0: America Excluding OECD countries (Fixed composition) | 
+- A2: North American countries | מדינות צפון אמריקה
+- A29: North America not allocated deprecated | מדינות צפון אמריקה - לא מסווג
+- A2A3: North and Central American countries (CDIS) | 
+- A2A39: North and Central American countries Not Allocated (CDIS) | 
+- A2X: North America Excluding OECD countries | 
+- A3: Central America (UN composition, namely Belize, Costa Rica, El Salvador, Guatemala, Honduras, Mexico, Nicaragua and Panama) deprecated | 
+- A39: Central America not allocated deprecated | מדינות מרכז אמריקה - לא מסווג
+- A3X: Central America Excluding OECD countries deprecated | 
+- A4: Caribbean deprecated | 
+- A41: Windward Islands | 
+- A42: Leeward Islands | 
+- A49: Caribbean not allocated deprecated | 
+- A5: Central America and Carribean countries | מרכז אמריקה
+- A5X: Central America and Caribbean countries excluding OECD countries | 
+- A6: North Atlantic & Caribbean | 
+- A69: North Atlantic & Caribbean not allocated | 
+- A7: South American countries | 
+- A79: South America not allocated deprecated | 
+- A7E: South American Economies (CDIS) | 
+- A7E9: South American Economies Not Allocated (CDIS) | 
+- A7X: South America Excluding OECD countries | 
+- A7X0: South America Excluding OECD countries (Fixed composition) | 
+- A8: Latin America | 
+- A84: Latin American NICs of the second wave of industrialization | 
+- A9: Latin America & Carribean | 
+- A99: Latin America & Carribean not allocated | 
+- AD: Andorra | אנדורה
+- AE: United Arab Emirates | איחוד האמירויות הערביות
+- AE1: Abu Dhabi | 
+- AE2: Dubai | 
+- AF: Afghanistan | אפגניסטן
+- AG: Antigua and Barbuda | אנטיגואה וברבודה
+- AI: Anguilla | אנגווילה
+- AL: Albania | אלבניה
+- AM: Armenia | ארמניה
+- AN: Netherlands Antilles | האנטילים ההולנדיים [לשעבר, 1986 עד 2010]
+- AO: Angola | אנגולה
+- AQ: Antarctica | אנטארקטיקה
+- AR: Argentina | ארגנטינה
+- AS: American Samoa | סמואה האמריקנית
+- AT: Austria | אוסטריה
+- AU: Australia | אוסטרליה
+- AW: Aruba | ארובה
+- AX: Aland Islands | איי אלנד
+- AZ: Azerbaijan | אזרבייג'ן
+- B0: EU (Member States and Institutions of the European Union) changing composition | 
+- B00: EU (Member States of the European Union) changing composition, excluding EU Institutions | האיחוד האירופי
+- B09: EU  (Member States and Institutions of the European Union) changing composition, not allocated | 
+- B1: EU12 (fixed composition) | 
+- B10: EU12 excluding EU institutions | 
+- B2: EU15 (fixed composition) | 
+- B20: EU15 excluding EU institutions | 
+- B3: EU25 (fixed composition) | 
+- B30: EU25 excluding EU institutions | 
+- B4: EU 27 (fixed composition) | 
+- B40: EU27 excluding EU institutions | 
+- B5: EU28 (fixed composition) | 
+- B50: EU28 excluding EU institutions | 
+- B6: EU27 (fixed composition) as of 31 January 2020 (brexit) | 
+- B60: EU27 (fixed composition) excluding EU institutions as of 31 January 2020 (brexit) | 
+- BA: Bosnia and Herzegovina | בוסניה והרצגובינה
+- BB: Barbados | ברבדוס
+- BD: Bangladesh | בנגלדש
+- BE: Belgium | בלגיה
+- BF: Burkina Faso | בורקינה פאסו
+- BG: Bulgaria | בולגריה
+- BH: Bahrain | בחריין
+- BI: Burundi | בורונדי
+- BJ: Benin | בנין
+- BL: Saint Barthelemy | סנט ברתלמי
+- BM: Bermuda | ברמודה
+- BN: Brunei Darussalam | ברוניי דארוסלאם
+- BO: Bolivia | בוליביה (מדינת פלורינציה)
+- BQ: Bonaire, Saint Eustatius and Saba | בונייר, סנט אוסטטיוס וסבא
+- BR: Brazil | ברזיל
+- BS: Bahamas | איי בהאמה
+- BT: Bhutan | בהוטן
+- BV: Bouvet Island | האי בובוט
+- BW: Botswana | בוצואנה
+- BY: Belarus | בלארוס
+- BZ: Belize | בליז
+- C0: Candidate Countries (Changing composition) | 
+- C1: Candidate countries (HR, MK, TR) | 
+- C2: Candidate countries (HR,IS,MK,TR) | 
+- C3: Candidate countries (HR,IS,ME,MK,TR) | 
+- C4: Candidate countries (IS,ME,MK,RS,TR) | 
+- C5: Candidate countries (AL,ME,MK,RS,TR) | 
+- C98: New EU member states joining in 2004 and 2007 (BG,CY,CZ,EE,HU,LV,LT,MT,PL,RO,SK,SI) | 
+### CL_DATA_SOURCE: Data source
+- SPF: Survey of Professional Forecasters | סקר חזאים מקצועיים
+- IMF: IMF | קרן המטבע הבינלאומית
+- PRD: Predicta | פרדיקטה
+- EIA: EIA website | אתר EIA
+- TASE: Tel Aviv Stock Exchange | בורסה לני"ע
+- NYSE: New York Stock Exchange | בורסת  ניו-יורק
+- BEZQ: Bezeq | בזק
+- BTL: Social Secutiry | ביטוח לאומי
+- BLBG: Bloomberg | בלומברג
+- BNK_PLM: Bank Hapoalim | בנק הפועלים
+- BOI_BSUP: Bank of Israel - Banking Supervision | בנק ישראל - פיקוח על הבנקים
+- BOI_RSCH: Bank of Israel - Research Department | בנק ישראל - חטיבת המחקר
+- BOI_MRKT: Bank of Israel - Markets Department | בנק ישראל - חטיבת השווקים
+- BOI_PYMS: Bank of Israel - Payments and Settlement Systems Department​ | בנק ישראל - מחלקת תשלומים וסליקה
+- BOI_IS: Bank of Israel - Information and Statistics Department | בנק ישראל - חטיבת מידע וסטטיסטיקה
+- BOI_IS_PANDA: Bank of Israel - Information and Statistics Department - PANDA | בנק ישראל - חטיבת מידע וסטטיסטיקה - פנד"ה
+- BOI_IS_ITRS: Bank of Israel - Information and Statistics Department - ITRS | בנק ישראל - חטיבת מידע וסטטיסטיקה - תקב"ש
+- BOI_IS_AGG: Bank of Israel - Information and Statistics Department - Aggregates | בנק ישראל - חטיבת מידע וסטטיסטיקה - נתונים אגרגטיביים
+- BOI_IS_MNL: Bank of Israel - Information and Statistics Department - Manual data | בנק ישראל - חטיבת מידע וסטטיסטיקה - נתונים ידניים
+- BOI_ACC: Bank of Israel - Accounting | בנק ישראל - חשבות
+- BANKS: Banks (Foreign and domestic) | בנקים (מקומיים + זרים)
+- FORB: Foreing banks | בנקים זרים
+- DOMB: Domestic bank | בנקים מקומיים
+- DBBC: Domestic banks and business companies | בנקים מקומיים וחברות עסקיות
+- STBR: Investment firms | בתי השקעות
+- INVS: Institutional Investors | גופים מוסדיים
+- GSE: GSE | גיזה
+- GLBS: Globes | גלובס מחקרים
+- DB: Dun and Bradstreet | דן אנד ברדסטריט
+- INSR: Insurance companies | חברות ביטוח
+- FNIN: Insurance companies - Pension | חברות ביטוח - פנסיה
+- BSCM: Business companies | חברות עסקיות
+- TSMM: Tase members | חברי הבורסה לת"א
+- SHS: Securities Holdings Statistics | מערכת אחזקות בני"ע
+- IEC: Israel electric | חברת חשמל
+- FORC: Forecasters | חזאים
+- TRPL_A: Triple A | טריפל A
+- INDV: Individuals | יחידים
+- CBS: Israel Central Bureau of Statistics | למ"ס
+- PCBS: Palestinian Central Bureau of Statistics | למ"ס הרשות הפלשתינאית
+- STRV: Ministry of finance - State revenues | משרד האוצר - מנהל הכנסות המדינה
+- NPO: Non Profit Organizations | מלכר"ים
+- MFM: Mutual Fund managers | מנהלי קרנות נאמנות
+- MNPW: Manpower | מנפאואר
+- INTX: Income tax | מס הכנסה
+- MIFN: Ministry of finance | משרד האוצר
+- MIFN_EXD: Ministry of finance - External Debt | משרד האוצר - חובות המדינה
+- MIID: Ministry of finance - Insurance Data | משרד האוצר - Insurance Data
+- MIHC: Ministry of Housing and Construction | משרד הבינוי והשיכון
+- MIEC: Ministry of Economy | משרד הכלכלה והתעשייה
+- MIIT: Ministry of Interior - Immigration Authority | משרד הפנים - רשות ההגירה
+- MITR: Ministry of Tourism | משרד התיירות
+- MINI: Ministry of National Infrastructures | משרד התשתיות הלאומיות
+- KVMN: Kav-manche | קו מנחה
+- PRF: Provident funds | קופות גמל
+- ADSF: Advanced study fund | קרנות השתלמות
+- OLD_PF: Old pension funds | קרנות פנסיה ותיקות
+- NEW_PF: New pension funds | קרנות פנסיה חדשות
+- RTRS: Reuters | רויטרס
+- ISA: Israel Securities Authority | רשות לני"ע
+- TASK: Employment services | שירות התעסוקה
+- _X: Not specified | לא מוגדר באופן ספציפי
+- MIEN: Ministy of Energy | משרד האנרגיה
+- BOI_CURR: Bank of Israel - Currency Department | בנק ישראל - מחלקת המטבע
+- ACQR: Acquirers | סולקים
+- SHVA: Automated banking services ltd | שב"א
+- SHAAM: Israel Tax Authority | רשות המיסים - שע"מ
+- YALE: YALE | ייל
+- CMA: Capital Market Authority | רשות שוק ההון
+- BOI: Bank of Israel | בנק ישראל
+- TAX_CRMN: Israel Tax Authority - CARMEN | רשות המיסים - כרמ"ן
+- TAX_ISK: Israel Tax Authority - Real Estate Transactions File | רשות המיסים - קובץ עסקאות
+- GOOGLE: Google | גוגל
+- BZP: Bizportal | ביזפורטל
+- MASAV: Masav | מס"ב
+- SWIFT: Swift | סוויפט
+- OECD: OECD | הארגון לשיתוף פעולה ולפיתוח כלכלי (OECD)
+- CC: CryptoCompare | קריפטו קומפייר
+- DFL: Defillama | דפילאמה
+- INV: Investing | אתר Investing
+- TAX_CSTMS: רשות המיסים - מכס | רשות המיסים - מכס
+- HOMELY: Homely | הומלי אתרים
+- BIS: Bank for International Settlements | הבנק להסדרי סליקה בין-לאומיים
+- IVC: IVC | מכון מחקר IVC
+- ECB: European Central Bank | הבנק המרכזי האירופי
+- CCR_R: מאגר אשראי קמעונאי | מאגר אשראי קמעונאי
+- BANKS_FIN_INT: בנקים ומתווכים פיננסיים אחרים ישראלים וזרים שמדווחים לבנק ישראל | בנקים ומתווכים פיננסיים אחרים ישראלים וזרים שמדווחים לבנק ישראל
+- FRED: Federal Reserve Economic Data | נתונים כלכליים של הבנק הפדרלי - FRED
+- BLBG_ICE: Bloomberg Ice | בלומברג אייס
+- CBS_SHVA: Israel Central Bureau of Statistics and Automated banking services ltd | למ"ס ושב"א
+- CBS_BOI_IS: Israel Central Bureau of Statistics and Bank of Israel - Information and Statistics Department | למ"ס ובנק ישראל - חטיבת מידע וסטטיסטיקה
+- TASE_BLBG: Tel Aviv Stock Exchange and Bloomberg | בורסה לני"ע ובלומברג
+- BLBG_TFST: Bloomberg - TFST | בלומברג - מצטט TFST
+- CG: CoinGecko | קויין גקו
+- CCC: Credit card companies | חכאו"ת
+### CL_DWH_COMP_CATEGORY: Category DWH
+- M_N: עקום אפס שקלי | עקום אפס שקלי
+- M_R: עקום אפס צמוד | עקום אפס צמוד
+- M_Z: מודל תשואה חסרת סיכון ריבועים פחותים | מודל תשואה חסרת סיכון ריבועים פחותים
+- GB_MK: Central bank bills (makam) | מק"מ
+- GB_N: אג"ח ממשלתיות שקליות | אג"ח ממשלתיות שקליות
+- GB_R: אג"ח ממשלתיות צמודות מדד | אג"ח ממשלתיות צמודות מדד
+- GB_V: אג"ח ממשלתיות בריבית משתנה | אג"ח ממשלתיות בריבית משתנה
+- GB_FC: אג"ח ממשלתיות צמודות ונקובות מט"ח | אג"ח ממשלתיות צמודות ונקובות מט"ח
+- CB_B: Coporate bonds, by industry | אג"ח קונצרניות לפי ענפים
+- CB_R: אג"ח קונצרניות לפי דרוגים | אג"ח קונצרניות לפי דרוגים
+- CB_T: אג"ח קונצרניות סה"כ | אג"ח קונצרניות סה"כ
+- CB_Y: אג"ח קונצרניות לפי קבוצות תשואה | אג"ח קונצרניות לפי קבוצות תשואה
+- TB_G: מדדי אג"ח ממשלתי | מדדי אג"ח ממשלתי
+- TB_CB: Corporate bond indices (Tel Bond) | מדדי אג"ח קונצרני (תל-בונד)
+- TB_T: מדדי אג"ח סה"כ | מדדי אג"ח סה"כ
+- TS_MV: מדדי מניות - שווי שוק | מדדי מניות - שווי שוק
+- TS_B: מדדי מניות ענפיים | מדדי מניות ענפיים
+- TS_S: מדדי מניות מיוחדים | מדדי מניות מיוחדים
+- TS_ED: מדדי מניות והמירים סוף יום | מדדי מניות והמירים סוף יום
+- GB_N_R: אגח ממשלתי צמוד ושקלי | אגח ממשלתי צמוד ושקלי
+- TS_ALL: מניות ויחידות השתתפות | מניות ויחידות השתתפות
+- ST_B: מניות בנקים-פרטני | מניות בנקים-פרטני
+- CB_C: אג"ח COCO | אג"ח COCO
+- GB_ALL: אג"ח ממשלתיות סך הכל | אג"ח ממשלתיות סך הכל
+- CB_SPR: אג"ח קונצרניות לפי קבוצות מרווח | אג"ח קונצרניות לפי קבוצות מרווח
+- CB_BP: סלי אג"ח בנקים-פרטני | סלי אג"ח בנקים-פרטני
+### CL_DWH_COMP_NAME: Comp name DWH
+- BS1091: אגח קונצרני אג"ח COCO - צמוד | אגח קונצרני אג"ח COCO - צמוד
+- BS1092: צמוד מדד - בנקים - כל החברות | צמוד מדד - בנקים - כל החברות
+- BS1093: צמוד מדד - ביטוח - כל החברות | צמוד מדד - ביטוח - כל החברות
+- BS1094: שקלי - ביומד - כל החברות | שקלי - ביומד - כל החברות
+- BS1095: שקלי - ביטוח - כל החברות | שקלי - ביטוח - כל החברות
+- BS1096: שקלי - בנקים - כל החברות | שקלי - בנקים - כל החברות
+- BS1097: שקלי - השקעה ואחזקות - כל החברות | שקלי - השקעה ואחזקות - כל החברות
+- BS1098: צמוד מדד - מסחר ושרותים - כל החברות | צמוד מדד - מסחר ושרותים - כל החברות
+- I751: בונד חיסכון קצר | בונד חיסכון קצר
+- I752: תל בונד 125 ערך שקלי | תל בונד 125 ערך שקלי
+- I750: תלבונד צמוד בנקוחברממשלתי | תלבונד צמוד בנקוחברממשלתי
+- I756: חיסכון צמודות דירוג מושלם | חיסכון צמודות דירוג מושלם
+- I753: תל בונד 125 ערך צמוד | תל בונד 125 ערך צמוד
+- BS1090: אגח קונצרני אג"ח COCO - שקלי | אגח קונצרני אג"ח COCO - שקלי
+- I759: חיסכון לא צמוד דירוג כפול | חיסכון לא צמוד דירוג כפול
+- I757: חסכון לא צמוד דירוג מושלם | חסכון לא צמוד דירוג מושלם
+- I637: תל גוב- צמודות 0-2 | תל גוב- צמודות 0-2
+- I758: חיסכון צמודות דירוג כפול | חיסכון צמודות דירוג כפול
+- BS1099: צמוד מדד - שרותים פיננסיים - כל החברות | צמוד מדד - שרותים פיננסיים - כל החברות
+- I740: ALL-BOND שקלי | ALL-BOND שקלי
+- I744: תל בונד-קוקו AA | תל בונד-קוקו AA
+- I745: תל בונד תשואות-פיזור רחב | תל בונד תשואות-פיזור רחב
+- I742: תל בונד שקלי-100 | תל בונד שקלי-100
+- I743: תל בונד-100 | תל בונד-100
+- I627: מדד אגח נסחרות וצמודות מטח ממשלתי | מדד אגח נסחרות וצמודות מטח ממשלתי
+- I748: תל בונד-שקלי 10-5 | תל בונד-שקלי 10-5
+- I628: מדד אגח נסחר וצמוד מטח קונצרני | מדד אגח נסחר וצמוד מטח קונצרני
+- I749: תל בונד-צמודות 10-5 | תל בונד-צמודות 10-5
+- I746: תב תשואות שקלי-פיזור רחב | תב תשואות שקלי-פיזור רחב
+- I626: מדד נסחרות וצמודות מט"ח | מדד נסחרות וצמודות מט"ח
+- I747: תל בונד בנקים מורחב | תל בונד בנקים מורחב
+- BS1070: צמוד מדד - AAA - כל החברות | צמוד מדד - AAA - כל החברות
+- BS1071: צמוד מדד - AA - כל החברות | צמוד מדד - AA - כל החברות
+- BS1072: צמוד מדד - A - כל החברות | צמוד מדד - A - כל החברות
+- BS1073: צמוד מדד - BBB - כל החברות | צמוד מדד - BBB - כל החברות
+- BS1074: אגח קונצרני צמוד BB | אגח קונצרני צמוד BB
+- BS1075: אגח קונצרני צמוד - דירוגים נמוכים | אגח קונצרני צמוד - דירוגים נמוכים
+- BS1076: אגח קונצרני צמוד - לא מדורג | אגח קונצרני צמוד - לא מדורג
+- I658: תל גוב- צמודות 5-10 | תל גוב- צמודות 5-10
+- BS1077: שקלי - AAA - כל החברות | שקלי - AAA - כל החברות
+- BS1078: שקלי - AA - כל החברות | שקלי - AA - כל החברות
+- BS1079: שקלי - AA - חברות ישראליות בלבד | שקלי - AA - חברות ישראליות בלבד
+- BS1080: שקלי - AA - חברות זרות בלבד | שקלי - AA - חברות זרות בלבד
+- BS1081: שקלי - A - כל החברות | שקלי - A - כל החברות
+- BS1082: שקלי - A - חברות ישראליות בלבד | שקלי - A - חברות ישראליות בלבד
+- BS1083: שקלי - A - חברות זרות בלבד | שקלי - A - חברות זרות בלבד
+- BS1084: שקלי - BBB - כל החברות | שקלי - BBB - כל החברות
+- BS1085: שקלי - BBB - חברות ישראליות בלבד | שקלי - BBB - חברות ישראליות בלבד
+- BS1086: שקלי - BBB - חברות זרות בלבד | שקלי - BBB - חברות זרות בלבד
+- BS1087: אגח קונצרני שקלי BB | אגח קונצרני שקלי BB
+- I762: תל-בונד בולט 2029 ישראל | תל-בונד בולט 2029 ישראל
+- I763: תל-בונד נע"מ | תל-בונד נע"מ
+- I760: תל-בונד בולט 2029 שקלי | תל-בונד בולט 2029 שקלי
+- I761: תל-בונד בולט 2028/10 צמוד | תל-בונד בולט 2028/10 צמוד
+- I401: מדד מניות רשימה ראשית | מדד מניות רשימה ראשית
+- I646: תל גוב- צמודות 2-5 | תל גוב- צמודות 2-5
+- I764: אג"ח מגובה פקדונות | אג"ח מגובה פקדונות
+- BS1088: אגח קונצרני שקלי - דירוגים נמוכים | אגח קונצרני שקלי - דירוגים נמוכים
+- BS1089: אגח קונצרני שקלי - לא מדורג | אגח קונצרני שקלי - לא מדורג
+- I137_X_627: ת"א-125 ללא חברת טבע | ת"א-125 ללא חברת טבע
+- I710_IL: מדד תל בונד שקלי - חברות ישראליות בלבד | מדד תל בונד שקלי - חברות ישראליות בלבד
+- I692: מדד אגח ממשלתי צ.מדד 7-10 ש' לפד' | מדד אגח ממשלתי צ.מדד 7-10 ש' לפד'
+- I693: מדד אגח ממשלתי צ.מדד 10-15 ש' לפד' | מדד אגח ממשלתי צ.מדד 10-15 ש' לפד'
+- I690: תל גוב- לא צמודות | תל גוב- לא צמודות
+- I696: מדד אגח  צמודות ממשלתיות (כל האגח) | מדד אגח  צמודות ממשלתיות (כל האגח)
+- I697: מדד אגח צמודות קונצרניות | מדד אגח צמודות קונצרניות
+- I694: צמודות מדד 15+ שנים | צמודות מדד 15+ שנים
+- I695: מדד אגח  צמודות   ס"הכ כללי | מדד אגח  צמודות   ס"הכ כללי
+- I698: מדד צמודות למדד ריבית קבועה | מדד צמודות למדד ריבית קבועה
+- I699: מדד אגח צמודות מדד ר' משתנה ממשלתי | מדד אגח צמודות מדד ר' משתנה ממשלתי
+- I200: תל דיב אריסטוקרט | תל דיב אריסטוקרט
+- I202: ת"א-90 WE חברות רווחיות | ת"א-90 WE חברות רווחיות
+- I201: מדד מניות רשימה מקבילה | מדד מניות רשימה מקבילה
+- I204: ת"א בנקים-5 משקל שווה | ת"א בנקים-5 משקל שווה
+- I203: ת"א-WE60EMS חברות רווחיות | ת"א-WE60EMS חברות רווחיות
+- I205: ת"א בנקים ביטוח משקל שווה | ת"א בנקים ביטוח משקל שווה
+- BS1130: אגח קונצרני - בנק ירושלים - אג"ח (ללא COCO) - צמוד | אגח קונצרני - בנק ירושלים - אג"ח (ללא COCO) - צמוד
+- BS1010: שקלי - תעשיה - כל החברות | שקלי - תעשיה - כל החברות
+- BS1131: אגח קונצרני - בנק ירושלים - אג"ח (ללא COCO) - שקלי | אגח קונצרני - בנק ירושלים - אג"ח (ללא COCO) - שקלי
+- I598: 35ATV | 35ATV
+- I117: מדד השקעה ואחזקות מניות והמ' | מדד השקעה ואחזקות מניות והמ'
+- BS1019: אגח קונצרני מרווח מ - 5% עד 10% - צמוד | אגח קונצרני מרווח מ - 5% עד 10% - צמוד
+- BS1011: שקלי - נדל"ן מניב בחו"ל - כל החברות | שקלי - נדל"ן מניב בחו"ל - כל החברות
+- BS1132: אגח קונצרני - בנק ירושלים - אג"ח (ללא COCO) - שקלי וצמוד | אגח קונצרני - בנק ירושלים - אג"ח (ללא COCO) - שקלי וצמוד
+- BS1012: שקלי - נדל"ן מניב בישראל - כל החברות | שקלי - נדל"ן מניב בישראל - כל החברות
+- BS1133: אגח קונצרני - בנק ירושלים - אג"ח COCO שקלי וצמוד | אגח קונצרני - בנק ירושלים - אג"ח COCO שקלי וצמוד
+- BS1013: שקלי - בנייה - כל החברות | שקלי - בנייה - כל החברות
+- BS1134: בנק ירושלים-מניה | בנק ירושלים-מניה
+- BS1014: צמוד מדד - נדל"ן מניב בחו"ל - כל החברות | צמוד מדד - נדל"ן מניב בחו"ל - כל החברות
+- BS1135: אגח קונצרני - בנק לאומי - אג"ח (ללא COCO) - צמוד | אגח קונצרני - בנק לאומי - אג"ח (ללא COCO) - צמוד
+- BS1015: צמוד מדד - נדל"ן מניב בישראל - כל החברות | צמוד מדד - נדל"ן מניב בישראל - כל החברות
+- BS1136: אגח קונצרני - בנק לאומי - אג"ח (ללא COCO) - שקלי | אגח קונצרני - בנק לאומי - אג"ח (ללא COCO) - שקלי
+- BS1016: צמוד מדד - בנייה - כל החברות | צמוד מדד - בנייה - כל החברות
+- BS1137: אגח קונצרני - בנק לאומי - אג"ח (ללא COCO) - שקלי וצמוד | אגח קונצרני - בנק לאומי - אג"ח (ללא COCO) - שקלי וצמוד
+- BS1017: אגח קונצרני מרווח עד 2% - צמוד | אגח קונצרני מרווח עד 2% - צמוד
+- BS1138: אגח קונצרני - בנק לאומי - אג"ח COCO שקלי וצמוד | אגח קונצרני - בנק לאומי - אג"ח COCO שקלי וצמוד
+- BS1139: בנק לאומי-מניה | בנק לאומי-מניה
+- BS1018: אגח קונצרני מרווח מ-2% עד 5% - צמוד | אגח קונצרני מרווח מ-2% עד 5% - צמוד
+- BS1140: אגח קונצרני - בנק מוניציפל - אג"ח (ללא COCO) - צמוד | אגח קונצרני - בנק מוניציפל - אג"ח (ללא COCO) - צמוד
+- BS1020: אגח קונצרני מרווח מעל 10% - צמוד | אגח קונצרני מרווח מעל 10% - צמוד
+- BS1141: אגח קונצרני - בנק מוניציפל - אג"ח (ללא COCO) - שקלי | אגח קונצרני - בנק מוניציפל - אג"ח (ללא COCO) - שקלי
+- BS1021: אגח קונצרני תשואה עד 2% - צמוד | אגח קונצרני תשואה עד 2% - צמוד
+- BS1142: אגח קונצרני - בנק מוניציפל - אג"ח (ללא COCO) - שקלי וצמוד | אגח קונצרני - בנק מוניציפל - אג"ח (ללא COCO) - שקלי וצמוד
+- BS1022: אגח קונצרני תשואה מ-2% ועד 5% - צמוד | אגח קונצרני תשואה מ-2% ועד 5% - צמוד
+- BS1143: אגח קונצרני - בנק מוניציפל - אג"ח COCO שקלי וצמוד | אגח קונצרני - בנק מוניציפל - אג"ח COCO שקלי וצמוד
+- BS1144: בנק מוניציפל -מניה | בנק מוניציפל -מניה
+- BS1023: אגח קונצרני תשואה מ - 5% עד 10% - צמוד | אגח קונצרני תשואה מ - 5% עד 10% - צמוד
+- BS1024: אגח קונצרני שקלי וצמוד A - מקומי | אגח קונצרני שקלי וצמוד A - מקומי
+- BS1145: אגח קונצרני - בנק מזרחי טפחות - אג"ח (ללא COCO) - צמוד | אגח קונצרני - בנק מזרחי טפחות - אג"ח (ללא COCO) - צמוד
+- BS1025: אגח קונצרני שקלי וצמוד A - זרות | אגח קונצרני שקלי וצמוד A - זרות
+- BS1146: אגח קונצרני - בנק מזרחי טפחות - אג"ח (ללא COCO) - שקלי | אגח קונצרני - בנק מזרחי טפחות - אג"ח (ללא COCO) - שקלי
+- BS1026: אגח קונצרני שקלי וצמוד BBB כל החברות | אגח קונצרני שקלי וצמוד BBB כל החברות
+- BS1147: אגח קונצרני - בנק מזרחי טפחות - אג"ח (ללא COCO) - שקלי וצמוד | אגח קונצרני - בנק מזרחי טפחות - אג"ח (ללא COCO) - שקלי וצמוד
+- BS1027: אגח קונצרני שקלי וצמוד BBB - מקומי | אגח קונצרני שקלי וצמוד BBB - מקומי
+- BS1148: אגח קונצרני - בנק מזרחי טפחות - אג"ח COCO שקלי וצמוד | אגח קונצרני - בנק מזרחי טפחות - אג"ח COCO שקלי וצמוד
+- BS1149: בנק מזרחי טפחות-מניה | בנק מזרחי טפחות-מניה
+- BS1028: אגח קונצרני שקלי וצמוד BBB - זרות | אגח קונצרני שקלי וצמוד BBB - זרות
+- BS1029: אגח קונצרני שקלי וצמוד BB | אגח קונצרני שקלי וצמוד BB
+- I013: מדד בנקים מניות והמירים | מדד בנקים מניות והמירים
+- I135: מדד מניות מרץ | מדד מניות מרץ
+- I137: ת"א-125 (ת"א-100 עד לתאריך 9/2/2017) | ת"א-125 (ת"א-100 עד לתאריך 9/2/2017)
+- BS1118: אגח קונצרני - בנק אגוד - אג"ח COCO שקלי וצמוד | אגח קונצרני - בנק אגוד - אג"ח COCO שקלי וצמוד
+- BS1119: בנק אגוד-מניה | בנק אגוד-מניה
+- BS1110: אגח קונצרני נדל"ן ובינוי - כל החברות - שקלי וצמוד | אגח קונצרני נדל"ן ובינוי - כל החברות - שקלי וצמוד
+- BS1111: אגח קונצרני פיננסי - בנקים, ביטוח - שקלי וצמוד | אגח קונצרני פיננסי - בנקים, ביטוח - שקלי וצמוד
+- BS1112: אגח קונצרני נדל"ן - תת ענף נדל"ן מניב בחו"ל - שקלי וצמוד | אגח קונצרני נדל"ן - תת ענף נדל"ן מניב בחו"ל - שקלי וצמוד
+- BS1113: אגח קונצרני נדל"ן - תת ענף נדל"ן מניב בישראל - שקלי וצמוד | אגח קונצרני נדל"ן - תת ענף נדל"ן מניב בישראל - שקלי וצמוד
+- BS1114: אגח קונצרני נדל"ן - תת ענף בנייה - שקלי וצמוד | אגח קונצרני נדל"ן - תת ענף בנייה - שקלי וצמוד
+- BS1115: אגח קונצרני - בנק אגוד - אג"ח (ללא COCO) - צמוד | אגח קונצרני - בנק אגוד - אג"ח (ללא COCO) - צמוד
+- BS1116: אגח קונצרני - בנק אגוד - אג"ח (ללא COCO) - שקלי | אגח קונצרני - בנק אגוד - אג"ח (ללא COCO) - שקלי
+- BS1117: אגח קונצרני - בנק אגוד - אג"ח (ללא COCO) - שקלי וצמוד | אגח קונצרני - בנק אגוד - אג"ח (ללא COCO) - שקלי וצמוד
+- BS1120: אגח קונצרני - בנק בינלאומי - אג"ח (ללא COCO) - צמוד | אגח קונצרני - בנק בינלאומי - אג"ח (ללא COCO) - צמוד
+- I002: מדד מניות כללי | מדד מניות כללי
+- I001: מדד מניות והמירים כללי | מדד מניות והמירים כללי
+- I004: מדד אגח להמרה כללי | מדד אגח להמרה כללי
+- I003: מדד אופציות כללי | מדד אופציות כללי
+- I127: מדד חיפושי גז ונפט מניות והמ' | מדד חיפושי גז ונפט מניות והמ'
+- BS1129: בנק דיסקונט-מניה | בנק דיסקונט-מניה
+- BS1008: אגח קונצרני פיננסי - בנקים, ביטוח - שקלי | אגח קונצרני פיננסי - בנקים, ביטוח - שקלי
+- BS1009: שקלי - שרותים פיננסיים - כל החברות | שקלי - שרותים פיננסיים - כל החברות
+- BS1121: אגח קונצרני - בנק בינלאומי - אג"ח (ללא COCO) - שקלי | אגח קונצרני - בנק בינלאומי - אג"ח (ללא COCO) - שקלי
+- BS1001: צמוד מדד - נדל"ן ובינוי - חברות זרות בלבד | צמוד מדד - נדל"ן ובינוי - חברות זרות בלבד
+- BS1122: אגח קונצרני - בנק בינלאומי - אג"ח (ללא COCO) - שקלי וצמוד | אגח קונצרני - בנק בינלאומי - אג"ח (ללא COCO) - שקלי וצמוד
+- BS1002: שקלי - נדל"ן ובינוי - חברות זרות בלבד | שקלי - נדל"ן ובינוי - חברות זרות בלבד
+- BS1123: אגח קונצרני - בנק בינלאומי - אג"ח COCO שקלי וצמוד | אגח קונצרני - בנק בינלאומי - אג"ח COCO שקלי וצמוד
+- BS1003: צמוד מדד - נדל"ן ובינוי - חברות ישראליות בלבד | צמוד מדד - נדל"ן ובינוי - חברות ישראליות בלבד
+- BS1124: בנק בינלאומי-מניה | בנק בינלאומי-מניה
+- BS1004: שקלי - נדל"ן ובינוי - חברות ישראליות בלבד | שקלי - נדל"ן ובינוי - חברות ישראליות בלבד
+- BS1125: אגח קונצרני - בנק דיסקונט - אג"ח (ללא COCO) - צמוד | אגח קונצרני - בנק דיסקונט - אג"ח (ללא COCO) - צמוד
+- BS1005: צמוד מדד - נדל"ן ובינוי - כל החברות | צמוד מדד - נדל"ן ובינוי - כל החברות
+- BS1126: אגח קונצרני - בנק דיסקונט - אג"ח (ללא COCO) - שקלי | אגח קונצרני - בנק דיסקונט - אג"ח (ללא COCO) - שקלי
+- BS1006: שקלי - נדל"ן ובינוי - כל החברות | שקלי - נדל"ן ובינוי - כל החברות
+- BS1127: אגח קונצרני - בנק דיסקונט - אג"ח (ללא COCO) - שקלי וצמוד | אגח קונצרני - בנק דיסקונט - אג"ח (ללא COCO) - שקלי וצמוד
+- BS1007: אגח קונצרני פיננסי - בנקים, ביטוח - צמוד | אגח קונצרני פיננסי - בנקים, ביטוח - צמוד
+- BS1128: אגח קונצרני - בנק דיסקונט - אג"ח COCO שקלי וצמוד | אגח קונצרני - בנק דיסקונט - אג"ח COCO שקלי וצמוד
+- I150: מדד  מניות מעלה | מדד  מניות מעלה
+- BS1050: אגח קונצרני מרווח מעל 10% - שקלי | אגח קונצרני מרווח מעל 10% - שקלי
+- BS1051: אגח קונצרני תשואה עד 2% - שקלי | אגח קונצרני תשואה עד 2% - שקלי
+- I151: מדד מניות  כרמ | מדד מניות  כרמ
+- BS1052: אגח קונצרני תשואה מ-2% ועד 5% - שקלי | אגח קונצרני תשואה מ-2% ועד 5% - שקלי
+- I033: מדד ביטוח מניות והמירים | מדד ביטוח מניות והמירים
+- BS1053: אגח קונצרני תשואה מ - 5% עד 10% - שקלי | אגח קונצרני תשואה מ - 5% עד 10% - שקלי
+- BS1054: אגח קונצרני תשואה מעל 10% - שקלי | אגח קונצרני תשואה מעל 10% - שקלי
+- BS1055: אגח קונצרני מרווח עד 2% - שקלי וצמוד | אגח קונצרני מרווח עד 2% - שקלי וצמוד
+- BS1056: אגח קונצרני מרווח מ-2% ועד 5% - שקלי וצמוד | אגח קונצרני מרווח מ-2% ועד 5% - שקלי וצמוד
+- BS1057: אגח קונצרני מרווח מ - 5% עד 10% - שקלי וצמוד | אגח קונצרני מרווח מ - 5% עד 10% - שקלי וצמוד
+- BS1058: אגח קונצרני מרווח מעל 10% - שקלי וצמוד | אגח קונצרני מרווח מעל 10% - שקלי וצמוד
+- BS1059: אגח קונצרני סך הסקטור העסקי ללא בנקים וביטוח - שקלי וצמוד | אגח קונצרני סך הסקטור העסקי ללא בנקים וביטוח - שקלי וצמוד
+- BS1060: אגח קונצרני סך הסקטור העסקי - שקלי וצמוד | אגח קונצרני סך הסקטור העסקי - שקלי וצמוד
+- BS1061: אגח קונצרני AAA שקלי וצמוד | אגח קונצרני AAA שקלי וצמוד
+- BS1062: אגח קונצרני שקלי וצמוד - AA - כל החברות | אגח קונצרני שקלי וצמוד - AA - כל החברות
+- BS1063: אגח קונצרני שקלי וצמוד - AA - מקומי | אגח קונצרני שקלי וצמוד - AA - מקומי
+- I143: ת"א-90 (ת"א-75 עד לתאריך 9/2/2017) | ת"א-90 (ת"א-75 עד לתאריך 9/2/2017)
+- BS1064: אגח קונצרני שקלי וצמוד - AA - זרות | אגח קונצרני שקלי וצמוד - AA - זרות
+- I142: ת"א-35 (ת"א-25 עד לתאריך 9/2/2017) | ת"א-35 (ת"א-25 עד לתאריך 9/2/2017)
+- BS1065: אגח קונצרני שקלי וצמוד A - כל החברות | אגח קונצרני שקלי וצמוד A - כל החברות
+- I145: ת"א גלובל-בלוטק (בלוטק 50 עד לתאריך 9/2/2017) | ת"א גלובל-בלוטק (בלוטק 50 עד לתאריך 9/2/2017)
+- I147: ת"א-SME60  (ת"א יתר-50 עד לתאריך 9/2/2017) | ת"א-SME60  (ת"א יתר-50 עד לתאריך 9/2/2017)
+- I146: מדד מניות תל טק 15 | מדד מניות תל טק 15
+- I025: מדד מניות בנק' למשכנתא' ומוס' מימון | מדד מניות בנק' למשכנתא' ומוס' מימון
+- I149: ת"א-נדל"ן (ת"א נדל"ן-15 עד לתאריך 9/2/2017) | ת"א-נדל"ן (ת"א נדל"ן-15 עד לתאריך 9/2/2017)
+- I148: מדד מניות ת"א פיננסים 15 | מדד מניות ת"א פיננסים 15
+- BS1066: צמוד מדד - סך הסקטור העסקי - כל החברות | צמוד מדד - סך הסקטור העסקי - כל החברות
+- BS1067: צמוד מדד - סך הסקטור העסקי ללא בנקים וביטוח - כל החברות | צמוד מדד - סך הסקטור העסקי ללא בנקים וביטוח - כל החברות
+- BS1068: שקלי - סך הסקטור העסקי - כל החברות | שקלי - סך הסקטור העסקי - כל החברות
+- BS1069: אגח קונצרני סך הסקטור העסקי ללא בנקים וביטוח - שקלי | אגח קונצרני סך הסקטור העסקי ללא בנקים וביטוח - שקלי
+- I170: מדד מניות ת"א נפט וגז | מדד מניות ת"א נפט וגז
+- I172: ת"א-תקשורת וטכנולוגיות מידע (ת"א-תקשורת עד לתאריך 9/2/2017) | ת"א-תקשורת וטכנולוגיות מידע (ת"א-תקשורת עד לתאריך 9/2/2017)
+- I171: ת"א ביטוח-פלוס (ת"א-ביטוח עד לתאריך 9/2/2017) | ת"א ביטוח-פלוס (ת"א-ביטוח עד לתאריך 9/2/2017)
+- I174: ת"א-25 נטו דולר | ת"א-25 נטו דולר
+- BS1150: אגח קונצרני - בנק פועלים - אג"ח (ללא COCO) - צמוד | אגח קונצרני - בנק פועלים - אג"ח (ללא COCO) - צמוד
+- I173: ת"א טק-עילית | ת"א טק-עילית
+- BS1030: אגח קונצרני שקלי וצמוד - דירוגים נמוכים | אגח קונצרני שקלי וצמוד - דירוגים נמוכים
+- BS1151: אגח קונצרני - בנק פועלים - אג"ח (ללא COCO) - שקלי | אגח קונצרני - בנק פועלים - אג"ח (ללא COCO) - שקלי
+- I176: ת"א-SME150 | ת"א-SME150
+- BS1031: אגח קונצרני שקלי וצמוד - לא מדורג | אגח קונצרני שקלי וצמוד - לא מדורג
+- BS1152: אגח קונצרני - בנק פועלים - אג"ח (ללא COCO) - שקלי וצמוד | אגח קונצרני - בנק פועלים - אג"ח (ללא COCO) - שקלי וצמוד
+- I175: ת"א-רימון | ת"א-רימון
+- BS1032: אגח קונצרני אג"ח COCO - שקלי וצמוד | אגח קונצרני אג"ח COCO - שקלי וצמוד
+- BS1153: אגח קונצרני - בנק פועלים - אג"ח COCO שקלי וצמוד | אגח קונצרני - בנק פועלים - אג"ח COCO שקלי וצמוד
+- I178: ת"א תעשייה | ת"א תעשייה
+- I177: ת"א סקטור-באלאנס | ת"א סקטור-באלאנס
+- I179: ת"א פמילי | ת"א פמילי
+- BS1154: בנק פועלים-מניה | בנק פועלים-מניה
+- BS1033: אגח קונצרני בנקים - שקלי וצמוד | אגח קונצרני בנקים - שקלי וצמוד
+- BS1034: אגח קונצרני ביטוח - שקלי וצמוד | אגח קונצרני ביטוח - שקלי וצמוד
+- BS1155: אגח קונצרני - המערכת הבנקאית - אג"ח (ללא COCO) - צמוד | אגח קונצרני - המערכת הבנקאית - אג"ח (ללא COCO) - צמוד
+- BS1035: אגח קונצרני מסחר ושרותים - שקלי וצמוד | אגח קונצרני מסחר ושרותים - שקלי וצמוד
+- BS1156: אגח קונצרני - המערכת הבנקאית - אג"ח (ללא COCO) - שקלי | אגח קונצרני - המערכת הבנקאית - אג"ח (ללא COCO) - שקלי
+- BS1036: אגח קונצרני שירותים פיננסיים - שקלי וצמוד | אגח קונצרני שירותים פיננסיים - שקלי וצמוד
+- BS1157: אגח קונצרני - המערכת הבנקאית - אג"ח (ללא COCO) - שקלי וצמוד | אגח קונצרני - המערכת הבנקאית - אג"ח (ללא COCO) - שקלי וצמוד
+- BS1037: אגח קונצרני תעשייה - שקלי וצמוד | אגח קונצרני תעשייה - שקלי וצמוד
+- BS1158: אגח קונצרני - המערכת הבנקאית - אג"ח COCO שקלי וצמוד | אגח קונצרני - המערכת הבנקאית - אג"ח COCO שקלי וצמוד
+- BS1038: אגח קונצרני השקעה ואחזקות - כל החברות - שקלי וצמוד | אגח קונצרני השקעה ואחזקות - כל החברות - שקלי וצמוד
+- BS1159: מניות - המערכת הבנקאית - מניה | מניות - המערכת הבנקאית - מניה
+- BS1039: אגח קונצרני השקעה ואחזקות - מקומית - שקלי | אגח קונצרני השקעה ואחזקות - מקומית - שקלי
+- I161: מדד מניות יתר מניות והמירים | מדד מניות יתר מניות והמירים
+- I160: מדד מניות  רצף | מדד מניות  רצף
+- BS1160: מניות - סך הכל | מניות - סך הכל
+- I163: ת"א-צמיחה (ת"א יתר-מאגר עד לתאריך 9/2/2017) | ת"א-צמיחה (ת"א יתר-מאגר עד לתאריך 9/2/2017)
+- BS1040: אגח קונצרני השקעה ואחזקות - זרות - שקלי | אגח קונצרני השקעה ואחזקות - זרות - שקלי
+- BS1161: אג"ח ממשלתיות- סך הכל - שקלי וצמוד | אג"ח ממשלתיות- סך הכל - שקלי וצמוד
+- I162: מדד יתר מניות | מדד יתר מניות
+- I041: מדד מניות מסחר ושרותים | מדד מניות מסחר ושרותים
+- BS1041: אגח קונצרני חיפושי נפט וגז - שקלי וצמוד | אגח קונצרני חיפושי נפט וגז - שקלי וצמוד
+- BS1162: אג"ח קונצרני - סך הכל - שקלי וצמוד | אג"ח קונצרני - סך הכל - שקלי וצמוד
+- BS1042: אגח קונצרני טכנולוגיה - שקלי וצמוד | אגח קונצרני טכנולוגיה - שקלי וצמוד
+- BS1163: אגח קונצרני - בנק מרכנתיל - אג"ח (ללא COCO) - צמוד | אגח קונצרני - בנק מרכנתיל - אג"ח (ללא COCO) - צמוד
+- I164: ת"א בנקים-5 (ת"א-בנקים עד לתאריך 9/2/2017) | ת"א בנקים-5 (ת"א-בנקים עד לתאריך 9/2/2017)
+- BS1043: אגח קונצרני ביומד - שקלי וצמוד | אגח קונצרני ביומד - שקלי וצמוד
+- BS1164: אגח קונצרני - בנק מרכנתיל - אג"ח (ללא COCO) - שקלי | אגח קונצרני - בנק מרכנתיל - אג"ח (ללא COCO) - שקלי
+- I167: מדד ת"א-ביומד | מדד ת"א-ביומד
+- I166: מדד תל-דיב 20 | מדד תל-דיב 20
+- I169: מדד ת"א טכנולוגיה | מדד ת"א טכנולוגיה
+- I168: ת"א All-Share (ת"א-מאגר עד לתאריך 9/2/2017) | ת"א All-Share (ת"א-מאגר עד לתאריך 9/2/2017)
+- BS1044: אגח קונצרני נדל"ן ובינוי - זרות - שקלי וצמוד | אגח קונצרני נדל"ן ובינוי - זרות - שקלי וצמוד
+- BS1165: אגח קונצרני - בנק מרכנתיל - אג"ח (ללא COCO) - שקלי וצמוד | אגח קונצרני - בנק מרכנתיל - אג"ח (ללא COCO) - שקלי וצמוד
+- BS1045: אגח קונצרני נדל"ן ובינוי מקומי - שקלי וצמוד | אגח קונצרני נדל"ן ובינוי מקומי - שקלי וצמוד
+- BS1166: אגח קונצרני - בנק מרכנתיל - אג"ח COCO שקלי וצמוד | אגח קונצרני - בנק מרכנתיל - אג"ח COCO שקלי וצמוד
+- BS1167: בנק מרכנתיל-מניה | בנק מרכנתיל-מניה
+- BS1046: אגח קונצרני תשואה מעל 10% - צמוד | אגח קונצרני תשואה מעל 10% - צמוד
+- BS1047: אגח קונצרני מרווח עד 2% - שקלי | אגח קונצרני מרווח עד 2% - שקלי
+- BS1048: אגח קונצרני מרווח מ-2% ועד 5% - שקלי | אגח קונצרני מרווח מ-2% ועד 5% - שקלי
+- BS1049: אגח קונצרני מרווח מ - 5% עד 10% - שקלי | אגח קונצרני מרווח מ - 5% עד 10% - שקלי
+- I073: מדד מניות חברות תעשייה | מדד מניות חברות תעשייה
+- BM101: אג"ח ממשלתיות צמודות ל-2 שנים (מודל ריבועים פחותים ממושקל) | אג"ח ממשלתיות צמודות ל-2 שנים (מודל ריבועים פחותים ממושקל)
+- I194: ת"א-בנקים | ת"א-בנקים
+- I196: ת"א-קומבו 90 ובנקים 5 | ת"א-קומבו 90 ובנקים 5
+- I195: ת"א-125 ערך | ת"א-125 ערך
+- I198: ת"א-50 | ת"א-50
+- I197: ת"א-20 | ת"א-20
+- BM107: אג"ח ממשלתיות צמודות ל-5 שנים (ביזפורטל) | אג"ח ממשלתיות צמודות ל-5 שנים (ביזפורטל)
+- I199: תא-200 | תא-200
+- BM106: 10-year unindexed government bonds (weighted least squares model) | אג"ח ממשלתיות לא צמודות ל-10 שנים (מודל ריבועים פחותים ממושקל)
+- BM109: אג"ח ממשלתיות לא צמודות ל-2 שנים (ביזפורטל) | אג"ח ממשלתיות לא צמודות ל-2 שנים (ביזפורטל)
+- BM108: אג"ח ממשלתיות צמודות ל-10 שנים (ביזפורטל) | אג"ח ממשלתיות צמודות ל-10 שנים (ביזפורטל)
+- BM103: אג"ח ממשלתיות צמודות ל-10 שנים (מודל ריבועים פחותים ממושקל) | אג"ח ממשלתיות צמודות ל-10 שנים (מודל ריבועים פחותים ממושקל)
+- BM102: אג"ח ממשלתיות צמודות ל-5 שנים (מודל ריבועים פחותים ממושקל) | אג"ח ממשלתיות צמודות ל-5 שנים (מודל ריבועים פחותים ממושקל)
+- BM105: 5-year unindexed government bonds (weighted least squares model) | אג"ח ממשלתיות לא צמודות ל-5 שנים (מודל ריבועים פחותים ממושקל)
+- BM104: אג"ח ממשלתיות לא צמודות ל-2 שנים (מודל ריבועים פחותים ממושקל) | אג"ח ממשלתיות לא צמודות ל-2 שנים (מודל ריבועים פחותים ממושקל)
+- BM110: אג"ח ממשלתיות לא צמודות ל-5 שנים (ביזפורטל) | אג"ח ממשלתיות לא צמודות ל-5 שנים (ביזפורטל)
+- I181: ת"א-בנייה | ת"א-בנייה
+- I180: ת"א-תשתיות אנרגיה | ת"א-תשתיות אנרגיה
+- I183: ת"א-מניב חו"ל | ת"א-מניב חו"ל
+- BM111: אג"ח ממשלתיות לא צמודות ל-10 שנים (ביזפורטל) | אג"ח ממשלתיות לא צמודות ל-10 שנים (ביזפורטל)
+- I182: ת"א-מניב ישראל | ת"א-מניב ישראל
+- I061: מדד נדל"ן ובנוי מניות והמירים | מדד נדל"ן ובנוי מניות והמירים
+- I185: ת"א-125 אקלים נקי מדלקים | ת"א-125 אקלים נקי מדלקים
+- I184: ת"א-קלינטק | ת"א-קלינטק
+- I187: ת"א-דואליות | ת"א-דואליות
+- I186: ת"א-קנאביס | ת"א-קנאביס
+- I189: ת"א-WE125 | ת"א-WE125
+- I188: ת"א- רשתות שיווק | ת"א- רשתות שיווק
+- I097: מדד כימיה, גומי ופלסטיק | מדד כימיה, גומי ופלסטיק
+- I089: מדד מניות חשמל אלקטרוניקה ואופטיקה | מדד מניות חשמל אלקטרוניקה ואופטיקה
+- BS1107: שקלי - חיפושי נפט וגז - כל החברות | שקלי - חיפושי נפט וגז - כל החברות
+- BS1108: שקלי - טכנולוגיה - כל החברות | שקלי - טכנולוגיה - כל החברות
+- BS1109: שקלי - מסחר ושרותים - כל החברות | שקלי - מסחר ושרותים - כל החברות
+- BS1100: צמוד מדד - תעשיה - כל החברות | צמוד מדד - תעשיה - כל החברות
+- BS1101: צמוד מדד - השקעה ואחזקות - כל החברות | צמוד מדד - השקעה ואחזקות - כל החברות
+- BS1102: צמוד מדד - השקעה ואחזקות - חברות ישראליות בלבד | צמוד מדד - השקעה ואחזקות - חברות ישראליות בלבד
+- BS1103: צמוד מדד - השקעה ואחזקות - חברות זרות בלבד | צמוד מדד - השקעה ואחזקות - חברות זרות בלבד
+- BS1104: צמוד מדד - חיפושי נפט וגז - כל החברות | צמוד מדד - חיפושי נפט וגז - כל החברות
+- BS1105: צמוד מדד - טכנולוגיה - כל החברות | צמוד מדד - טכנולוגיה - כל החברות
+- BS1106: אגח קונצרני ביומד - צמוד | אגח קונצרני ביומד - צמוד
+- BS166: עקום תשואות ממשלתית צמוד - פדיון 20 שנים | עקום תשואות ממשלתית צמוד - פדיון 20 שנים
+- BS167: עקום תשואות ממשלתית צמוד - פדיון 21 שנים | עקום תשואות ממשלתית צמוד - פדיון 21 שנים
+- BS168: Indexed govt. bonds, fixed interest - 22 years | עקום תשואות ממשלתית צמוד - פדיון 22 שנים
+- BS169: Indexed govt. bonds, fixed interest - 23 years | עקום תשואות ממשלתית צמוד - פדיון 23 שנים
+- BS170: Indexed govt. bonds, fixed interest - 24 years | עקום תשואות ממשלתית צמוד - פדיון 24 שנים
+- BS171: CPI-indexed government bond yield curve - maturity in 25 years | עקום תשואות ממשלתית צמוד - פדיון 25 שנים
+- BS172: Indexed govt. bonds, fixed interest - 26 years | עקום תשואות ממשלתית צמוד - פדיון 26 שנים
+- BS173: עקום תשואות ממשלתית צמוד - פדיון 27 שנים | עקום תשואות ממשלתית צמוד - פדיון 27 שנים
+- BS174: Indexed govt. bonds, fixed interest - 28 years | עקום תשואות ממשלתית צמוד - פדיון 28 שנים
+- BS175: Indexed govt. bonds, fixed interest - 29 years | עקום תשואות ממשלתית צמוד - פדיון 29 שנים
+- BS176: Indexed govt. bonds, fixed interest - 30 years | עקום תשואות ממשלתית צמוד - פדיון 30 שנים
+- BS177: אגח ממשלתי - עקום תשואות ממשלתית משתנה - פדיון 0-0.5 שנה | אגח ממשלתי - עקום תשואות ממשלתית משתנה - פדיון 0-0.5 שנה
+- BS178: עקום תשואות ממשלתית משתנה - פדיון 1 שנה | עקום תשואות ממשלתית משתנה - פדיון 1 שנה
+- BS179: עקום תשואות ממשלתית משתנה - פדיון 2 שנים | עקום תשואות ממשלתית משתנה - פדיון 2 שנים
+- BS180: עקום תשואות ממשלתית משתנה - פדיון 3 שנים | עקום תשואות ממשלתית משתנה - פדיון 3 שנים
+### CL_DWH_DATA_TYPE: Data type DWH
+- SPOT: ספוט | ספוט
+- FRW_INST: פורוורד מיידי | פורוורד מיידי
+- INF_EXP: Inflation expectations | ציפיות לאינפלציה
+- FRW: תשואה פורוורד | תשואה פורוורד
+- FRW_EXP: Forward inflation expectations | ציפיות לאינפלציה פורוורד
+- FRW_EXP_MONTHLY: ציפיות לאינפלציה פורוורד במונחים חודשיים | ציפיות לאינפלציה פורוורד במונחים חודשיים
+- YIELD_GAP_INDEX: מדד התפתחות פער התשואות בין העקום הנומינלי לריאלי | מדד התפתחות פער התשואות בין העקום הנומינלי לריאלי
+- SPR: Spread | מרווח תשואה
+- YTM: Yield to Maturity | תשואה לפדיון
+- DUR: Duration | מח"מ
+- MV: Market Value | שווי שוק
+- TRT: Trading Turnover | מחזור מסחר כספי
+- FV: Fair Value | שיערוך חוב
+- CS: Count of Securities | מספר ניירות ערך
+- CI: Count of Issuers | מספר מנפיקים
+- I: Index | ערך המדד
+- IV: Index Value | שווי שוק מדד
+- GQ: גורם כמות | גורם כמות
+- GQ_GP: אומדן לשינוי כמותי (גורם כמות + גורם ריבית) | אומדן לשינוי כמותי (גורם כמות + גורם ריבית)
+- GP: גורם מחיר | גורם מחיר
+- GI: גורם ריבית | גורם ריבית
+- FRW_EXP_INST: ציפיות לאינפלציה פורוורד מיידי | ציפיות לאינפלציה פורוורד מיידי
+- BAS: Bid ask spread | מרווח מחירי קנייה ומכירה
+- FRQ: Frequency | תדירות מסחר - מספר העסקאות בשעת מסחר
+- IMB: Imbalance | חוסר איזון
+- PR_IM: Price impact | השפעת מחיר
+- QS: Quoted size | כמות מצוטטת
+- TRS: Trade size | גודל עסקה
+- TO: Turnover | מהירות מחזור
+- V: Volatility | תנודתיות
+- TRU: מחזור מסחר בערך נקוב | מחזור מסחר בערך נקוב
+- NTT: מספר יחידות רשומות למסחר (הון רשום למסחר) | מספר יחידות רשומות למסחר (הון רשום למסחר)
+- CS_O: מספר ני"ע חריגים בסל | מספר ני"ע חריגים בסל
+- INF_MAX_TRGT: Inflation target range – upper bound | יעד אינפלציה - גבול עליון
+- INF_MIN_TRGT: Inflation target range - lower bound | יעד אינפלציה - גבול תחתון
+- ZC_YTM: Yield to Maturity - Zero Coupon Model | תשואה מעקום 0
+- ZC_FRW: תשואה פורוורד מעקום 0 | תשואה פורוורד מעקום 0
+- INF_MID_TRGT: Inflation target range – middle bound | יעד אינפלציה - אמצע הטווח
+### CL_FREQ: Frequency
+- B: Daily – businessweek | 
+- N: Minutely | 
+- A: Annual | שנתי
+- S: Half-yearly, semester | חצי שנתי
+- Q: Quarterly | רבעוני
+- M: Monthly | חודשי
+- W: Weekly | שבועי
+- D: Daily | יומי
+- H: Hourly | שעתי
+- W2: Biweekly | דו שבועי
+- M_2: Semimonthly | חצי חודשי
+### CL_INDEXATION_TYPE: Indexation type
+- CPI: Indexed to CPI | צמוד מדד
+- IFC: Indexed to foreign currencies | צמוד מט"ח
+- DFC: Denominated in foreign currencies | נקוב במט"ח
+- IFC_DFC: Indexed and denominated in foreign currencies | צמוד ונקוב מט"ח
+- _T: Total index segments | סך מגזרי הצמדה
+- _Z: Not applicable | לא רלוונטי
+- USD: USD | דולר
+- EUR: EUR | אירו
+- JPY: JPY | יין יפני
+- CHF: CHF | פרנק שווצרי
+- GBP: GBP | לירה שטרלינג
+- IFC_DFC_OTH: Other currencies | מטבעות אחרים
+- NI_CPI: אינו צמוד וצמוד מדד | אינו צמוד וצמוד מדד
+- _T_FC: כל מגזרי ההצמדה ללא צמוד ונקוב מט"ח | כל מגזרי ההצמדה ללא צמוד ונקוב מט"ח
+- OTHER: אחר | אחר
+- NFNI: Non-financial items | פריטים שאינם כספיים
+- NI: Not Indexed | לא צמוד
+- NI_F: לא צמוד - בריבית קבועה | לא צמוד - בריבית קבועה
+- _T_X_IFC: כל מגזרי ההצמה ללא צמוד מט"ח | כל מגזרי ההצמה ללא צמוד מט"ח
+### CL_INSTR_ASSET: Instrument and Assets Classification
+- _Z: Not applicable | לא רלוונטי
+- F: Total financial assets/liabilities | סך נכסים/התחייבויות פיננסיים
+- F_G: Liabilities and assets outside general government under guarantee | 
+- F_NG: Total assets/liabilities (financial and gross non-financial) | 
+- F_NN: Total assets/liabilities (financial and net non-financial) | 
+- F_SPV: Liabilities related to special purpose entities (EDP-FC concept) | 
+- F_SPVG: Guarantees provided to special purpose vehicles (FAM concept) | 
+- F1: Monetary gold and SDRs | זהב מוניטרי וזכויות משיכה מיוחדות
+- F11: Monetary gold | 
+- F11A: Gold bullion | 
+- F11B: Unallocated gold accounts | 
+- F11Z: Monetary gold, of which gold under swap for cash collateral | 
+- F12: SDRs | 
+- F12FR: SDRs, fixed rate | 
+- F12VR: SDRs, variable rate | 
+- F2: Currency and deposits | מזומנים ופיקדונות
+- F2_F4: Loans, currency and deposits: Currency and deposits + Loans | מזומנים
+- F21: Currency | 
+- F22: Transferable deposits | 
+- F221: Inter-bank positions | 
+- F221C: Inter-bank positions, of which intra-Eurosystem Technical claims | 
+- F221T: Inter-bank positions, of which TARGET accounts | 
+- F229: Other transferable deposits | 
+- F2291: Other transferable deposits, except overnight deposits | 
+- F29: Other deposits | 
+- F29A: Deposits with agreed maturity | 
+- F29B: Deposits redeemable at notice | 
+- F29C: Repurchase agreements | 
+- F2A: Currency and overnight deposits | 
+- F2B: Currency and monetary deposits | 
+- F2FR: Currency and deposits, fixed rate | 
+- F2M: Deposits | פיקדונות
+- F2MF: Non-monetary deposits | 
+- F2MM: Monetary deposits | 
+- F2T4: Currency and deposits, debt securities and loans | 
+- F2T4_71: Numerator for financial sector leverage | 
+- F2T6: Currency and deposits, debt securities, loans, equity and investment fund shares, insurance, pension and standardized guarantee schemes | 
+- F2VR: Currency and deposits, variable rate | 
+- F3: Debt securities | אג"ח
+- F3A: Debt securities, fixed rate issues | 
+- F3B: Debt securities, floating rate issues (e.g. variable interest) | 
+- F3C: Debt securities, zero coupon bonds | 
+- F3D: Debt securities issued with embedded options (puttable bonds) | 
+- F3F: Non-monetary securities | 
+- F3FR: Debt securities, fixed rate | 
+- F3H: High quality tradable securities | אג"ח סחירות בדירוג גבוה
+- F3LS: Securities issued under liquidity schemes | 
+- F3M: Monetary securities | 
+- F3T4: Debt securities and loans | אג"ח והלוואות
+- F3VR: Debt securities, variable rate | 
+- F3VRA: Inflation-linked variable rate | 
+- F3VRB: Interest rate-linked variable rate | 
+- F3VRC: Asset price-linked variable rate | 
+- F3_TR_IL_L: Tradable bonds in Israel | אג"ח סחירות בארץ
+- F3_NTR_IL_L: Nontradable bonds in Israel | אג"ח לא סחירות בארץ
+- F3_NTRM_IL_L: אג"ח לא סחירות בארץ ברצף מוסדיים | אג"ח לא סחירות בארץ ברצף מוסדיים
+- F3_TR_NIL_L: Tradable bonds abroad | אג"ח סחירות בחו"ל
+- F3_NTR_NIL_L: Nontradable bonds abroad | אג"ח לא סחירות בחו"ל
+- F3_TR_L: Tradable bonds (in Israel and abroad) | אג"ח סחירות (בארץ ובחו"ל)
+- F3_NTR_L: Nontradable bonds (in Israel and abroad) | אג"ח לא סחירות (בארץ ובחו"ל)
+- F3_IL_L: Bonds in Israel (Tradable and Nontradable) | אג"ח בארץ (סחירות ולא סחירות)
+- F3_NIL_L: Bonds aborad (Tradable and Nontradable) | אג"ח בחו"ל (סחירות ולא סחירות)
+- F4: Loans | הלוואות
+- F41: Credit lines | 
+- F41A: Credit lines, unconditional, undrawn | 
+- F4A: Consumer credit | 
+- F4A1: Revolving credit | 
+- F4A11: Credit cards | 
+- F4A19: Other lines of credit | 
+- F4A2: Non-revolving credit | 
+- F4A21: Automobile loans | 
+- F4A22: Other loans for consumer durables | 
+- F4A29: Other installment credit, including student loans | 
+- F4A291: Student long-term loans | 
+- F4A299: Other installment credit, excluding student loans | 
+- F4AK: Loans for consumer durables | 
+- F4B: Loans for house purchasing | הלוואות לדיור
+- F4B1: Mortgage guaranteed | 
+- F4B2: Mortgage unguaranteed | 
+- F4C: Loans for other purpose | הלוואות שלא לדיור
+- F4CL: Concessional loans | 
+- F4D: Repurchase agreement, securities lending and margin lending | 
+- F4FR: Loans, fixed rate | 
+- F4M2: Non-performing loans | 
+- F4NP: Nonperforming loans | 
+- F4R: Repo loans | 
+- F4RX: Other loans | 
+- F4VR: Loans, variable rate | 
+- F4CO_L: Overdraft | אוברדרפט
+- F4CC_L: Loans for other purpose collateralized by housing | הלוואות בביטחון דירת מגורים שלא למטרת מגורים
+- F4_F3_NIL_L: Debt securities abroad and loans | הלוואות ואג"ח בחו"ל
+- F4_F3_NTR_L: Nontradable bonds and loans | הלוואות ואג"ח לא סחירות
+- F5: Equity and investment fund shares/units | הון מניות ויחידות השתתפות בקרנות השקעה
+- F51: Equity | 
+- F51_CBOP_L: מניות, אג"ח להמרה ואופציות | מניות, אג"ח להמרה ואופציות
+- F511: Listed shares | 
+- F512: Unlisted shares | 
+- F519: Other equity | 
+- F51A: Equity: other than reinvestment of earnings | 
+- F51B: Equity: reinvestment of earnings | 
+- F51K: Shares | 
+- F51M: Unlisted shares and other equity | 
+- F52: Investment fund shares/units | 
+- F521: Money market fund shares/units | 
+- F521B: Money market fund shares/units: reinvestment of earnings | 
+- F522: Non-MMF investment fund shares/units | 
+- F5221: Real Estate Fund Shares | 
+- F5222: Bond  Fund Shares | 
+- F5223: Mixed Fund Shares | 
+- F5224: Equity Fund Shares | 
+- F5229: Other Fund Shares | 
+- F52A: Investment fund shares/units: other than reinvestment of earnings | 
+- F52B: Investment fund shares/units: reinvestment of earnings | 
+- F5A: Equity and investment fund shares/units: other than reinvestment of earnings | 
+- F5AE: Equity and investment fund shares/units: other than reinvestment of earnings: Extension of capital | 
+- F5AF: Equity and investment fund shares/units: other than reinvestment of earnings: Financial restructuring | 
+- F5AG: Equity and investment fund shares/units: other than reinvestment of earnings: Greenfield | 
+- F5AM: Equity and investment fund shares/units: other than reinvestment of earnings: Merger & Acquisitions (M&A) type | 
+- F5B: Equity and investment fund shares/units: reinvestment of earnings | 
+- F5I: Equity and investment fund shares of which equity injection | 
+- F5O: Equity and investment fund shares other than privatisations and equity injections | 
+- F5OP: Shares and other equity other than portfolio investments | 
+- F5P: Equity and investment fund shares of which privatisation | 
+- F5PN: Portfolio investments, net | 
+- F6: Insurance, pension and standardized guarantee schemes | ביטוח, פנסיה ותוכניות ערבות סטנדרטיות
+- F61: Non-life insurance technical reserves | 
+- F62: Life insurance and annuity entitlements | 
+- F62A: Life insurance and annuity entitlements, of which unit linked | 
+- F62B: Life insurance and annuity entitlements, of which non-unit-linked | 
+- F63: Pension entitlements | 
+- F63_65: Pension entitlements and entitlements to non-pension benefits | 
+- F63A: Pension entitlements, of which defined contribution | 
+- F63A1: Pension entitlements, defined contribution, managed by Autonomous Pension Funds | 
+- F63A2: Pension entitlements, defined contribution, managed by Non-autonomous Pension Funds | 
+- F63A3: Pension entitlements, defined contribution, managed by Insurers | 
+- F63B: Pension entitlements, of which defined benefit | 
+- F63B1: Pension entitlements, defined benefit, managed by Autonomous Pension Funds | 
+- F63B2: Pension entitlements, defined benefit, managed by Non-autonomous Pension Funds | 
+- F63B3: Pension entitlements, defined benefit, managed by Insurers | 
+- F63C: Pension entitlements, of which hybrid schemes | 
+- F63C1: Pension entitlements, hybrid schemes, managed by Autonomous Pension Funds | 
+- F63C2: Pension entitlements, hybrid schemes, managed by Non-autonomous Pension Funds | 
+- F63C3: Pension entitlements, hybrid schemes, managed by Insurers | 
+- F63F: Pension entitlements, managed by Autonomous Pension Funds | 
+- F63H: Pension entitlements, managed by Non-autonomous Pension Funds | 
+- F63I: Pension entitlements, managed by Insurers | 
+- F63O: Other Pension Plans, including Unfunded Pension Plans | 
+- F63O1: Unfunded Pension Plans | 
+- F63O9: Other Pension Plans | 
+- F64: Claims of pension funds on pension managers | 
+- F65: Entitlements to non-pension benefits | 
+- F66: Provisions for calls under standardized guarantees | 
+- F6FR: Insurance, pension and standardized guarantee schemes, fixed rate | 
+- F6M: Pension entitlements, claims of pension funds on pension managers and entitlements to non-pension benefits | 
+- F6N: Life insurance and annuity entitlements, pension entitlements, claims of pension funds on pension managers and entitlements to non-pension benefits | 
+- F6O: Non-life insurance technical provisions and provisions for calls under standardized guarantees | 
+- F6VR: Insurance, pension and standardized guarantee schemes, variable rate | 
+- F7: Financial derivatives and employee stock options | נגזרים פיננסיים ואופציות מניות לעובדים
+- F71: Financial derivatives | 
+- F711: Options type | 
+- F711A: Options | אופציות
+- F711B: Other option-type contracts | 
+- F712: Forward type | 
+- F712A: Forwards | 
+- F712B: Futures | 
+- F712C: Swaps | עסקות החלף
+- F712D: Other forward-type contracts | 
+- F71FF: Forwards and futures | 
+- F71FO: Forwards, futures and options | 
+- F71K: Interest relating to swaps and forward rate arrangements (FRAs) (+/-) | 
+- F71R: Other derivatives | 
+- F72: Employee stock options | 
+- F7T8: Financial derivatives and employee stock options, other accounts receivable/payable | 
+- F8: Other accounts receivable/payable | חשבונות אחרים חייבים/זכאים
+- F81: Trade credits and advances | 
+- F81A: Trade credits | 
+- F81A1: Trade credits relating to P.2 intermediate consumption and other | 
+- F81A2: Trade credits relating to D.7 current transfers | 
+- F81A3: Trade credits relating to D.9 capital transfers | 
+- F81A4: Trade credits relating to P.51 gross fixed capital formation | 
+- F81AX: Trade credits relating to military equipment | 
+- F81B: Advances | 
+- F89: Other accounts receivable/payable, excluding trade credits and advances | 
+- F89A: Other accounts receivable/payable, other than trade credits, related to taxes | 
+- F89A_B: Other accounts receivable/payable, other than trade credits, related to taxes and social contributions | 
+- F89A1: Other accounts receivable/payable, related to D.2 taxes on production and imports | 
+- F89A2: Other accounts receivable/payable, related to D.5 taxes on income, wealth, etc. | 
+- F89A3: Other accounts receivable/payable, related to D.91 capital taxes | 
+- F89B: Other accounts receivable/payable, other than trade credits, related to social contributions | 
+- F89B1: Other accounts receivable/payable, related to D.611 and D.613 actual social contributions | 
+- F89C: Other accounts receivable/payable, other than trade credits, related to EU flows | 
+- F89D: Other accounts receivable/payable, other than trade credits, related to Military Expenditure | 
+- F8FR: Other accounts receivable/payable, fixed rate | 
+- F8VR: Other accounts receivable/payable, variable rate | 
+- F9: Other financial assets/liabilities, non elsewhere classified | נכסים/התחייבויות פיננסיים אחרים, לא מסווגים בסעיף אחר
+- FAC: Debt assumption/cancellation | 
+- FCA: Asset swaps, securities lending without cash collateral and repurchase agreements | 
+- FCGA: Guarantees and asset swaps/lending (FAM concept) | 
+- FCV: Debt related to special purpose vehicles (FAM concept) | 
+- FCY: Explicit contingent liabilities | 
+- FCY1: Publicly guaranteed debt | 
+- FCY2: Other types of one-off guarantees | 
+- FCZ: Net implicit obligations for social security benefits | 
+- FD: Financing | 
+- FD2: SDRs, currency and deposits, debt securities and loans | 
+- FD3: SDRs, currency and deposits, debt securities, loans and other accounts payable | 
+- FD4: Debt instruments (GFSM/PSDSG) | 
+- FF: Non-monetary financial assets | 
+- FGD: Total impact on gross debt | 
+- FGDD: Direct impact on gross debt | 
+- FGDI: Indirect impact on gross debt | 
+- FGED: Gross external debt | חוב חיצוני ברוטו
+- FI: Financial investment | השקעה פיננסית
+- FIA: Impaired assets | 
+- FINM: Property - real state | 
+- FJ: Arrears | 
+- FK: Reserve Position in the IMF | 
+- FL: Debt instruments (FDI) | מכשירי חוב (השקעות ישירות זרות)
+- FLA: Debt instruments other than insurance, pension, and standardised schemes | 
+- FLA1: Debt instruments other than SDRs, insurance, pension, and standardised schemes | 
+- FLB: Debt instrument other than intercompany lending | 
+- FLC: Debt instrument other than intercompany lending and SDRs | 
+- FLD: Debt instruments, domestic creditors | 
+- FLE: Debt instruments, external creditors | 
+- FLF: Other FDI debt instruments | 
+- FM: Monetary financial assets | 
+- FN: Other liabilities/assets (GFS concept) | 
+- FNDL: Other financial transactions within EDP of which: transactions in debt liabilities (+/-) | 
+- FNDX: Other financial transactions within EDP | 
+- FNED: Net external debt | חוב חיצוני נטו
+- FO: Equity and debt instruments (BPM6) | הון ומכשירי חוב (BPM6)
+- FO1: Investment fund shares/units, insurance, pension, and standardized guaranteed schemes | 
+- FOAL: Other assets and liabilities of general government entities (assets/liabilities as defined for EDP financial crisis tables and to be used with custom breakdown FC) | 
+- FP: Debt (non-standard definition) | חוב (הגדרה לא סטנדרטית)
+- FPT: Debt securities, loans, pension entitlements, claims of pension funds on pension managers and entitlements to non-pension benefits, trade credits and advances | אג"ח, הלוואות, זכויות פנסיה, תביעות של קרנות פנסיה על מנהלי פנסיה וזכויות להטבות שאינן פנסיה, אשראי מסחרי ומקדמות
+- FPU: Amount outstanding in the government debt from the financing of public undertakings deprecated | 
+- FQ: Remaining net assets of non-financial corporations, insurance corporations and pension funds deprecated | 
+- FR: Assets in remaining net flows of households deprecated | 
+- FR0: Other instruments than insurance and technical reserves (F6), equity (F5), securities (F3), currency and deposits (F2) | 
+- FR1: Securities (Equity, investment fund shares/units and debt securities) | 
+- FR1Z: Securities under repo for cash collateral | 
+- FR2: Other reserve assets (currency, deposits, securities, financial derivatives and other claims) | 
+- FR3: Securities, currency and deposits | 
+- FR4: Other reserve assets (financial derivatives, loans to non-banks and other) | 
+- FR41: Other claims (other reserve assets than Currency, deposits, securities and financial derivatives) | 
+- FR411: Reserve assets other than gold, SDRs, IMF reserve position, currency, deposits, securities, financial derivatives and loans (to non-banks) | 
+- FR5: Other foreign currency assets (securities, deposits, loans, financial derivatives and gold not included in reserve assets) | 
+- FR51: Other ( remaining part of other foreign currency assets (not included in reserve assets)) | 
+- FR6: Currency and deposits, loans and securities | מזומן ופיקדונות, הלוואות ואג"ח
+- FR8: Other (flows related to repos and reverse repos, trade credits and other accounts payable/receivable) | 
+- FR9: Other instruments than forwards, futures and options | 
+- FS: Other accounts receivable/payable plus financial derivatives | חשבונות אחרים חייבים/זכאים ומכשירים נגזרים פיננסיים
+- FT: Other, mainly inter-company loans | 
+- FU: Remaining net assets of households deprecated | 
+- FV: Other liabilities (F.5, F.6 and F.8) | 
+- FW1: Loans +Insurance, pension and standardized guarantee schemes + Trade credits and advances + Other Equity | 
+- FW2: Loans + Insurance, pension and standardized guarantee schemes + SDRs + Trade credits and advances + Other Equity | 
+- FW3: Other Debt Liabilities: Insurance, pension and standardized guarantee schemes + SDRs + Other accounts receivable/payable, excluding trade credits and advances | 
+- FX4: Total financial assets/liabilities other than loans | 
+- FXF2: Financial instruments other than currency and deposits | 
+- FXSPVG: Other guarantees provided (FAM concept) | 
+- FY: Other debt assets/liabilities: insurance, pension and standardized guarantee schemes + other accounts receivable/payable, excluding trade credits and advances | 
+- FZ: Debt securities and financial derivatives | 
+- GD: Maastricht debt | 
+- GDA: Maarstricht debt of which variable interest rate (GFS concept) | 
+- GDM1: Memo: Privatisation proceeds allocated to redemption of debt (GFS concept) | 
+- GDM2: Memo: Universal Mobile Telecommunications System proceeds allocated to redemption of debt  (GFS concept) | 
+- GDXFAM: Government debt excluding government assistance to the financial corporations | 
+- N111G: Dwellings (gross) | 
+- N111N: Dwellings (net) | 
+- N1121G: Buildings other than dwellings (gross) | 
+- N1121N: Buildings other than dwellings (net) | 
+- N1122G: Other structures (gross) | 
+- N1122N: Other structures (net) | 
+- N1123G: Land improvements (gross) | 
+- N1123N: Land improvements (net) | 
+- N112G: Other buildings and structures (gross) | 
+- N112N: Other buildings and structures (net) | 
+- N1131G: Transport equipment (gross) | 
+- N1131N: Transport equipment (net) | 
+- N11321G: Computer hardware (gross) | 
+- N11321N: Computer hardware (net) | 
+- N11322G: Telecommunications equipment (gross) | 
+- N11322N: Telecommunications equipment (net) | 
+- N1132G: ICT equipment (gross) | 
+- N1132N: ICT equipment (net) | 
+- N1139G: Other machinery and equipment (gross) | 
+- N1139N: Other machinery and equipment (net) | 
+- N113G: Machinery and equipment (gross) | 
+- N113KG: ICT equipment and other machinery and equipment (Machinery and equipment other than transport equipment) (gross) | 
+- N113KN: ICT equipment and other machinery and equipment (Machinery and equipment other than transport equipment) (net) | 
+- N113N: Machinery and equipment (net) | 
+- N114G: Weapons systems (gross) | 
+- N114N: Weapons systems (net) | 
+- N1151G: Animal resources yielding repeat products (gross) | 
+- N1151N: Animal resources yielding repeat products (net) | 
+- N1152G: Tree, crop and plant resources yielding repeat products (gross) | 
+- N1152N: Tree, crop and plant resources yielding repeat products (net) | 
+- N115G: Cultivated biological resources (gross) | 
+- N115N: Cultivated biological resources (net) | 
+### CL_IR_FV_TYPE: Interest rate type
+- A: All rates (fixed, variable, zero coupon) | כל הריביות
+- C: Zero coupon | 
+- F: Fixed | קבועה
+- P: Fixed/variable proportion | 
+- V: Variable | משתנה
+- _Z: Not applicable | לא רלוונטי
+### CL_MATURITY: MATURITY
+- SH00M: חודש שוטף | חודש שוטף
+- SH01M: חודש שוטף + 1 | חודש שוטף + 1
+- SH02M: חודש שוטף + 2 | חודש שוטף + 2
+- SH03M: חודש שוטף + 3 | חודש שוטף + 3
+- SH04M: חודש שוטף + 4 | חודש שוטף + 4
+- SH05M: חודש שוטף + 5 | חודש שוטף + 5
+- SH06M: חודש שוטף + 6 | חודש שוטף + 6
+- SH07M: חודש שוטף + 7 | חודש שוטף + 7
+- SH08M: חודש שוטף + 8 | חודש שוטף + 8
+- SH09M: חודש שוטף + 9 | חודש שוטף + 9
+- SH10M: חודש שוטף + 10 | חודש שוטף + 10
+- SH11M: חודש שוטף + 11 | חודש שוטף + 11
+- 00YCAL: שנה קלנדרית נוכחית | שנה קלנדרית נוכחית
+- 01YCAL: שנה הקלנדרית הבאה | שנה הקלנדרית הבאה
+- SH01Y: 12 מדדים קדימה | 12 מדדים קדימה
+- RSH00M: תקופת הריבית השוטפת | תקופת הריבית השוטפת
+- RSH01M: תקופת הריבית השוטפת +1 | תקופת הריבית השוטפת +1
+- RSH02M: תקופת הריבית השוטפת +2 | תקופת הריבית השוטפת +2
+- RSH03M: תקופת הריבית השוטפת +3 | תקופת הריבית השוטפת +3
+- RSH04M: תקופת הריבית השוטפת +4 | תקופת הריבית השוטפת +4
+- RSH05M: תקופת הריבית השוטפת +5 | תקופת הריבית השוטפת +5
+- RSH06M: תקופת הריבית השוטפת +6 | תקופת הריבית השוטפת +6
+- RSH07M: תקופת הריבית השוטפת +7 | תקופת הריבית השוטפת +7
+- RSH08M: תקופת הריבית השוטפת +8 | תקופת הריבית השוטפת +8
+- RSH09M: תקופת הריבית השוטפת +9 | תקופת הריבית השוטפת +9
+- RSH10M: תקופת הריבית השוטפת +10 | תקופת הריבית השוטפת +10
+- RSH11M: תקופת הריבית השוטפת +11 | תקופת הריבית השוטפת +11
+- RSH12M: תקופת הריבית השוטפת +12 | תקופת הריבית השוטפת +12
+- 00YCAL_E: סוף שנה קלנדרית נוכחית | סוף שנה קלנדרית נוכחית
+- 01YCAL_E: סוף שנה קלנדרית הבאה | סוף שנה קלנדרית הבאה
+- UN: Date of rate change is unknown | מועד שינוי הריבית אינו ידוע
+- W02L: Up to 2 weeks | עד שבועיים
+- M01L: Up to 1 month | עד חודש
+- M03L: Up to 3 months | עד 3 חודשים
+- M03T12: 3 months to 1 year | 3 חודשים עד שנה
+- M01T2: 1 to 2 months | חודש עד חודשיים
+- M02T3: 2 to 3 months | חודשיים עד 3 חודשים
+- Y01T2: 1 to 2 years | שנה עד שנתיים
+- Y02T5: 2 to 5 years | שנתיים עד 5 שנים
+- Y05Z: Over 5 years | מעל 5 שנים
+- A: Total | סה"כ
+- Y01L: Up to one year | עד שנה
+- Y05T10: 5 to 10 years | 5 עד 10 שנים
+- Y10T15: 10 to 15 years | 10 עד 15 שנים
+- Y15T20: 15 to 20 years | 15 עד 20 שנים
+- Y20T25: 20 to 25 years | 20 עד 25 שנים
+- Y25Z: Over 25 years | מעל 25 שנים
+- Y05T15: 5 to 15 years | 5 עד 15 שנים
+- Y05T05: 5 years | 5 שנים
+- _Z: Not applicable | לא רלוונטי
+- Y03T5: 3 to 5 years | 3 עד 5 שנים
+- Y10T10: 10 years | 10 שנים
+- Y2T2: 2 years | שנתיים
+- Y3T3: 3 years | 3 שנים
+- Y15T15: 15 years | 15 שנים
+- Y4T4: 4 years | 4 שנים
+- Y20T20: 20 years | 20 שנים
+- 3Y: Third year | שנה שלישית
+- 2Y: Second year | שנה שנייה
+- M001: 1 month | 1 חודשים
+- M002: 2 months | 2 חודשים
+- M003: 3 months | 3 חודשים
+- M004: 4 months | 4 חודשים
+- M005: 5 months | 5 חודשים
+- M006: 6 months | 6 חודשים
+- M007: 7 months | 7 חודשים
+- M008: 8 months | 8 חודשים
+- M009: 9 months | 9 חודשים
+- M010: 10 months | 10 חודשים
+- M011: 11 months | 11 חודשים
+- M012: 12 months | 12 חודשים
+- M013: 13 months | 13 חודשים
+- M014: 14 months | 14 חודשים
+- M015: 15 months | 15 חודשים
+- M016: 16 months | 16 חודשים
+- M017: 17 months | 17 חודשים
+- M018: 18 months | 18 חודשים
+- M019: 19 months | 19 חודשים
+- M020: 20 months | 20 חודשים
+- M021: 21 months | 21 חודשים
+- M022: 22 months | 22 חודשים
+- M023: 23 months | 23 חודשים
+- M024: 24 months | 24 חודשים
+- M025: 25 months | 25 חודשים
+- M026: 26 months | 26 חודשים
+- M027: 27 months | 27 חודשים
+- M028: 28 months | 28 חודשים
+- M029: 29 months | 29 חודשים
+- M030: 30 months | 30 חודשים
+- M031: 31 months | 31 חודשים
+- M032: 32 months | 32 חודשים
+- M033: 33 months | 33 חודשים
+- M034: 34 months | 34 חודשים
+- M035: 35 months | 35 חודשים
+- M036: 36 months | 36 חודשים
+- M037: 37 months | 37 חודשים
+- M038: 38 months | 38 חודשים
+- M039: 39 months | 39 חודשים
+- M040: 40 months | 40 חודשים
+- M041: 41 months | 41 חודשים
+- M042: 42 months | 42 חודשים
+- M043: 43 months | 43 חודשים
+- M044: 44 months | 44 חודשים
+- M045: 45 months | 45 חודשים
+- M046: 46 months | 46 חודשים
+- M047: 47 months | 47 חודשים
+- M048: 48 months | 48 חודשים
+- M049: 49 months | 49 חודשים
+- M050: 50 months | 50 חודשים
+- M051: 51 months | 51 חודשים
+- M052: 52 months | 52 חודשים
+- M053: 53 months | 53 חודשים
+- M054: 54 months | 54 חודשים
+- M055: 55 months | 55 חודשים
+- M056: 56 months | 56 חודשים
+- M057: 57 months | 57 חודשים
+- M058: 58 months | 58 חודשים
+- M059: 59 months | 59 חודשים
+- M060: 60 months | 60 חודשים
+- M061: 61 months | 61 חודשים
+- M062: 62 months | 62 חודשים
+- M063: 63 months | 63 חודשים
+- M064: 64 months | 64 חודשים
+- M065: 65 months | 65 חודשים
+- M066: 66 months | 66 חודשים
+- M067: 67 months | 67 חודשים
+- M068: 68 months | 68 חודשים
+- M069: 69 months | 69 חודשים
+- M070: 70 months | 70 חודשים
+- M071: 71 months | 71 חודשים
+- M072: 72 months | 72 חודשים
+- M073: 73 months | 73 חודשים
+- M074: 74 months | 74 חודשים
+- M075: 75 months | 75 חודשים
+- M076: 76 months | 76 חודשים
+- M077: 77 months | 77 חודשים
+- M078: 78 months | 78 חודשים
+- M079: 79 months | 79 חודשים
+- M080: 80 months | 80 חודשים
+- M081: 81 months | 81 חודשים
+- M082: 82 months | 82 חודשים
+- M083: 83 months | 83 חודשים
+- M084: 84 months | 84 חודשים
+- M085: 85 months | 85 חודשים
+- M086: 86 months | 86 חודשים
+- M087: 87 months | 87 חודשים
+- M088: 88 months | 88 חודשים
+- M089: 89 months | 89 חודשים
+- M090: 90 months | 90 חודשים
+- M091: 91 months | 91 חודשים
+- M092: 92 months | 92 חודשים
+- M093: 93 months | 93 חודשים
+- M094: 94 months | 94 חודשים
+- M095: 95 months | 95 חודשים
+- M096: 96 months | 96 חודשים
+- M097: 97 months | 97 חודשים
+- M098: 98 months | 98 חודשים
+- M099: 99 months | 99 חודשים
+- M100: 100 months | 100 חודשים
+- M101: 101 months | 101 חודשים
+- M102: 102 months | 102 חודשים
+- M103: 103 months | 103 חודשים
+- M104: 104 months | 104 חודשים
+- M105: 105 months | 105 חודשים
+- M106: 106 months | 106 חודשים
+- M107: 107 months | 107 חודשים
+- M108: 108 months | 108 חודשים
+- M109: 109 months | 109 חודשים
+- M110: 110 months | 110 חודשים
+- M111: 111 months | 111 חודשים
+- M112: 112 months | 112 חודשים
+- M113: 113 months | 113 חודשים
+- M114: 114 months | 114 חודשים
+- M115: 115 months | 115 חודשים
+- M116: 116 months | 116 חודשים
+- M117: 117 months | 117 חודשים
+- M118: 118 months | 118 חודשים
+- M119: 119 months | 119 חודשים
+- M120: 120 months | 120 חודשים
+- M121: 121 months | 121 חודשים
+- M122: 122 months | 122 חודשים
+- M123: 123 months | 123 חודשים
+- M124: 124 months | 124 חודשים
+- M125: 125 months | 125 חודשים
+- M126: 126 months | 126 חודשים
+- M127: 127 months | 127 חודשים
+- M128: 128 months | 128 חודשים
+- M129: 129 months | 129 חודשים
+- M130: 130 months | 130 חודשים
+- M131: 131 months | 131 חודשים
+- M132: 132 months | 132 חודשים
+- M133: 133 months | 133 חודשים
+- M134: 134 months | 134 חודשים
+- M135: 135 months | 135 חודשים
+- M136: 136 months | 136 חודשים
+- M137: 137 months | 137 חודשים
+- M138: 138 months | 138 חודשים
+- M139: 139 months | 139 חודשים
+- M140: 140 months | 140 חודשים
+- M141: 141 months | 141 חודשים
+- M142: 142 months | 142 חודשים
+- M143: 143 months | 143 חודשים
+- M144: 144 months | 144 חודשים
+- M145: 145 months | 145 חודשים
+- M146: 146 months | 146 חודשים
+- M147: 147 months | 147 חודשים
+- M148: 148 months | 148 חודשים
+- M149: 149 months | 149 חודשים
+- M150: 150 months | 150 חודשים
+- M151: 151 months | 151 חודשים
+- M152: 152 months | 152 חודשים
+- M153: 153 months | 153 חודשים
+- M154: 154 months | 154 חודשים
+- M155: 155 months | 155 חודשים
+- M156: 156 months | 156 חודשים
+- M157: 157 months | 157 חודשים
+- M158: 158 months | 158 חודשים
+- M159: 159 months | 159 חודשים
+- M160: 160 months | 160 חודשים
+- M161: 161 months | 161 חודשים
+- M162: 162 months | 162 חודשים
+- M163: 163 months | 163 חודשים
+- M164: 164 months | 164 חודשים
+- M165: 165 months | 165 חודשים
+- M166: 166 months | 166 חודשים
+- M167: 167 months | 167 חודשים
+- M168: 168 months | 168 חודשים
+- M169: 169 months | 169 חודשים
+- M170: 170 months | 170 חודשים
+- M171: 171 months | 171 חודשים
+- M172: 172 months | 172 חודשים
+- M173: 173 months | 173 חודשים
+- M174: 174 months | 174 חודשים
+- M175: 175 months | 175 חודשים
+- M176: 176 months | 176 חודשים
+- M177: 177 months | 177 חודשים
+- M178: 178 months | 178 חודשים
+- M179: 179 months | 179 חודשים
+- M180: 180 months | 180 חודשים
+- M181: 181 months | 181 חודשים
+- M182: 182 months | 182 חודשים
+- M183: 183 months | 183 חודשים
+- M184: 184 months | 184 חודשים
+- M185: 185 months | 185 חודשים
+- M186: 186 months | 186 חודשים
+- M187: 187 months | 187 חודשים
+- M188: 188 months | 188 חודשים
+- M189: 189 months | 189 חודשים
+- M190: 190 months | 190 חודשים
+- M191: 191 months | 191 חודשים
+- M192: 192 months | 192 חודשים
+- M193: 193 months | 193 חודשים
+- M194: 194 months | 194 חודשים
+- M195: 195 months | 195 חודשים
+- M196: 196 months | 196 חודשים
+- M197: 197 months | 197 חודשים
+- M198: 198 months | 198 חודשים
+- M199: 199 months | 199 חודשים
+- M200: 200 months | 200 חודשים
+- M201: 201 months | 201 חודשים
+- M202: 202 months | 202 חודשים
+- M203: 203 months | 203 חודשים
+- M204: 204 months | 204 חודשים
+- M205: 205 months | 205 חודשים
+- M206: 206 months | 206 חודשים
+- M207: 207 months | 207 חודשים
+- M208: 208 months | 208 חודשים
+- M209: 209 months | 209 חודשים
+- M210: 210 months | 210 חודשים
+- M211: 211 months | 211 חודשים
+- M212: 212 months | 212 חודשים
+- M213: 213 months | 213 חודשים
+- M214: 214 months | 214 חודשים
+- M215: 215 months | 215 חודשים
+- M216: 216 months | 216 חודשים
+- M217: 217 months | 217 חודשים
+- M218: 218 months | 218 חודשים
+- M219: 219 months | 219 חודשים
+- M220: 220 months | 220 חודשים
+- M221: 221 months | 221 חודשים
+- M222: 222 months | 222 חודשים
+- M223: 223 months | 223 חודשים
+- M224: 224 months | 224 חודשים
+- M225: 225 months | 225 חודשים
+- M226: 226 months | 226 חודשים
+- M227: 227 months | 227 חודשים
+- M228: 228 months | 228 חודשים
+- M229: 229 months | 229 חודשים
+- M230: 230 months | 230 חודשים
+- M231: 231 months | 231 חודשים
+- M232: 232 months | 232 חודשים
+- M233: 233 months | 233 חודשים
+- M234: 234 months | 234 חודשים
+- M235: 235 months | 235 חודשים
+- M236: 236 months | 236 חודשים
+- M237: 237 months | 237 חודשים
+- M238: 238 months | 238 חודשים
+- M239: 239 months | 239 חודשים
+- M240: 240 months | 240 חודשים
+- M241: 241 months | 241 חודשים
+### CL_SECTOR: Sector
+- S125_S126_S127_S128_S129_GH_L_CCR_R_L: גופים מוסדיים וחברות פיננסיות אחרות – מדווחים למאגר אשראי קמעונאי | גופים מוסדיים וחברות פיננסיות אחרות – מדווחים למאגר אשראי קמעונאי
+- S121_S13_L: Central bank and General government | בנק מרכזי והממשלה
+- S1: Total economy | סך המשק
+- S11: Non financial corporations | חברות לא פיננסיות (מגזר עסקי לא פיננסי)
+- S11001: Public non financial corporations | 
+- S110011: Public non financial corporations, which are part of domestic multinationals | 
+- S11001C: Public non financial corporations controlled by central government | 
+- S11002: National private non financial corporations | 
+- S110021: National private non financial corporations, which are part of domestic multinationals | 
+- S11003: Foreign controlled non financial corporations | 
+- S1100P: Private nonfinancial corporations | 
+- S11B: Head offices of non financial corporations | 
+- S11DO: Domestically controlled non-financial corporations | 
+- S11U: Non-financial corporations (sub-sector not identified) | 
+- S12: Financial corporations | חברות פיננסיות
+- S12001: Public financial corporations | 
+- S120011: Public financial corporations, which are part of domestic multinationals | 
+- S12001C: Public financial corporations controlled by central government | 
+- S12002: National private financial corporations | 
+- S120021: National private financial corporations which are part of domestic multinationals | 
+- S12003: Foreign controlled financial corporations | 
+- S1200P: Private financial corporations | 
+- S121: Central bank | בנק מרכזי
+- S122: Deposit taking corporations, except the Central Bank | בנקים מסחריים
+- S12201: Public deposit taking corporations, except the Central Bank | 
+- S12202: National private deposit taking corporations, except the Central Bank | 
+- S12203: Foreign controlled deposit taking corporations, except the Central Bank | 
+- S1220P: Private deposit-taking corporations | 
+- S122A: Banks headquartered in the reporting country or currency area | 
+- S122B: Banks headquartered outside the reporting country or currency area | 
+- S122U: Deposit taking corporations, except the Central Bank (sub-sector not identified) | 
+- S122Z: Deposit-taking corporations except the central bank and excluding electronic money institutions principally engaged in financial intermediation | 
+- S123: Money market funds | קרנות כספיות
+- S12301: Public money market funds | 
+- S12302: National private money market funds | 
+- S12303: Foreign controlled money market funds | 
+- S123A: Stable Net Asset Value (NAV) MMFs | 
+- S123B: Floating NAV MMFs | 
+- S123U: Money market funds (sub-sector not identified) | 
+- S124: Non MMF investment funds | קרנות לא כספיות
+- S124_ETF_L: ETF non MMF | קרנות סל לא כספיות
+- S124_XETF_L: Non MMF investment funds exc. ETFs | קרנות ללא סל
+- S12401: Public non MMF investment funds | 
+- S12402: National private non MMF investment funds | 
+- S12403: Foreign controlled non MMF investment funds | 
+- S124A: Open-end Non MMFs | 
+- S124A1: Non-MMFs Open end funds - Real estate funds | 
+- S124A2: Non-MMFs Open end funds - Equity funds | 
+- S124A3: Non-MMFs Open end funds - Bond funds | 
+- S124A4: Non-MMFs Open end funds - Mixed or balanced funds | 
+- S124A5: Non-MMFs Open end funds - Hedge funds | 
+- S124A9: Other Non-MMFs Open end funds | 
+- S124B: Closed-end Non MMFs | 
+- S124B1: Closed-end Real Estate Funds | 
+- S124B2: Closed-end Equity funds | 
+- S124B3: Closed-end Bond funds | 
+- S124B4: Closed-end Mixed funds | 
+- S124B5: Closed-end Hedge funds | 
+- S124B9: Other closed-end Non MMFs | 
+- S124U: Non MMF investment funds (sub-sector not identified) | 
+- S125: Other financial intermediaries, except insurance corporations and pension funds | 
+- S12501: Public other financial intermediaries, except insurance corporations and pension funds | 
+- S12502: National private other financial intermediaries, except insurance corporations and pension funds | 
+- S12503: Foreign controlled other financial intermediaries, except insurance corporations and pension funds | 
+- S125A: Financial vehicle corporations engaged in securitisation | 
+- S125B: Financial corporations engaged in lending | 
+- S125C: Security and derivative dealers | 
+- S125D: Specialised financial corporations | 
+- S125D1: Clearing houses, which are part of specialised financial corporations | 
+- S125E: Other OFIs | 
+- S125U: Other financial intermediaries, except insurance corporations and pension funds (sub-sector not identified) | 
+- S125W: Other financial corporations excluding financial vehicle corporations | 
+- S126: Financial auxiliaries | 
+- S12601: Public financial auxiliaries | 
+- S12602: National private financial auxiliaries | 
+- S12603: Foreign controlled financial auxiliaries | 
+- S126B: Head offices of financial corporations | 
+- S126U: Financial auxiliaries (sub-sector not identified) | 
+- S127: Captive financial institutions and money lenders | 
+- S12701: Public captive financial institutions and money lenders | 
+- S12702: National private captive financial institutions and money lenders | 
+- S12703: Foreign controlled captive financial institutions and money lenders | 
+- S1271: Trusts, estate and agency accounts | 
+- S1272: Brass plate companies | 
+- S1273: Special Purpose Entities or conduits | 
+- S1274: Other captive finance companies and money lenders | 
+- S127A: Holding companies | 
+- S127U: Captive financial institutions and money lenders (sub-sector not identified) | 
+- S128: Insurance corporations | חברות ביטוח
+- S12801: Public insurance corporations | 
+- S12802: National private insurance corporations | 
+- S12803: Foreign controlled insurance corporations | 
+- S1281: Life Insurance Corporations | 
+- S1282: Non-life Insurance Corporations | 
+- S128A: Reinsurance corporations | 
+- S128B: Life insurance corporations excluding reinsurance corporations | 
+- S128C: Non-life insurance corporations excluding reinsurance corporations | 
+- S128D: Composite life and non-life insurance corporations excluding reinsurance corporations | 
+- S128U: Insurance corporations (sub-sector not identified) | 
+- S129: Pension funds | קרנות פנסיה
+- S12901: Public pension funds | 
+- S12902: National private pension funds | 
+- S12903: Foreign controlled pension funds | 
+- S129A: Defined benefit funds | 
+- S129B: Defined contribution funds | 
+- S129U: Pension funds (sub-sector not identified) | 
+- S12A: Banks and other financial institutions headquartered in the reporting country or currency area | 
+- S12B: Banks and other financial institutions headquartered outside the reporting country or currency area | 
+- S12C: Deposit taking corporations | 
+- S12D: Financial corporations other than central banks | 
+- S12DO: Domestically controlled financial corporations | 
+- S12K: Monetary financial institutions (MFI) | 
+- S12KU: Monetary financial institutions (sub-sector not identified) | 
+- S12L: Investment Funds (MMFs and non-MMFs) | 
+- S12L1: Real estate funds | 
+- S12L2: Equity funds | 
+- S12L3: Bond funds | 
+- S12L4: Mixed funds | 
+- S12L5: Hedge funds | 
+- S12L9: Other funds (other than equity, bond, mixed, real estate and hedge funds) | 
+- S12LO: Open-end Investment Funds | 
+- S12LO1: Open-end Real Estate Funds | 
+- S12LO2: Open-end Equity funds | 
+- S12LO3: Open-end Bond funds | 
+- S12LO4: Open-end Mixed funds | 
+- S12LO5: Open-end Hedge funds | 
+- S12LO9: Other open-end funds | 
+- S12M: Financial corporations other than MFIs | 
+- S12N: Other financial institutions (Financial corporations other than MFIs, insurance corporations, pension funds and financial auxiliaries) | 
+- S12O: Other financial institutions (Financial corporations other than MFIs, insurance corporations, pension funds and non MMFs Investment Funds) | פיננסי אחר - s125 + s126 + s127
+- S12P: Other financial institutions (Financial corporations other than MFIs, insurance corporations and pension funds) | 
+- S12PU: Other Financial Institutions  (sub-sector not identified) | 
+- S12Q: Insurance corporations and Pension Funds | 
+- S12QU: Other insurance corporations and pension funds (sub-sector not identified) | 
+- S12R: Other financial corporations | 
+- S12R01: Other public financial corporations | 
+- S12R0P: Other private financial corporations | 
+- S12S: Other Forms of Institutional Savings | 
+- S12SP: Financial corporations, SPEs | 
+- S12T: Monetary financial institutions other than central bank | 
+- S12U: Financial corporations other than the central bank | 
+- S12V: Financial corporations other than central banks and credit institutions | 
+- S13: General government | מגזר ממשלתי
+- S131: General government excluding social security | 
+- S1311: Central government excluding social security | ממשלה
+- S13111: Central government, budgetary units | 
+- S13112: Central government, extra-budgetary units | 
+- S1311B: Budgetary Central Government | 
+- S1312: State government excluding social security | 
+- S13121: State government, budgetary units | 
+- S13122: State government, extra-budgetary units | 
+- S1313: Local government excluding social security | רשויות מקומיות
+- S13131: Local government, budgetary units | 
+- S13132: Local government, extra-budgetary units | 
+- S1314: Social security funds | ביטוח לאומי
+- S13141: Social security funds, budgetary units | 
+- S13142: Social security funds, extra-budgetary units | 
+- S1315: European institutions and bodies (EU accounts) | 
+- S1321: Central government including social security | 
+- S1322: State government including social security | 
+- S1323: Local government including social security | 
+- S133: General government non profit institutions | מלכ"רים ציבוריים
+- S1331: Central government non profit institutions | 
+- S1332: State government non profit institutions | 
+- S1333: Local government non profit institutions | 
+- S134: General government involved in monetary policy operations | 
+- S13L: Central and state government excluding social security | 
+- S13M: State and local government excluding social security | 
+- S13O: General government, except central government | 
+- S13P: General government, except state government | 
+- S13R: General government, except local government | 
+- S13T: General government, except social security funds | 
+- S13U: Other General Government (sub-sector not identified) | מגזר ממשלתי - אחר
+- S14: Households | משקי בית
+- S141: Employers | 
+- S142: Own account workers | 
+- S143: Employees | 
+- S144: Recipients of property and transfer income | 
+- S1441: Recipients of property income | 
+- S1442: Recipients of pensions | 
+- S1443: Recipients of other transfers | 
+- S15: Non profit institutions serving households | מלכ"רים פרטיים המשרתים משקי בית
+- S15002: National private | 
+- S15003: Foreign controlled | 
+- S1A: Affiliates | 
+- S1B: Not affiliates | 
+- S1F: Financial intermediaries (CDIS) | 
+- S1G: All resident sectors excluding financial intermediaries (CDIS) | 
+- S1H: Issuer headquartered in the reporting country or currency area | 
+- S1K: Corporations | מגזר עסקי
+- S1K1: Public corporations | מגזר עסקי בשליטה ממשלתית
+- S1KK: Central banks and general government | בנק מרכזי והמגזר הממשלתי
+- S1KP: Private corporations | מגזר עסקי פרטי
+- S1L: General government, households and non profit institutions serving households | מגזר ממשלתי, משקי בית ומלכ"רים המשרתים משקי בית
+- S1M: Households and non profit institutions serving households (NPISH) | משקי בית ומלכ"רים המשרתים משקי בית
+- S1MU: Other households and non-profit institutions serving households (sub-sector not identified) | משקי בית ומלכ"רים המשרתים משקי בית - אחרים
+- S1N: Not sectorised | ללא פילוח מגזרי
+- S1O: Other sectors than MFIs and central government | כל המגזרים למעט מוסדות פיננסיים ומוניטריים (MFIs) והממשלה
+- S1P: Other sectors than MFIs and general government | כל המגזרים למעט מוסדות פיננסיים ומוניטריים (MFIs) והמגזר הממשלתי
+- S1Q: Other sectors than MFIs | כל המגזרים למעט מוסדות פיננסיים ומוניטריים (MFIs)
+- S1R: Non financial sectors, except households | מגזרים לא פיננסיים, ללא משקי בית - מגזר עסקי לא פיננסי, ממשלה ומלכ"רים
+- S1S: Non-financial corporations, general government and households and NPISH | מגזר עסקי לא פיננסי, מגזר ממשלתי, משקי בית ומלכ"רים
+- S1SP: Total economy, SPEs | סך המשק - Special Purpose Entities
+- S1SSP: Non-financial corporations, SPEs | חברות לא פיננסיות - Special Purpose Entities
+- S1T: Non-financial corporations and general government | חברות לא פיננסיות ומגזר ממשלתי
+- S1U: Non financial sectors, except central government | מגזרים לא פיננסיים, ללא הממשלה
+- S1V: Non financial corporations, households and NPISH | חברות לא פיננסיות, משקי בית ומלכ"רים המשרתים משקי בית
+- S1W: Other sectors than general government | כל המגזרים למעט המגזר הממשלתי
+- S1X: Monetary authorities | רשויות מוניטריות
+- S1XA: Monetary authorities and international organizations | רשויות מוניטריות וארגונים בינלאומיים
+- S1Y: Other sectors than monetary authorities | כל המגזרים למעט רשויות מוניטריות
+- S1Z: Sectors other than deposit-taking corporations and general government (Other Sectors - BPM6) | כל המגזרים למעט הבנק המרכזי, בנקים והמגזר הממשלתי (מגזרים אחרים - BPM6)
+- S1ZK: Other sectors than central bank | כל המגזרים למעט הבנק המרכזי
+- S1ZL: Other sectors than central bank and general government | מגזר פרטי (ללא ממשלה ובנק מרכזי)
+- S1ZM: Other sectors than central government | כל המגזרים למעט המגזר הממשלתי
+- S1ZN: Other sectors than state government | כל המגזרים למעט הממשלה
+- S1ZO: Other sectors including non-financial corporations, money market funds, non-MMF investment funds, OFIs, insurance corporations, pension funds, general government or a central bank | כל המגזרים - כולל חברות לא פיננסיות, קרנות כספיות, קרנות לא כספיות, חברות פיננסיות אחרות, חברות ביטוח, קרנות פנסיה, המגזר הממשלתי והבנק המרכזי
+- S1ZP: Other sectors than local government | כל המגזרים למעט רשויות מקומיות
+- S1ZQ: Other sectors than social security funds | כל המגזרים למעט ביטוח לאומי
+- S1ZR: Other sectors than financial corporations and general government | כל המגזרים חברות פיננסיות והמגזר הממשלתי
+- S1ZS: Public sector | מגזר ציבורי
+- S1ZT: National private financial and non financial corporations | חברות פיננסיות ולא פיננסיות בבעלות פרטית לאומית
+- S1ZU: Sectors other than central bank, credit institutions and general government | כל המגזרים למעט הבנק המרכזי, מוסדות אשראי והמגזר הממשלתי
+- S1ZV: All sectors other than households and NPISH | כל המגזרים למעט משקי בית ומלכ"רים המשרתים משקי בית
+- SZU: Institutions of the European Union (ESA GFS concept) | 
+- SZV: General government and institutions of the European Union (ESA GFS concept) | 
+- SZX: Institutions financed by the European Union (EU) budget and the European Development Fund (EDF) | 
+- SZY: General government and institutions financed by the EU budget and the EDF | 
+- S11_T_L: Commercial - Non financial corporations including Financial services and local government | מסחרי - מגזר עסקי לא פיננסי (S11) ושירותים פיננסיים ורשויות מקומיות
+- S1Z_L: Sectors other than deposit-taking corporations and general government | ציבור - סך המשק ללא ממשלה ובנקים
+- S_X306B_L: Households (exc. Private banking) of which: credit cards | משקי בית ללא בנקאות פרטית, מזה: כרטיסי אשראי
+- S_X306A_L: Households (exc. Private banking) of which: housing loans | משקי בית ללא בנקאות פרטית, בנקאות פרטית מזה: משכנתאות
+- S_X308_L: Institutional [Supervisory definition] | גופים מוסדיים - הגדרה של הפיקוח
+- S_X324_L: Other than households, private and business [Supervisory definition] | מגזר אחר - הגדרה של הפיקוח
+- S_X304_L: Financial management [Supervisory definition] | מגזר פיננסי - הגדרה של הפיקוח
+- S_X330_L: Households - Private banking [Supervisory definition] | משקי בית -  בנקאות פרטית - הגדרה של הפיקוח
+- S_X306_L: Households [Supervisory definition] (exc. Private banking) | משקי בית ללא בנקאות פרטית - הגדרה של הפיקוח
+- S_X310_L: Medium business [Supervisory definition] | עסקים ביינוניים - הגדרה של הפיקוח
+- S_X309_L: Large business [Supervisory definition] | עסקים גדולים - הגדרה של הפיקוח
+- S_X314_L: Micro business [Supervisory definition] | עסקים זעירים - הגדרה של הפיקוח
+- S_x314_x335_L: Micro and small business [Supervisory definition] | עסקים זעירים וקטנים - הגדרה של הפיקוח
+- S_X335_L: Small business [Supervisory definition] | עסקים קטנים - הגדרה של הפיקוח
+- S_X3_L: Corporate [Supervisoty definition] | סך עסקים – הגדרת הפיקוח מגזרים פיקוחיים
+- S_X79_L: Buying groups [Supervisory definition] | קבוצות רכישה - הגדרה של הפיקוח
+- S_X146_L: משקי בית, כולל בנקאות פרטית, ועסקים קטנים | משקי בית, כולל בנקאות פרטית, ועסקים קטנים
+- S1L_L: Public services | שירותים ציבוריים
+- S1K_S14_L: Corporations and households | משקי בית ומגזר עסקי
+- S13U_N_I_L: מוסדות לאומיים | מוסדות לאומיים
+- S133_S13U_N_I_L: מוסדות לאומיים ומלכ"ר ציבורי | מוסדות לאומיים ומלכ"ר ציבורי
+- S14_S15_L: Households include Nonprofit institutions serving household | משקי בית ומלכ"רים פרטיים המשרתים משקי בית
+- _Z: Not applicable | לא רלוונטי
+- _X: Not allocated | לא מוגדר באופן ספציפי
+- AGR_ELC: חקלאות - הגדרת חברת החשמל | חקלאות - הגדרת חברת החשמל
+- COMM_PUB_ELC: מסחרי וציבורי - הגדרת חברת החשמל | מסחרי וציבורי - הגדרת חברת החשמל
+- S14_ELC_L: משקי בית - הגדרת חברת החשמל | משקי בית - הגדרת חברת החשמל
+- IND_ELC: תעשייה - הגדרת חברת החשמל | תעשייה - הגדרת חברת החשמל
+- WTR_ELC: מים - הגדרת חברת החשמל | מים - הגדרת חברת החשמל
+- _T_ELC_L: סה"כ - הגדרת חברת החשמל | סה"כ - הגדרת חברת החשמל
+- S_X307_L: Households and Private banking [Supervisory definition] | משקי בית כולל בנקאות פרטית - הגדרה של הפיקוח
+- S_X363_L: Other than households, private and business and Financial management [Supervisory definition] | מגזר אחר  - הגדרה של הפיקוח
+- BS_IIP_L: מגזר עסקי IIP | מגזר עסקי IIP
+- S_X88_L: מסחרי מזה: בתי עסק | מסחרי מזה: בתי עסק
+- S1K_S1311: Government and corporations | מגזר עסקי וממשלה
+- S_X315_L: Non-retail other than non-financial wholesale or small business [Supervisory definition] | סיטונאיים פיננסיים ואחרים - הגדרת הפיקוח
+- S_X316_L: Retail, small business and nonfinancial wholesale [Supervisory definition] | קמעונאיים, עסקים קטנים וסיטונאים לא פיננסיים - הגדרת הפיקוח
+- S_X317_L: Retail and small businesses [Supervisory definition] | קמעונאיים ועסקים קטנים - הגדרת הפיקוח
+- BS_NFF_HH_L: Nonfinancial private sector | המגזר הפרטי הלא-פיננסי
+- BS_NFF_L: Business sector (excl. banks, insurance companies and credit card companies) | המגזר העסקי ללא בנקים, ביטוח וחברות כרטיסי אשראי
+- BS_NFF_HH_GOV_L: Nonfinancial private sector and General government | המגזר הפרטי הלא-פיננסי והמגזר הממשלתי
+- S128_S129_GH_L: Institutional investors | גופים מוסדיים
+- GH_L: Provident and Advanced-Study Funds | קופות גמל וקרנות השתלמות
+- CC_L: Credit card companies | חברות כרטיסי אשראי
+- S2_L: Nonresidents | תושבי חוץ
+- HH_O_L: Households and others | משקי בית ואחרים
+- LENDC_L: All lending sectors [credit aggr. system] | כל המגזרים המלווים – מערכת האשראי
+- LENDC_X_S122_S2: Local non-banking lenders | מלווים חוץ-בנקאיים מקומיים
+- S122_CC_L: Deposit taking corporations, except the Central Bank and Credit card companies | בנקים וחברות כרטיסי אשראי
+- S12_PF_L: Provident and Severance-Pay Funds | קופות גמל ופיצויים
+- S1282_AY_L: Assured Yield Life-Insurance Plans | חברות ביטוח בתוכניות מבטיחות תשואה
+- S1282_PS_L: Profit-Sharing Life-Insurance Plans | חברות ביטוח בתוכניות משתתפות ברווחים
+- S12_AS_L: Advanced-Study Funds | קרנות השתלמות
+- S129_N_L: New pension funds | קרנות פנסיה חדשות
+- S129_O_L: Old pension funds | קרנות פנסיה וותיקות
+- II_X_S1281_L: All Ins. Investors exc. Life Insurance Corporations | משקיעים מוסדיים ללא נוסטרו
+- MI_L: MFIs, general government and post office | בנק מרכזי, בנקים, קרנות כספיות, ממשלה ובנק הדואר
+- S1P_L: Other sectors than MFIs, General government and post office | כל המשק ללא בנק מרכזי, בנקים, קרנות כספיות, ממשלה
+- PST_L: Postal bank | בנק הדואר
+- S1Z2_L: Sectors  excluding Central bank, deposit-taking corporations, general government and foreign residents | ציבור - כל המשק ללא בנק ישראל, בנקים, ממשלה ותושבי חוץ
+- S121_S122: Central bank and deposit-taking corporations | בנק מרכזי ובנקים
+- S2_S12_L: Nonresidents - Financial Corporations | תושבי חוץ - פיננסי
+- S1_X_S122: All resident sectors excluding banks | תושבי ישראל אחרים (ללא בנקים)
+- S2_X_S12_L: Nonresidents excl. Financial Corporations | כל תושבי חוץ למעט תושב חוץ - פיננסי
+- S12N_L: Other financial institutions (Financial corporations other than MFIs, insurance corporations, pension funds) | מוסדות פיננסיים אחרים - ללא בנק ישראל, בנקים וגופים מוסדיים
+- BRN_L: Branches Customers | לקוחות מהסניפים
+- S_X333_L: Retail and small business [Supervisoty definition] | קמעונאיים ועסקים זעירים - הגדרת הפיקוח
+- S_X321_L: Nonfinancial wholesale [Supervisoty definition] | סיטונאים לא פיננסיים - הגדרת הפיקוח
+- S_X305_L: Financial wholesale and other than retail [Supervisoty definition] | סיטונאים פיננסיים ואחרים - הגדרת הפיקוח
+- S122_X_FB_L: Deposit-taking corporations, except the central bank and Foreign Banks branches | בנקים מקומיים למעט סניפים של בנקים זרים בישראל
+- S2_S11_L: Nonresidents - Non-financial Sector | תושב חוץ - לא פיננסי
+- S2_X_S12_S11_L: Nonresidents excl. Financial and Non-Financial Corporations | תושבי חוץ אחרים
+### CL_SEC_RANK_GROUP: Security rank group
+- AAA: דירוג AAA | דירוג AAA
+- AA: דירוגים AA-, AA ו-AA+ | דירוגים AA-, AA ו-AA+
+- A: דירוגים A, A-, A+ | דירוגים A, A-, A+
+- BBB: דירוגים BBB, BBB-, BBB+ | דירוגים BBB, BBB-, BBB+
+- BB: דירוגים BB, BB-, BB+ | דירוגים BB, BB-, BB+
+- B_C_D: דירוגים החל מ-B+ ומטה | דירוגים החל מ-B+ ומטה
+- NR: ללא דירוג | ללא דירוג
+- _Z: Not applicable | לא רלוונטי
+- T: All rating groups | כל קבוצות הדירוג
+- AAA_AA: דירוג AAA_AA | דירוג AAA_AA
+- AAM_GT: -AA and above | -AA ומעלה
+- BBBP_LT: AND BELOW+BBB | דירוגים ומטה +BBB
+### CL_SERIES_CODE_SECDWH: SERIES CODE SECDWH
+- DWH_CLC_0003: סך מחזור כספי של אג"ח ממשלתי (רבעון) | סך מחזור כספי של אג"ח ממשלתי (רבעון)
+- DWH_CLC_0004: סך הון כספי של אג"ח ממשלתי (רבעון) | סך הון כספי של אג"ח ממשלתי (רבעון)
+- DWH_CLC_0005: סך מחזור המסחר / הון כספי- אג"ח ממשלתיות (רבעון) | סך מחזור המסחר / הון כספי- אג"ח ממשלתיות (רבעון)
+- DWH_CLC_0006: סך מחזור כספי של אג"ח חברות (רבעון) | סך מחזור כספי של אג"ח חברות (רבעון)
+- DWH_CLC_0007: סך הון כספי של אג"ח חברות(רבעון) | סך הון כספי של אג"ח חברות(רבעון)
+- DWH_CLC_0008: סך מחזור המסחר / הון כספי - אג"ח חברות (רבעון) | סך מחזור המסחר / הון כספי - אג"ח חברות (רבעון)
+- DWH_CLC_0009: סך מחזור כספי של מניות(רבעון) | סך מחזור כספי של מניות(רבעון)
+- DWH_CLC_0010: סך הון כספי של מניות (רבעון) | סך הון כספי של מניות (רבעון)
+- DWH_CLC_0011: סך מחזור המסחר / הון כספי - מניות (רבעון) | סך מחזור המסחר / הון כספי - מניות (רבעון)
+- DWH_SRC_0001: תשואה לפדיון של אג"ח ממשלתיות צמודות ל-5 שנים (ביזפורטל) | תשואה לפדיון של אג"ח ממשלתיות צמודות ל-5 שנים (ביזפורטל)
+- DWH_SRC_0002: תשואה לפדיון של אג"ח ממשלתיות צמודות ל-10 שנים (ביזפורטל) | תשואה לפדיון של אג"ח ממשלתיות צמודות ל-10 שנים (ביזפורטל)
+- DWH_SRC_0003: תשואה לפדיון של אג"ח ממשלתיות לא צמודות ל-2 שנים (ביזפורטל) | תשואה לפדיון של אג"ח ממשלתיות לא צמודות ל-2 שנים (ביזפורטל)
+- DWH_SRC_0004: תשואה לפדיון של אג"ח ממשלתיות לא צמודות ל-5 שנים (ביזפורטל) | תשואה לפדיון של אג"ח ממשלתיות לא צמודות ל-5 שנים (ביזפורטל)
+- DWH_SRC_0005: תשואה לפדיון של אג"ח ממשלתיות לא צמודות ל-10 שנים (ביזפורטל) | תשואה לפדיון של אג"ח ממשלתיות לא צמודות ל-10 שנים (ביזפורטל)
+- DWH_SRC_0014: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-1 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-1 שנים
+- DWH_SRC_0015: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-2 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-2 שנים
+- DWH_SRC_0016: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-3 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-3 שנים
+- DWH_SRC_0017: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-4 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-4 שנים
+- DWH_SRC_0018: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-5 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-5 שנים
+- DWH_SRC_0019: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-6 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-6 שנים
+- DWH_SRC_0020: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-7 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-7 שנים
+- DWH_SRC_0021: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-8 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-8 שנים
+- DWH_SRC_0022: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-9 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-9 שנים
+- DWH_SRC_0023: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-10 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-10 שנים
+- DWH_SRC_0024: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-11 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-11 שנים
+- DWH_SRC_0025: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-12 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-12 שנים
+- DWH_SRC_0026: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-13 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-13 שנים
+- DWH_SRC_0027: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-14 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-14 שנים
+- DWH_SRC_0028: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-22 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-22 שנים
+- DWH_SRC_0029: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-23 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-23 שנים
+- DWH_SRC_0030: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-24 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-24 שנים
+- DWH_SRC_0031: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-25 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-25 שנים
+- DWH_SRC_0032: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-26 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-26 שנים
+- DWH_SRC_0033: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-28 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-28 שנים
+- DWH_SRC_0034: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-29 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-29 שנים
+- DWH_SRC_0035: שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-30 שנים | שווי שוק של אג"ח ממשלתיות צמודות בריבית קבועה ל-30 שנים
+- DWH_SRC_0036: שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-1 שנים | שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-1 שנים
+- DWH_SRC_0037: שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-2 שנים | שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-2 שנים
+- DWH_SRC_0038: שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-4 שנים | שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-4 שנים
+- DWH_SRC_0039: שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-5 שנים | שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-5 שנים
+- DWH_SRC_0040: שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-6 שנים | שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-6 שנים
+- DWH_SRC_0041: שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-7 שנים | שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-7 שנים
+- DWH_SRC_0042: שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-8 שנים | שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-8 שנים
+- DWH_SRC_0043: שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-9 שנים | שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-9 שנים
+- DWH_SRC_0044: שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-10 שנים | שווי שוק של אג"ח ממשלתיות לא צמוד בריבית משתנה ל-10 שנים
+- DWH_SRC_0045: שווי שוק של מק"מ- סך הכל | שווי שוק של מק"מ- סך הכל
+- DWH_SRC_0046: שווי שוק של  מק"מ ל-1 חודש | שווי שוק של  מק"מ ל-1 חודש
+- DWH_SRC_0047: שווי שוק של  מק"מ ל-2 חודש | שווי שוק של  מק"מ ל-2 חודש
+- DWH_SRC_0048: שווי שוק של  מק"מ ל-3 חודש | שווי שוק של  מק"מ ל-3 חודש
+- DWH_SRC_0049: שווי שוק של  מק"מ ל-4 חודש | שווי שוק של  מק"מ ל-4 חודש
+- DWH_SRC_0050: שווי שוק של  מק"מ ל-5 חודש | שווי שוק של  מק"מ ל-5 חודש
+- DWH_SRC_0051: שווי שוק של  מק"מ ל-6 חודש | שווי שוק של  מק"מ ל-6 חודש
+- DWH_SRC_0052: שווי שוק של  מק"מ ל-7 חודש | שווי שוק של  מק"מ ל-7 חודש
+- DWH_SRC_0053: שווי שוק של  מק"מ ל-8 חודש | שווי שוק של  מק"מ ל-8 חודש
+- DWH_SRC_0054: שווי שוק של  מק"מ ל-9 חודש | שווי שוק של  מק"מ ל-9 חודש
+- DWH_SRC_0055: שווי שוק של  מק"מ ל-10 חודש | שווי שוק של  מק"מ ל-10 חודש
+- DWH_SRC_0056: שווי שוק של  מק"מ ל-11 חודש | שווי שוק של  מק"מ ל-11 חודש
+- DWH_SRC_0057: שווי שוק של  מק"מ לשנה | שווי שוק של  מק"מ לשנה
+- DWH_SRC_0058: הון כספי של אג"ח ממשלתי צמודה למדד | הון כספי של אג"ח ממשלתי צמודה למדד
+- DWH_SRC_0059: הון כספי של אג"ח ממשלתי קצרה | הון כספי של אג"ח ממשלתי קצרה
+- DWH_SRC_0060: הון כספי של אג"ח ממשלתי בריבית משתנה | הון כספי של אג"ח ממשלתי בריבית משתנה
+- DWH_SRC_0061: הון כספי של אג"ח ממשלתי לא צמודה | הון כספי של אג"ח ממשלתי לא צמודה
+- DWH_SRC_0062: הון כספי של אג"ח מוסדי | הון כספי של אג"ח מוסדי
+- DWH_SRC_0063: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-1 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-1 שנים
+- DWH_SRC_0064: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-2 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-2 שנים
+- DWH_SRC_0065: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-3 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-3 שנים
+- DWH_SRC_0066: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-4 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-4 שנים
+- DWH_SRC_0067: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-5 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-5 שנים
+- DWH_SRC_0068: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-6 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-6 שנים
+- DWH_SRC_0069: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-7 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-7 שנים
+- DWH_SRC_0070: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-8 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-8 שנים
+- DWH_SRC_0071: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-9 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-9 שנים
+- DWH_SRC_0072: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-10 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-10 שנים
+- DWH_SRC_0073: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-11 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-11 שנים
+- DWH_SRC_0074: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-13 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-13 שנים
+- DWH_SRC_0075: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-14 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-14 שנים
+- DWH_SRC_0076: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-15 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-15 שנים
+- DWH_SRC_0077: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-16 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-16 שנים
+- DWH_SRC_0078: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-17 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-17 שנים
+- DWH_SRC_0079: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-28 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-28 שנים
+- DWH_SRC_0080: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-29 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-29 שנים
+- DWH_SRC_0081: שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-30 שנים | שווי שוק של אג"ח ממשלתיות לא צמודת בריבית קבועה ל-30 שנים
+- DWH_SRC_0082: הון כספי של מניות כללי | הון כספי של מניות כללי
+- DWH_SRC_0083: שווי שוק של אג"ח המשתייכות למדד תל בונד 20 | שווי שוק של אג"ח המשתייכות למדד תל בונד 20
+- DWH_SRC_0084: שווי שוק של אג"ח המשתייכות למדד תל בונד 40 | שווי שוק של אג"ח המשתייכות למדד תל בונד 40
+- DWH_SRC_0085: שווי שוק של אג"ח המשתייכות למדד תל בונד 60 | שווי שוק של אג"ח המשתייכות למדד תל בונד 60
+- DWH_SRC_0086: שווי שוק של אג"ח המשתייכות למדד תל בונד שקלי | שווי שוק של אג"ח המשתייכות למדד תל בונד שקלי
+- DWH_SRC_0087: שווי שוק של אג"ח המשתייכות למדד תל בונד תשואות | שווי שוק של אג"ח המשתייכות למדד תל בונד תשואות
+- DWH_SRC_0088: שווי שוק של אג"ח המשתייכות למדד תל בונד צמודות | שווי שוק של אג"ח המשתייכות למדד תל בונד צמודות
+- DWH_SRC_0089: שווי שוק של אג"ח המשתייכות למדד תל בונד צמודת בנקים | שווי שוק של אג"ח המשתייכות למדד תל בונד צמודת בנקים
+- DWH_SRC_0090: שווי שוק של אג"ח המשתייכות למדד תל בונד צמודת יתר | שווי שוק של אג"ח המשתייכות למדד תל בונד צמודת יתר
+- DWH_SRC_0091: הון רשום למסחר של מק"מ- מספר יחידות רשומת למסחר | הון רשום למסחר של מק"מ- מספר יחידות רשומת למסחר
+- DWH_SRC_0092: הון רשום של אג"ח ממשלתי צמודה למדד - מספר יחידות רשומת למסחר | הון רשום של אג"ח ממשלתי צמודה למדד - מספר יחידות רשומת למסחר
+- DWH_SRC_0093: הון רשום של אג"ח ממשלתי קצרה- מספר יחידות רשומות למסחר | הון רשום של אג"ח ממשלתי קצרה- מספר יחידות רשומות למסחר
+- DWH_SRC_0094: הון רשום של אג"ח ממשלתי בריבית משתנה- מספר יחידות רשומות למסחר | הון רשום של אג"ח ממשלתי בריבית משתנה- מספר יחידות רשומות למסחר
+- DWH_SRC_0095: הון רשום של אג"ח ממשלתי לא צמודה- מספר יחידות רשומות למסחר | הון רשום של אג"ח ממשלתי לא צמודה- מספר יחידות רשומות למסחר
+- DWH_SRC_0096: הון רשום של אג"ח מוסדי- מסחר יחידות רשומות למסחר | הון רשום של אג"ח מוסדי- מסחר יחידות רשומות למסחר
+- DWH_SRC_0097: הון רשום למסחר של מניות- מסחר יחדות רשומות למסחר | הון רשום למסחר של מניות- מסחר יחדות רשומות למסחר
+- DWH_SRC_0098: מדד מניות והמירים כללי | מדד מניות והמירים כללי
+- DWH_SRC_0099: מדד השקעה ואחזקות מניות והמ' | מדד השקעה ואחזקות מניות והמ'
+- DWH_SRC_0100: מדד חיפושי גז ונפט מניות והמ' | מדד חיפושי גז ונפט מניות והמ'
+- DWH_SRC_0101: מדד בנקים מניות והמירים | מדד בנקים מניות והמירים
+- DWH_SRC_0102: מדד מניות מרץ | מדד מניות מרץ
+- DWH_SRC_0103: ת"א-125 (ת"א-100 עד לתאריך 9/2/2017) | ת"א-125 (ת"א-100 עד לתאריך 9/2/2017)
+- DWH_SRC_0104: ת"א-35 (ת"א-25 עד לתאריך 9/2/2017) | ת"א-35 (ת"א-25 עד לתאריך 9/2/2017)
+- DWH_SRC_0105: ת"א-90 (ת"א-75 עד לתאריך 9/2/2017) | ת"א-90 (ת"א-75 עד לתאריך 9/2/2017)
+- DWH_SRC_0106: ת"א גלובל-בלוטק (בלוטק 50 עד לתאריך 9/2/2017) | ת"א גלובל-בלוטק (בלוטק 50 עד לתאריך 9/2/2017)
+- DWH_SRC_0107: מדד מניות תל טק 15 | מדד מניות תל טק 15
+- DWH_SRC_0108: ת"א-SME60  (ת"א יתר-50 עד לתאריך 9/2/2017) | ת"א-SME60  (ת"א יתר-50 עד לתאריך 9/2/2017)
+- DWH_SRC_0109: מדד מניות ת"א פיננסים 15 | מדד מניות ת"א פיננסים 15
+- DWH_SRC_0110: ת"א-נדל"ן (ת"א נדל"ן-15 עד לתאריך 9/2/2017) | ת"א-נדל"ן (ת"א נדל"ן-15 עד לתאריך 9/2/2017)
+- DWH_SRC_0111: מדד  מניות מעלה | מדד  מניות מעלה
+- DWH_SRC_0112: מדד מניות  כרמ | מדד מניות  כרמ
+- DWH_SRC_0113: מדד מניות  רצף | מדד מניות  רצף
+- DWH_SRC_0114: מדד מניות יתר מניות והמירים | מדד מניות יתר מניות והמירים
+- DWH_SRC_0115: מדד יתר מניות | מדד יתר מניות
+- DWH_SRC_0116: ת"א-צמיחה (ת"א יתר-מאגר עד לתאריך 9/2/2017) | ת"א-צמיחה (ת"א יתר-מאגר עד לתאריך 9/2/2017)
+- DWH_SRC_0117: ת"א בנקים-5 (ת"א-בנקים עד לתאריך 9/2/2017) | ת"א בנקים-5 (ת"א-בנקים עד לתאריך 9/2/2017)
+- DWH_SRC_0118: מדד תל-דיב 20 | מדד תל-דיב 20
+- DWH_SRC_0119: מדד ת"א-ביומד | מדד ת"א-ביומד
+- DWH_SRC_0120: ת"א All-Share (ת"א-מאגר עד לתאריך 9/2/2017) | ת"א All-Share (ת"א-מאגר עד לתאריך 9/2/2017)
+- DWH_SRC_0121: מדד ת"א טכנולוגיה | מדד ת"א טכנולוגיה
+- DWH_SRC_0122: מדד מניות ת"א נפט וגז | מדד מניות ת"א נפט וגז
+- DWH_SRC_0123: ת"א ביטוח-פלוס (ת"א-ביטוח עד לתאריך 9/2/2017) | ת"א ביטוח-פלוס (ת"א-ביטוח עד לתאריך 9/2/2017)
+- DWH_SRC_0124: ת"א-תקשורת וטכנולוגיות מידע (ת"א-תקשורת עד לתאריך 9/2/2017) | ת"א-תקשורת וטכנולוגיות מידע (ת"א-תקשורת עד לתאריך 9/2/2017)
+- DWH_SRC_0125: ת"א טק-עילית | ת"א טק-עילית
+- DWH_SRC_0126: ת"א-25 נטו דולר | ת"א-25 נטו דולר
+- DWH_SRC_0127: ת"א-רימון | ת"א-רימון
+- DWH_SRC_0128: ת"א-SME150 | ת"א-SME150
+- DWH_SRC_0129: ת"א סקטור-באלאנס | ת"א סקטור-באלאנס
+- DWH_SRC_0130: ת"א תעשייה | ת"א תעשייה
+- DWH_SRC_0131: ת"א פמילי | ת"א פמילי
+- DWH_SRC_0132: ת"א-תשתיות אנרגיה | ת"א-תשתיות אנרגיה
+- DWH_SRC_0133: ת"א-בנייה | ת"א-בנייה
+- DWH_SRC_0134: ת"א-מניב ישראל | ת"א-מניב ישראל
+- DWH_SRC_0135: ת"א-מניב חו"ל | ת"א-מניב חו"ל
+- DWH_SRC_0136: ת"א-קלינטק | ת"א-קלינטק
+- DWH_SRC_0137: ת"א-125 אקלים נקי מדלקים | ת"א-125 אקלים נקי מדלקים
+- DWH_SRC_0138: ת"א-קנאביס | ת"א-קנאביס
+- DWH_SRC_0139: מדד מניות כללי | מדד מניות כללי
+- DWH_SRC_0140: מדד מניות רשימה מקבילה | מדד מניות רשימה מקבילה
+- DWH_SRC_0141: מדד מניות בנק' למשכנתא' ומוס' מימון | מדד מניות בנק' למשכנתא' ומוס' מימון
+- DWH_SRC_0142: מדד אופציות כללי | מדד אופציות כללי
+- DWH_SRC_0143: מדד ביטוח מניות והמירים | מדד ביטוח מניות והמירים
+- DWH_SRC_0144: מדד אגח להמרה כללי | מדד אגח להמרה כללי
+- DWH_SRC_0145: מדד מניות רשימה ראשית | מדד מניות רשימה ראשית
+- DWH_SRC_0146: מדד מניות מסחר ושרותים | מדד מניות מסחר ושרותים
+- DWH_SRC_0148: ALL-BOND כללי | ALL-BOND כללי
+- DWH_SRC_0149: תל גוב-כללי | תל גוב-כללי
+- DWH_SRC_0150: מדד אגח כללי קונצרנים | מדד אגח כללי קונצרנים
+- DWH_SRC_0151: ALL-BOND צמודות | ALL-BOND צמודות
+- DWH_SRC_0152: תל גוב-צמודות | תל גוב-צמודות
+- DWH_SRC_0153: מדד אג"ח צמודות קונצרני | מדד אג"ח צמודות קונצרני
+- DWH_SRC_0154: מדד נדל"ן ובנוי מניות והמירים | מדד נדל"ן ובנוי מניות והמירים
+- DWH_SRC_0155: מדד נסחרות וצמודות מט"ח | מדד נסחרות וצמודות מט"ח
+- DWH_SRC_0156: מדד אגח נסחרות וצמודות מטח ממשלתי | מדד אגח נסחרות וצמודות מטח ממשלתי
+- DWH_SRC_0157: מדד אגח נסחר וצמוד מטח קונצרני | מדד אגח נסחר וצמוד מטח קונצרני
+- DWH_SRC_0158: תל גוב- צמודות 0-2 | תל גוב- צמודות 0-2
+- DWH_SRC_0159: תל גוב- צמודות 2-5 | תל גוב- צמודות 2-5
+- DWH_SRC_0160: תל גוב- צמודות 5-10 | תל גוב- צמודות 5-10
+- DWH_SRC_0161: תל גוב- לא צמודות | תל גוב- לא צמודות
+- DWH_SRC_0162: מדד אגח ממשלתי צ.מדד 7-10 ש' לפד' | מדד אגח ממשלתי צ.מדד 7-10 ש' לפד'
+- DWH_SRC_0163: מדד אגח ממשלתי צ.מדד 10-15 ש' לפד' | מדד אגח ממשלתי צ.מדד 10-15 ש' לפד'
+- DWH_SRC_0164: צמודות מדד 15+ שנים | צמודות מדד 15+ שנים
+- DWH_SRC_0165: מדד אגח  צמודות   ס"הכ כללי | מדד אגח  צמודות   ס"הכ כללי
+- DWH_SRC_0166: מדד אגח  צמודות ממשלתיות (כל האגח) | מדד אגח  צמודות ממשלתיות (כל האגח)
+- DWH_SRC_0167: מדד אגח צמודות קונצרניות | מדד אגח צמודות קונצרניות
+- DWH_SRC_0168: מדד צמודות למדד ריבית קבועה | מדד צמודות למדד ריבית קבועה
+- DWH_SRC_0169: מדד אגח צמודות מדד ר' משתנה ממשלתי | מדד אגח צמודות מדד ר' משתנה ממשלתי
+- DWH_SRC_0170: תל גוב- שקלי | תל גוב- שקלי
+- DWH_SRC_0171: תל גוב- משתנה | תל גוב- משתנה
+- DWH_SRC_0172: תל גוב- שקלי 0-2 | תל גוב- שקלי 0-2
+- DWH_SRC_0173: תל גוב- שקלי 2-5 | תל גוב- שקלי 2-5
+- DWH_SRC_0174: תל גוב- שקלי 5+ | תל גוב- שקלי 5+
+- DWH_SRC_0175: מדד אגח לא צמודות בריבית משתנ 0-5 | מדד אגח לא צמודות בריבית משתנ 0-5
+- DWH_SRC_0176: מדד אגח לא צמודות ריבית משתנה +5 | מדד אגח לא צמודות ריבית משתנה +5
+- DWH_SRC_0177: מדד תל-בונד 20 | מדד תל-בונד 20
+- DWH_SRC_0178: מדד תל-בונד 40 | מדד תל-בונד 40
+- DWH_SRC_0179: מדד תל-בונד 60 | מדד תל-בונד 60
+- DWH_SRC_0180: מדד  תלבונד שיקלי | מדד  תלבונד שיקלי
+- DWH_SRC_0181: תל בונד-צמודות | תל בונד-צמודות
+- DWH_SRC_0182: תל בונד צמודות-יתר | תל בונד צמודות-יתר
+- DWH_SRC_0183: תל בונד צמודות-בנקים | תל בונד צמודות-בנקים
+- DWH_SRC_0184: תל בונד תשואות | תל בונד תשואות
+- DWH_SRC_0185: תל בונד-מאגר | תל בונד-מאגר
+- DWH_SRC_0186: תל בונד-ריבית משתנה | תל בונד-ריבית משתנה
+- DWH_SRC_0187: תל בונד-לא צמודות | תל בונד-לא צמודות
+- DWH_SRC_0188: תל בונד-תשואות שקלי | תל בונד-תשואות שקלי
+- DWH_SRC_0189: תל בונד-גלובל | תל בונד-גלובל
+- DWH_SRC_0190: תל בונד-שקלי-50 | תל בונד-שקלי-50
+- DWH_SRC_0191: תל בונד-צמודות 3-0 | תל בונד-צמודות 3-0
+- DWH_SRC_0192: תל בונד-צמודות 5-3 | תל בונד-צמודות 5-3
+- DWH_SRC_0193: תל בונד-צמודות 15-5 | תל בונד-צמודות 15-5
+- DWH_SRC_0194: תל בונד-שקלי 3-0 | תל בונד-שקלי 3-0
+- DWH_SRC_0195: תל בונד-שקלי 5-3 | תל בונד-שקלי 5-3
+- DWH_SRC_0196: תל בונד-שקלי 15-5 | תל בונד-שקלי 15-5
+- DWH_SRC_0197: תל גוב- צמודות 5+ | תל גוב- צמודות 5+
+- DWH_SRC_0198: תל גוב- צמודות 10+ | תל גוב- צמודות 10+
+- DWH_SRC_0199: תל גוב שקלי 5-10 | תל גוב שקלי 5-10
+- DWH_SRC_0200: מדד מניות חברות תעשייה | מדד מניות חברות תעשייה
+- DWH_SRC_0201: תל גוב שקלי 10+ | תל גוב שקלי 10+
+- DWH_SRC_0202: תל בונד-צמודות מעלה | תל בונד-צמודות מעלה
+- DWH_SRC_0203: תל בונד-שקלי מעלה | תל בונד-שקלי מעלה
+- DWH_SRC_0204: תל בונדשקלי-בנקים וביטוח | תל בונדשקלי-בנקים וביטוח
+- DWH_SRC_0205: תל בונד צמודות-נדל"ן | תל בונד צמודות-נדל"ן
+- DWH_SRC_0206: תל בונד צמודות A | תל בונד צמודות A
+- DWH_SRC_0207: תל בונד צמודות AAA-AA | תל בונד צמודות AAA-AA
+- DWH_SRC_0208: תל בונד-שקלי A | תל בונד-שקלי A
+- DWH_SRC_0209: תל בונד-שקלי AAA-AA | תל בונד-שקלי AAA-AA
+- DWH_SRC_0210: תל בונד-דולר | תל בונד-דולר
+- DWH_SRC_0211: תל גוב מק"מ | תל גוב מק"מ
+- DWH_SRC_0212: מדד מניות חשמל אלקטרוניקה ואופטיקה | מדד מניות חשמל אלקטרוניקה ואופטיקה
+- DWH_SRC_0213: מדד כימיה, גומי ופלסטיק | מדד כימיה, גומי ופלסטיק
+- DWH_SRC_0214: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-1 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-1 שנים
+- DWH_SRC_0215: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-2 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-2 שנים
+- DWH_SRC_0216: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-3 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-3 שנים
+- DWH_SRC_0217: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-4 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-4 שנים
+- DWH_SRC_0218: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-5 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-5 שנים
+- DWH_SRC_0219: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-6 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-6 שנים
+- DWH_SRC_0220: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-7 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-7 שנים
+- DWH_SRC_0221: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-8 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-8 שנים
+- DWH_SRC_0222: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-9 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-9 שנים
+- DWH_SRC_0223: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-10 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-10 שנים
+- DWH_SRC_0224: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-11 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-11 שנים
+- DWH_SRC_0225: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-12 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-12 שנים
+- DWH_SRC_0226: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-13 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-13 שנים
+- DWH_SRC_0227: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-14 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-14 שנים
+- DWH_SRC_0228: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-21 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-21 שנים
+- DWH_SRC_0229: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-22 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-22 שנים
+- DWH_SRC_0230: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-23 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-23 שנים
+- DWH_SRC_0231: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-24 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-24 שנים
+- DWH_SRC_0232: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-25 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-25 שנים
+- DWH_SRC_0233: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-26 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-26 שנים
+- DWH_SRC_0234: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-27 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-27 שנים
+- DWH_SRC_0235: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-28 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-28 שנים
+- DWH_SRC_0236: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-29 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-29 שנים
+- DWH_SRC_0237: מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-30 שנים | מחזור מסחר כספי של אג"ח ממשלתי צמוד מדד בריבית קבועה ל-30 שנים
+- DWH_SRC_0238: מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-1 שנים | מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-1 שנים
+- DWH_SRC_0239: מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-2 שנים | מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-2 שנים
+- DWH_SRC_0240: מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-4 שנים | מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-4 שנים
+- DWH_SRC_0241: מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-5 שנים | מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-5 שנים
+- DWH_SRC_0242: מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-6 שנים | מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-6 שנים
+- DWH_SRC_0243: מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-7 שנים | מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-7 שנים
+- DWH_SRC_0244: מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-8 שנים | מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-8 שנים
+- DWH_SRC_0245: מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-9 שנים | מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-9 שנים
+- DWH_SRC_0246: מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-10 שנים | מחזור כספי של אג"ח ממשלתי לא צמוד בריבית משתנה ל-10 שנים
+- DWH_SRC_0247: מחזור מסחר כספי במק"מ | מחזור מסחר כספי במק"מ
+- DWH_SRC_0248: מחזור מסחר כספי במק"מ ל-1 חודשים | מחזור מסחר כספי במק"מ ל-1 חודשים
+- DWH_SRC_0249: מחזור מסחר כספי במק"מ ל-2 חודשים | מחזור מסחר כספי במק"מ ל-2 חודשים
+- DWH_SRC_0250: מחזור מסחר כספי במק"מ ל-3 חודשים | מחזור מסחר כספי במק"מ ל-3 חודשים
+- DWH_SRC_0251: מחזור מסחר כספי במק"מ ל-4 חודשים | מחזור מסחר כספי במק"מ ל-4 חודשים
+- DWH_SRC_0252: מחזור מסחר כספי במק"מ ל-5 חודשים | מחזור מסחר כספי במק"מ ל-5 חודשים
+- DWH_SRC_0253: מחזור מסחר כספי במק"מ ל-6 חודשים | מחזור מסחר כספי במק"מ ל-6 חודשים
+- DWH_SRC_0254: מחזור מסחר כספי במק"מ ל-7 חודשים | מחזור מסחר כספי במק"מ ל-7 חודשים
+- DWH_SRC_0255: מחזור מסחר כספי במק"מ ל-8 חודשים | מחזור מסחר כספי במק"מ ל-8 חודשים
+- DWH_SRC_0256: מחזור מסחר כספי במק"מ ל-9 חודשים | מחזור מסחר כספי במק"מ ל-9 חודשים
+- DWH_SRC_0257: מחזור מסחר כספי במק"מ ל-10 חודשים | מחזור מסחר כספי במק"מ ל-10 חודשים
+- DWH_SRC_0258: מחזור מסחר כספי במק"מ ל-11 חודשים | מחזור מסחר כספי במק"מ ל-11 חודשים
+- DWH_SRC_0259: מחזור מסחר כספי במק"מ לשנה | מחזור מסחר כספי במק"מ לשנה
+- DWH_SRC_0260: מחזור מסחר כספי באג"ח ממשלתי צמוד למדד | מחזור מסחר כספי באג"ח ממשלתי צמוד למדד
+- DWH_SRC_0261: מחזור מסחר כספי באג"ח ממשלתי קצרה | מחזור מסחר כספי באג"ח ממשלתי קצרה
+- DWH_SRC_0262: מחזור מסחר כספי באג"ח ממשלתי בריבית משתנה | מחזור מסחר כספי באג"ח ממשלתי בריבית משתנה
+- DWH_SRC_0263: מחזור מסחר כספי של אג"ח ממשלתי לא צמודה | מחזור מסחר כספי של אג"ח ממשלתי לא צמודה
+- DWH_SRC_0264: מחזור מסחר כספי  של אג"ח מוסדי | מחזור מסחר כספי  של אג"ח מוסדי
+- DWH_SRC_0265: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-1 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-1 שנים
+- DWH_SRC_0266: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-2 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-2 שנים
+- DWH_SRC_0267: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-3 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-3 שנים
+- DWH_SRC_0268: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-4 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-4 שנים
+- DWH_SRC_0269: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-5 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-5 שנים
+- DWH_SRC_0270: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-6 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-6 שנים
+- DWH_SRC_0271: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-7 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-7 שנים
+- DWH_SRC_0272: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-8 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-8 שנים
+- DWH_SRC_0273: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-9 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-9 שנים
+- DWH_SRC_0274: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-10 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-10 שנים
+- DWH_SRC_0275: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-11 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-11 שנים
+- DWH_SRC_0276: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-12 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-12 שנים
+- DWH_SRC_0277: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-13 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-13 שנים
+- DWH_SRC_0278: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-14 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-14 שנים
+- DWH_SRC_0279: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-15 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-15 שנים
+- DWH_SRC_0280: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-16 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-16 שנים
+- DWH_SRC_0281: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-17 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-17 שנים
+- DWH_SRC_0282: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-26 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-26 שנים
+- DWH_SRC_0283: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-27 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-27 שנים
+- DWH_SRC_0284: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-28 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-28 שנים
+- DWH_SRC_0285: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-29 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-29 שנים
+- DWH_SRC_0286: מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-30 שנים | מחזור מסחר כספי של אג"ח ממשלתיות לא צמודות בריבית קבועה ל-30 שנים
+- DWH_SRC_0287: מחזור מסחר כספי  של מניות כללי | מחזור מסחר כספי  של מניות כללי
+- DWH_SRC_0288: מחזור כספי של תלבונד 20 | מחזור כספי של תלבונד 20
+- DWH_SRC_0289: מחזור כספי של תלבונד 40 | מחזור כספי של תלבונד 40
+- DWH_SRC_0290: מחזור כספי של תלבונד 60 | מחזור כספי של תלבונד 60
+- DWH_SRC_0291: מחזור כספי של תלבונד שקלי | מחזור כספי של תלבונד שקלי
+- DWH_SRC_0292: מחזור כספי של תלבונדתשואות | מחזור כספי של תלבונדתשואות
+- DWH_SRC_0293: מחזור כספי של תלבונד צמודות | מחזור כספי של תלבונד צמודות
+- DWH_SRC_0294: מחזור כספי של תלבונד צמודת בנקים | מחזור כספי של תלבונד צמודת בנקים
+- DWH_SRC_0295: מחזור כספי של תלבונד צמודת יתר | מחזור כספי של תלבונד צמודת יתר
+- DWH_SRC_0296: מרווח התשואות בין מדד תלבונד 20 לאג"ח ממשלתיות צמודות בריבית קבועה | מרווח התשואות בין מדד תלבונד 20 לאג"ח ממשלתיות צמודות בריבית קבועה
+- DWH_SRC_0297: מרווח התשואות בין מדד תלבונד 40 לאג"ח ממשלתיות צמודות בריבית קבועה | מרווח התשואות בין מדד תלבונד 40 לאג"ח ממשלתיות צמודות בריבית קבועה
+- DWH_SRC_0298: מרווח התשואות בין מדד תלבונד 60 לאג"ח ממשלתיות צמודות בריבית קבועה | מרווח התשואות בין מדד תלבונד 60 לאג"ח ממשלתיות צמודות בריבית קבועה
+- DWH_SRC_0299: מרווח התשואות בין מדד תלבונד שקלי לאג"ח ממשלתיות לא צמודות בריבית קבועה | מרווח התשואות בין מדד תלבונד שקלי לאג"ח ממשלתיות לא צמודות בריבית קבועה
+- DWH_SRC_0382: תשואה לפדיון של אג"ח המשתיכות למדד תל בונד 20 | תשואה לפדיון של אג"ח המשתיכות למדד תל בונד 20
+### CL_TASE_INSTR_ASSET: Security type
+- B01: מניות | מניות
+- B12: יחידות השתתפות | יחידות השתתפות
+- B01_B12: מניות ויחידות השתתפות | מניות ויחידות השתתפות
+- B043: אג"ח ממשלתית שקלית (שחר) | אג"ח ממשלתית שקלית (שחר)
+- B044: אג"ח ממשלתית קצרה | אג"ח ממשלתית קצרה
+- B043_B044: אג"ח ממשלתית שקלית וקצרה | אג"ח ממשלתית שקלית וקצרה
+- B042: אג"ח ממשלתית צמודה (גליל, שגיא) | אג"ח ממשלתית צמודה (גליל, שגיא)
+- B041: אג"ח ממשלתית בריבית משתנה (גילון) | אג"ח ממשלתית בריבית משתנה (גילון)
+- B049: אג"ח ממשלתי - אחר (גבע, גלבוע, כפיר, רמון, דואלית) | אג"ח ממשלתי - אחר (גבע, גלבוע, כפיר, רמון, דואלית)
+- B055: אג"ח מיועד לפדיון | אג"ח מיועד לפדיון
+- B053: אג"ח מובנות | אג"ח מובנות
+- B0510_B0511: אג"ח COCO | אג"ח COCO
+- B0301_B0305: אג"ח להמרה | אג"ח להמרה
+- B051_N_B053: אג"ח קונצרני ללא אג"ח מובנות (כולל רגילות, COCO ואג"ח להמרה) | אג"ח קונצרני ללא אג"ח מובנות (כולל רגילות, COCO ואג"ח להמרה)
+- B01_B0301_B0305: מניות והמירים | מניות והמירים
+- B0400: אג"ח ממשלתי | אג"ח ממשלתי
+- BO500_400: אגח ממשלתי וקונצרני | אגח ממשלתי וקונצרני
+- B08: Central bank bills (makam) | מק"מ
+- B051: Regular corporate bonds (includes multi-redemption bonds, tradable securities, capital note, liability note) | אג"ח  קונצרנים רגיל (כולל גם: אג"ח מרובה פדיונות, ני"ע מסחריים, שטר הון, שטר התחייבות)
+- B043_B044_B042: אג"ח ממשלתי שקלי,צמוד וקצרה | אג"ח ממשלתי שקלי,צמוד וקצרה
+### CL_TIME_COLLECT: Time period collection
+- _Z: Not applicable | לא רלוונטי
+- A: Average of observations through period | ממוצע התצפיות לאורך התקופה
+- B: Beginning of period | תחילת תקופה
+- E: End of period | סוף תקופה
+- H: Highest in period | הגבוה בתקופה
+- L: Lowest in period | הנמוך בתקופה
+- M: Middle of period | אמצע התקופה
+- S: Summed through period | סכום במהלך התקופה
+- U: Unknown | לא ידוע
+- V: Other | אחר
+- Y: Annualised summed | סכום שנתי
+### CL_TYPE_PROCESSING: Type of processing
+- RATE: שיעור | שיעור
+- YTY: שיעור שינוי לעומת תקופה מקבילה אשתקד | שיעור שינוי לעומת תקופה מקבילה אשתקד
+- DTY: שיעור שינוי בהשוואה לסוף שנה קודמת | שיעור שינוי בהשוואה לסוף שנה קודמת
+- DTYT: שיעור השינוי בהשוואה לסוף שנה קודמת עם תקנון | שיעור השינוי בהשוואה לסוף שנה קודמת עם תקנון
+- ABS_DIFF_LAG: שינוי יומי בערך מוחלט | שינוי יומי בערך מוחלט
+- ABS_DIFF_LAG3: שינוי תלת יומי בערך מוחלט | שינוי תלת יומי בערך מוחלט
+- ABS_PCT_LAG: שיעור שינוי יומי בערך מוחלט | שיעור שינוי יומי בערך מוחלט
+- ABS_PCT_LAG3: שיעור שינוי תלת יומי בערך מוחלט | שיעור שינוי תלת יומי בערך מוחלט
+- ABS_DIFF: הפרש בערך מוחלט | הפרש בערך מוחלט
+- LA: Annual levels | מונחים שנתיים
+- SUM: Sum | סכום
+- AVG: Average | ממוצע
+- FRC_X12: Forecast, by X12-ARIMA | תחזית על פי X12-ARIMA
+- EX_LEG_CHG: Excluding legislative changes | בניכוי שינויי חקיקה
+- C_BGN_Y: Cumulated sum, from the beginning of the year | מצטבר מתחילת השנה
+- INC_EST: Including estimates | כולל אומדנים
+- FRC: Forecast | תחזית
+- N: Non processed data | ללא עיבוד
+- _Z: Not applicable | לא רלוונטי
+- PC_GDP: GDP percent | אחוז מהתוצר
+- AVG_W_MV: Weighted average according to market value, excluding outliers values | ממוצע משוקלל לפי שווי שוק בקטימת ערכים חריגים
+### CL_UNIT: Unit of Measure
+- ILS_AGORA: אגורות | אגורות
+- _T: All currencies | סך המטבעות
+- _X: Not specified | 
+- ADF: Andorran franc (1-1 peg to the French franc) | 
+- ADP: Andorran peseta (1-1 peg to the Spanish peseta) | 
+- AED: United Arab Emirates dirham | 
+- AFA: Afghanistan afghani (old) | 
+- AFN: Afghanistan, Afghanis | 
+- ALL: Albanian lek | 
+- AMD: Armenian dram | 
+- ANG: Netherlands Antillean guilder | 
+- AOA: Angolan kwanza | 
+- AON: Angolan kwanza (old) | 
+- AOR: Angolan kwanza readjustado (old) | 
+- ARS: Argentine peso | פזו ארגנטינאי
+- ATS: Austrian schilling | 
+- AUD: Australian dollar | דולר אוסטרלי
+- AWG: Aruban florin/guilder | 
+- AZM: Azerbaijanian manat (old) | 
+- AZN: Azerbaijan, manats | 
+- BAM: Bosnia-Hezergovinian convertible mark | 
+- BBD: Barbados dollar | 
+- BDT: Bangladesh taka | 
+- BEF: Belgian franc | 
+- BEL: Belgian franc (financial) | 
+- BGL: Bulgarian lev (old) | 
+- BGN: Bulgarian lev | 
+- BHD: Bahraini dinar | 
+- BIF: Burundi franc | 
+- BMD: Bermudian dollar | 
+- BND: Brunei dollar | 
+- BOB: Bolivian boliviano | 
+- BRL: Brazilian real | ריאל
+- BSD: Bahamas dollar | 
+- BTN: Bhutan ngultrum | 
+- BWP: Botswana pula | 
+- BYB: Belarussian rouble (old) | 
+- BYR: Belarus, Rubles | 
+- BZD: Belize dollar | 
+- CAD: Canadian dollar | דולר קנדי
+- CD: National currency per US dollar (unit for exchange rates and PPP) | 
+- CDF: Congo franc (ex Zaire) | 
+- CE: National currency per Euro (unit for exchange rates and PPP) | 
+- CHE: WIR Euro | 
+- CHF: Swiss franc | פרנק שוויצרי
+- CHW: WIR Franc | 
+- CLF: Unidades de fomento | 
+- CLP: Chilean peso | פזו צ'ליאני
+- CNY: Chinese yuan renminbi | יואן
+- COP: Colombian peso | 
+- COU: Unidad de Valor Real | 
+- CRC: Costa Rican colon | 
+- CSD: Serbian dinar (old) | 
+- CUP: Cuban peso | 
+- CVE: Cape Verde escudo | 
+- CYP: Cypriot pound | 
+- CZK: Czech koruna | קרונה צ'כית
+- DEM: German mark | 
+- DJF: Djibouti franc | 
+- DKK: Danish krone | כתר דני
+- n: Dominican peso | m
+- DY: Days | ימים
+- DZD: Algerian dinar | 
+- E0: EER-12 group of trading partners (of the euro area moving composition): AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US | 
+- E1: EER-20 group of trading partners (of the euro area-18 composition): AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,LT,HU,PL,RO,CN and HR | 
+- E2: EER-19 group of trading partners (of the euro area-18 composition): AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,LT,HU,PL,RO,CN | 
+- E3: EER-39 group of trading partners (of the euro area-18 composition): AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,LT,HU,PL,RO,CN and HR,DZ,AR,BR,CL,IS,IN,ID,IL,MY,MX,MA,NZ,PH,RU,ZA,TW,TH,TR,VE | 
+- E4: EER-12 group of trading partners (of the euro area-18 composition): AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US | 
+- E5: EER-19 group of trading partners: AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,HU,PL,RO,CN and HR | 
+- E6: EER-18 group of trading partners: AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,HU,PL,RO,CN | 
+- E7: EER-38 group of trading partners: AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,HU,PL,RO,CN and HR,DZ,AR,BR,CL, IS,IN,ID,IL,MY,MX,MA,NZ,PH,RU,ZA,TW,TH,TR,VE | 
+- E8: EER-12 group of trading partners: AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US | 
+- ECS: Ecuador sucre (old) | 
+- EEK: Estonian kroon | 
+- EGP: Egyptian pound | 
+- ERN: Erytrean nafka | 
+- ESP: Spanish peseta | 
+- ETB: Ethiopian birr | 
+- EUR: Euro | אירו
+- EUR_R_ACTIVITY: Euro, ratio to total activity | 
+- EUR_R_B1G: Euro, ratio to gross value added | 
+- EUR_R_B1GQ: Euro, ratio to gross domestic product | 
+- EUR_R_B1GQ_L: Euro, ratio to gross domestic product (chained linked volume) | 
+- EUR_R_B1GQ_LA: Euro, ratio to gross domestic product (annual levels) | 
+- EUR_R_B2: Euro, ratio to EU15 | 
+- EUR_R_B4: Euro, ratio to EU27 | 
+- EUR_R_B5: Euro, ratio to EU28 | 
+- EUR_R_F5: Euro, ratio to equity and investment fund shares | 
+- EUR_R_I6: Euro, ratio to Euro Area 17 | 
+- EUR_R_I7: Euro, ratio to Euro Area 18 | 
+- EUR_R_I8: Euro, ratio to Euro Area 19 | 
+- EUR_R_POP: Euro, ratio to total population | 
+- EUR_R_SAL_HW: Euro, ratio to employees in hours worked | 
+- EUR_R_SAL_PS: Euro, ratio to employees in persons | 
+- EUR_R_U2: Euro, ratio to Euro Area (changing composition) | 
+- FIM: Finnish markka | 
+- FJD: Fiji dollar | 
+- FKP: Falkland Islands pound | 
+- FRF: French franc | 
+- FT: Full time equivalent | 
+- FT_R_ACTIVITY: Full time equivalents, ratio to total activity | 
+- GBP: UK pound sterling | לירה שטרלינג
+- GEL: Georgian lari | 
+- GGP: Guernsey, Pounds | 
+- GHC: Ghanaian cedi (old) | 
+- GHS: Ghana Cedi | 
+- GIP: Gibraltar pound | 
+- GMD: Gambian dalasi | 
+- GNF: Guinea franc | 
+- GR: Grams | 
+- GRD: Greek drachma | 
+- GTQ: Guatemalan quetzal | 
+- GWP: Guinea-Bissau Peso | 
+- GYD: Guyanan dollar | 
+- H1: Euro area-18 countries: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LV,MT,SK | 
+- H10: Euro area-19 countries and EER-38 group of trading partners: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LT,LV,MT,SK and AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,HU,PL,RO,CN and HR,DZ,AR,BR,CL,IS,IN,ID,IL,MY,MX,MA,NZ,PH,RU,ZA,TW,TH,TR,VE | 
+- H11: Euro area-19 countries and EER-19 group of trading partners: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LT,LV,MT,SK and AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,HU,PL,RO,CN and HR | 
+- H2: Euro area-18 countries and EER-12 group of trading partners: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LV,MT,SK and AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US | 
+- H3: Euro area-18 countries and EER-19 group of trading partners: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LV,MT,SK and AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,LT,HU,PL,RO,CN | 
+- H36: European Commission IC-36 group of trading partners: BE,DE,EE,GR,ES,FR,IE,IT,CY,LU,NL,MT,AT,PT,SI,SK,FI,BG,CZ,DK,LV,LT,HU,PL,RO,SE,GB and US,AU,CA,JP,MX,NZ,NO,CH,TR | 
+- H37: European Commission IC-37 group of trading partners: BE,DE,EE,GR,ES,FR,IE,IT,CY,LU,NL,MT,AT,PT,SI,SK,FI,BG,CZ,DK,HR,LV,LT,HU,PL,RO,SE,GB and US,AU,CA,JP,MX,NZ,NO,CH,TR | 
+- H4: Euro area-18 countries and EER-39 group of trading partners: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LV,MT,SK and AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,LT,HU,PL,RO,CN and HR,DZ,AR,BR,CL,IS,IN,ID,IL,MY,MX,MA,NZ,PH,RU,ZA,TW,TH,TR,VE | 
+- H5: Euro area-18 countries and EER-20 group of trading partners: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LV,MT,SK and AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,LT,HU,PL,RO,CN and HR | 
+- H6: Euro area-18 countries and EER-21 group of trading partners: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LV,MT,SK and AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,LT,HU,PL,RO,HR,TR,RU | 
+- H7: Euro area-19 countries: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LT,LV,MT,SK | 
+- H8: Euro area-19 countries and EER-12 group of trading partners: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LT,LV,MT,SK and AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US | 
+- H9: Euro area-19 countries and EER-18 group of trading partners: FR,BE,LU,NL,DE,IT,IE,PT,ES,FI,AT,GR,SI,CY,EE,LT,LV,MT,SK and AU,CA,DK,HK,JP,NO,SG,KR,SE,CH,GB,US and BG,CZ,HU,PL,RO,CN | 
+- HKD: Hong Kong dollar | דולר הונג-קונג
+- HKQ: Hong Kong dollar (old) | 
+- HNL: Honduran lempira | 
+- HR: Hours | שעות
+- HRK: Croatian kuna | 
+- HTG: Haitian gourde | 
+- HUF: Hungarian forint | פורינט הונגרי
+- HW: Hours worked | 
+- HW_R_ACTIVITY: Hours worked, ratio to total activity | 
+- IDR: Indonesian rupiah | רופיה אינדונזית
+- IEP: Irish pound | 
+- ILS: New Israeli shekel | ש"ח
+- IMP: Isle of Man, Pounds | 
+- INR: Indian rupee | רופי
+- IQD: Iraqi dinar | 
+- IRR: Iranian rial | 
+- ISK: Iceland krona | 
+- ITL: Italian lira | 
+- IX: Index | מדד
+- JB: Jobs | 
+- JB_R_ACTIVITY: Jobs, ratio to total activity | 
+- JEP: Jersey, Pounds | 
+- JMD: Jamaican dollar | 
+- JOD: Jordanian dinar | 
+- JPY: Japanese yen | יין
+- KES: Kenyan shilling | 
+- KG: Kilograms | 
+- KGS: Kyrgyzstan som | 
+- KHR: Kampuchean real (Cambodian) | 
+- KL: Kilolitres | 
+- KMF: Comoros franc | 
+- KPW: Korean won (North) | 
+- KRW: Korean won (Republic) | וון
+- KWD: Kuwait dinar | 
+- KYD: Cayman Islands dollar | 
+- KZT: Kazakstan tenge | 
+- LAK: Lao kip | 
+- LBP: Lebanese pound | 
+- LKR: Sri Lanka rupee | 
+- LRD: Liberian dollar | 
+- LSL: Lesotho loti | 
+- LT: Litres | 
+- LTL: Lithuanian litas | 
+- LUF: Luxembourg franc | 
+- LVL: Latvian lats | 
+- LYD: Libyan dinar | 
+- MAD: Moroccan dirham | 
+- MD: Man Days | 
+- MDL: Moldovian leu | 
+- MGA: Madagascar, Ariary | 
+- MGF: Malagasy franc | 
+- MH: Months | חודשים
+- MKD: Macedonian denar | 
+- MMK: Myanmar kyat | 
+- MNT: Mongolian tugrik | 
+- MOP: Macau pataca | 
+- MQ: Square Metres | 
+- MRO: Mauritanian ouguiya | 
+- MTL: Maltese lira | 
+- MUR: Mauritius rupee | 
+- MVR: Maldive rufiyaa | 
+- MWK: Malawi kwacha | 
+- MXN: Mexican peso | פזו מקסיקני
+- MXP: Mexican peso (old) | 
+- MXV: Mexican Unidad de Inversion (UDI) | 
+- MY: Man Years | 
+- MYR: Malaysian ringgit | 
+- MZM: Mozambique metical (old) | 
+- MZN: Mozambique, Meticais | 
+- NAD: Namibian dollar | 
+- NGN: Nigerian naira | 
+- NIO: Nicaraguan cordoba | 
+- NLG: Netherlands guilder | 
+- NOK: Norwegian krone | כתר נורבגי
+- NPR: Nepaleese rupee | 
+- NZD: New Zealand dollar | דולר ניו זילנדי
+- OMR: Oman Sul rial | 
+- OZ: Ounces | 
+- PA: Percent per annum | 
+- PAB: Panama balboa | 
+- PC: Percentage change | 
+- PE: Euro, converted using purchasing power parities | 
+- PE_R_B2: Euro, converted using purchasing power parities, ratio to EU15 | 
+- PE_R_B4: Euro, converted using purchasing power parities, ratio to EU27 | 
+- PE_R_B4_POP: Euro, converted using purchasing power parities, ratio to EU27 per capita | 
+- PE_R_B5: Euro, converted using purchasing power parities, ratio to EU28 | 
+- PE_R_B5_EMP_HW: Euro, converted using purchasing power parities, ratio to EU28 hours worked | 
+- PE_R_B5_EMP_PS: Euro, converted using purchasing power parities, ratio to EU28 persons employed | 
+- PE_R_B5_POP: Euro, converted using purchasing power parities, ratio to EU28 per capita | 
+- PE_R_I6: Euro, converted using purchasing power parities, ratio to EuroArea 17 | 
+- PE_R_I7: Euro, converted using purchasing power parities, ratio to Euro Area 18 | 
+- PE_R_I7_EMP_HW: Euro, converted using purchasing power parities, ratio to Euro Area 18 hours worked | 
+- PE_R_I7_EMP_PS: Euro, converted using purchasing power parities, ratio to Euro Area 18 persons employed | 
+- PE_R_I8: Euro, converted using purchasing power parities, ratio to Euro Area 19 | 
+- PE_R_I8_EMP_HW: Euro, converted using purchasing power parities, ratio to Euro Area 19 hours worked | 
+- PE_R_I8_EMP_PS: Euro, converted using purchasing power parities, ratio to Euro Area 19 persons employed | 
+- PE_R_POP: Euro, converted using purchasing power parities, ratio to total population | 
+- PE_R_SAL_HW: Euro, converted using purchasing power parities, ratio to employees in hours worked | 
+- PE_R_SAL_PS: Euro, converted using purchasing power parities, ratio to employees in persons | 
+- PE_R_U2: Euro, converted using purchasing power parities, ratio to Euro Area (changing composition) | 
+- PEN: Peru nuevo sol | 
+- PGK: Papua New Guinea kina | 
+- PHP: Philippine peso | 
+- PKR: Pakistan rupee | 
+- PLN: Polish zloty | 
+- PLZ: Polish zloty (old) | 
+- PN: Pure number | מספר טהור
+- PO: Points | נקודות
+- PP: Purchasing power parities | 
+- PS: Persons | נפשות
+- PS_R_ACTIVITY: Persons, ratio to total activity | 
+- PT: Percent | אחוזים
+- PTE: Portuguese escudo | 
+- PU: US dollar, converted using purchasing power parities | דולרים, על בסיס שווי כוח הקניה (PPP)
+- PU_R_B1G: US $, PPP converted, ratio to value added | 
+- PU_R_B1G_S11: US $ , PPP converted, ratio to value added of non-financial corporations | 
+- PU_R_B1G_S12: US $, PPP converted, ratio to value added of financial corporations | 
+- PU_R_B1GQ: US $, PPP converted, ratio to gross domestic product | 
+- PU_R_B2G_S11: US $, PPP converted, ratio to gross operating surplus of non-financial corporations | 
+- PU_R_B2G_S12: US $ , PPP converted, ratio to gross operating surplus of financial corporations | 
+- PU_R_B6G_S1M: US $, PPP converted, ratio to household and NPISH gross disposable income | 
+- PU_R_B6N_S1M: US $, PPP converted, ratio to household and NPISH net disposable income | 
+- PU_R_F_S1M: US $, PPP converted, ratio to total household and NIPSH financial assets | 
+- PU_R_OTE: US $, PPP converted, ratio to total expenditure of General Government | 
+- PU_R_P31_S1M_D: US $, PPP converted, deflated by final consumption of households and NPISH | 
+- PU_R_P41_D: US $, PPP converted, deflated by actual individual consumption | 
+- PU_R_P51G: US $, PPP converted, ratio to GFCF | 
+- PU_R_POP: Per capita, US $, PPP converted | 
+- PU_R_POP_PU_6O: Index per capita, US $, PPP converted,  OECD = 100 | 
+- PYG: Paraguay guarani | 
+- QAR: Qatari rial | 
+- RO: Ratio | יחס באחוזים
+- ROL: Romanian leu (old) | 
+- RON: Romanian leu | 
+- RSD: Serbian Dinar | 
+- RT: Interest rate | 
+- RUB: Russian rouble | רובל
+- RUR: Russian ruble (old) | 
+- RWF: Rwanda franc | 
+- SAR: Saudi riyal | 
+- SBD: Solomon Islands dollar | 
+- SCR: Seychelles rupee | 
+- SDD: Sudanese dinar (old) | 
+- SDG: Sudan, Dinars | 
+- SDP: First sudanese Pound | 
+- SEK: Swedish krona | כתר שבדי
+- SGD: Singapore dollar | דולר סינגפורי
+- SHP: St. Helena pound | 
+- SIT: Slovenian tolar | 
+- SKK: Slovak koruna | 
+- SLL: Sierra Leone leone | 
+- SOS: Somali shilling | 
+- SPL: Seborga, Luigini | 
+- SRD: Suriname, Dollars | 
+- SRG: Suriname guilder (old) | 
+- SSP: South Sudanese Pound | 
+- STD: Sao Tome and Principe dobra | 
+- SVC: El Salvador colon | 
+- SYP: Syrian pound | 
+- SZL: Swaziland lilangeni | 
+- THB: Thai baht | בהט
+- TJR: Tajikistan rouble (old) | 
+- TJS: Tajikistan, Somoni | 
+- TMM: Turkmenistan manat | 
+- TMT: Turkmenistan New Manat | 
+- TN: Tonnes | טונות
+- TND: Tunisian dinar | 
+- TOP: Tongan paanga | 
+- TPE: East Timor escudo (old) | 
+- TRL: Turkish lira (old) | 
+- TRY: Turkish lira | לירה טורקית
+- TTD: Trinidad and Tobago dollar | 
+- TVD: Tuvalu Dollars | 
+### CL_UNIT_MULT: Unit Multiplier
+- 12: Trillions | 
+- 13: Tens of trillions | 
+- 14: Hundreds of trillions | 
+- 15: Quadrillions | 
+- -1: Tenths | 
+- -2: Hundredths | 
+- -3: Thousandths | 
+- -4: Ten-thousandths | 
+- -5: Hundred-thousandths | 
+- -6: Millionths | 
+- -7: Ten-millionths | 
+- -8: Hundred-millionths | 
+- -9: Billionths | 
+- -10: Ten-billionths | 
+- -11: Hundred-billionths | 
+- -12: Trillionths | 
+- -13: Ten-trillionths | 
+- -14: Hundred-trillionths | 
+- -15: Quadrillionths | 
+- 0: Units | יחידות
+- 1: Tens | עשרות
+- 2: Hundreds | מאות
+- 3: Thousands | אלפים
+- 4: Tens of thousands | עשרות אלפים
+- 5: Hundreds of thousands | מאות אלפים
+- 6: Millions | מיליונים
+- 7: Tens of millions | עשרות מיליונים
+- 8: Hundreds of millions | מאות מיליונים
+- 9: Billions | מיליארדים
+- 10: Tens of billions | עשרות מיליארדים
+- 11: Hundreds of billions | מאות מיליארדים
+- _Z: Not applicable | לא רלוונטי
+- _X: Not allocated | לא מוגדר באופן ספציפי
+### CL_AGE: Age
+- Y: Year(s) | 
+- M: Month(s) | 
+- W: Week(s) | 
+- D: Day(s) | 
+- H: Hour(s) | 
+### CL_CONF_STATUS: Confidentiality Status
+- F: Free | 
+- N: Not for publication, restricted for internal use only | 
+- C: Confidential statistical information | 
+- D: Secondary confidentiality set by the sender, not for publication | 
+- S: Secondary confidentiality set and managed by the receiver, not for publication | 
+### CL_DECIMALS: Decimals
+- 0: Zero | 
+- 1: One | 
+- 2: Two | 
+- 3: Three | 
+- 4: Four | 
+- 5: Five | 
+- 6: Six | 
+- 7: Seven | 
+- 8: Eight | 
+- 9: Nine | 
+- 10: Ten | 
+- 11: Eleven | 
+- 12: Twelve | 
+- 13: Thirteen | 
+- 14: Fourteen | 
+- 15: Fifteen | 
+### CL_FREQ: Frequency
+- A: Annual | 
+- S: Half-yearly, semester | 
+- Q: Quarterly | 
+- M: Monthly | 
+- W: Weekly | 
+- D: Daily | 
+- H: Hourly | 
+- B: Daily – businessweek | 
+- N: Minutely | 
+### CL_OBS_STATUS: Observation Status
+- A: Normal | 
+- B: Time series break | 
+- D: Definition differs | 
+- E: Estimated value | 
+- F: Forecast value | 
+- G: Experimental value | 
+- I: Imputed value (CCSA definition) | 
+- M: Missing value | 
+- P: Provisional value | 
+- S: Strike and other special events | 
+- L: Missing value; data exist but were not collected | 
+- H: Missing value; holiday or weekend | 
+- Q: Missing value; suppressed | 
+- J: Derogation | 
+- N: Not significant | 
+- U: Low reliability | 
+- V: Unvalidated value | 
+### CL_OCCUPATION: Occupation
+- OC1: Managers | 
+- OC11: Chief executives, senior officials and legislators | 
+- OC111: Legislators and senior officials | 
+- OC1111: Legislators | 
+- OC1112: Senior government officials | 
+- OC1113: Traditional chiefs and heads of village | 
+- OC1114: Senior officials of special-interest organizations | 
+- OC112: Managing directors and chief executives | 
+- OC1120: Managing directors and chief executives | 
+- OC12: Administrative and commercial managers | 
+- OC121: Business services and administration managers | 
+- OC1211: Finance managers | 
+- OC1212: Human resource managers | 
+- OC1213: Policy and planning managers | 
+- OC1219: Business services and administration managers not elsewhere classified | 
+- OC122: Sales, marketing and development managers | 
+- OC1221: Sales and marketing managers | 
+- OC1222: Advertising and public relations managers | 
+- OC1223: Research and development managers | 
+- OC13: Production and specialised services managers | 
+- OC131: Production managers in agriculture, forestry and fisheries | 
+- OC1311: Agricultural and forestry production managers | 
+- OC1312: Aquaculture and fisheries production managers | 
+- OC132: Manufacturing, mining, construction, and distribution managers | 
+- OC1321: Manufacturing managers | 
+- OC1322: Mining managers | 
+- OC1323: Construction managers | 
+- OC1324: Supply, distribution and related managers | 
+- OC133: Information and communications technology service managers | 
+- OC1330: Information and communications technology service managers | 
+- OC134: Professional services managers | 
+- OC1341: Child care services managers | 
+- OC1342: Health services managers | 
+- OC1343: Aged care services managers | 
+- OC1344: Social welfare managers | 
+- OC1345: Education managers | 
+- OC1346: Financial and insurance services branch managers | 
+- OC1349: Professional services managers not elsewhere classified | 
+- OC14: Hospitality, retail and other services managers | 
+- OC141: Hotel and restaurant managers | 
+- OC1411: Hotel managers | 
+- OC1412: Restaurant managers | 
+- OC142: Retail and wholesale trade managers | 
+- OC1420: Retail and wholesale trade managers | 
+- OC143: Other services managers | 
+- OC1431: Sports, recreation and cultural centre managers | 
+- OC1439: Services managers not elsewhere classified | 
+- OC2: Professionals | 
+- OC21: Science and engineering professionals | 
+- OC211: Physical and earth science professionals | 
+- OC2111: Physicists and astronomers | 
+- OC2112: Meteorologists | 
+- OC2113: Chemists | 
+- OC2114: Geologists and geophysicists | 
+- OC212: Mathematicians, actuaries and statisticians | 
+- OC2120: Mathematicians, actuaries and statisticians | 
+- OC213: Life science professionals | 
+- OC2131: Biologists, botanists, zoologists and related professionals | 
+- OC2132: Farming, forestry and fisheries advisers | 
+- OC2133: Environmental protection professionals | 
+- OC214: Engineering professionals (excluding electrotechnology) | 
+- OC2141: Industrial and production engineers | 
+- OC2142: Civil engineers | 
+- OC2143: Environmental engineers | 
+- OC2144: Mechanical engineers | 
+- OC2145: Chemical engineers | 
+- OC2146: Mining engineers, metallurgists and related professionals | 
+- OC2149: Engineering professionals not elsewhere classified | 
+- OC215: Electrotechnology engineers | 
+- OC2151: Electrical engineers | 
+- OC2152: Electronics engineers | 
+- OC2153: Telecommunications engineers | 
+- OC216: Architects, planners, surveyors and designers | 
+- OC2161: Building architects | 
+- OC2162: Landscape architects | 
+- OC2163: Product and garment designers | 
+- OC2164: Town and traffic planners | 
+- OC2165: Cartographers and surveyors | 
+- OC2166: Graphic and multimedia designers | 
+- OC22: Health professionals | 
+- OC221: Medical doctors | 
+- OC2211: Generalist medical practitioners | 
+- OC2212: Specialist medical practitioners | 
+- OC222: Nursing and midwifery professionals | 
+- OC2221: Nursing professionals | 
+- OC2222: Midwifery professionals | 
+- OC223: Traditional and complementary medicine professionals | 
+- OC2230: Traditional and complementary medicine professionals | 
+- OC224: Paramedical practitioners | 
+- OC2240: Paramedical practitioners | 
+- OC225: Veterinarians | 
+- OC2250: Veterinarians | 
+- OC226: Other health professionals | 
+- OC2261: Dentists | 
+- OC2262: Pharmacists | 
+- OC2263: Environmental and occupational health and hygiene professionals | 
+- OC2264: Physiotherapists | 
+- OC2265: Dieticians and nutritionists | 
+- OC2266: Audiologists and speech therapists | 
+- OC2267: Optometrists and ophthalmic opticians | 
+- OC2269: Health professionals not elsewhere classified | 
+- OC23: Teaching professionals | 
+- OC231: University and higher education teachers | 
+- OC2310: University and higher education teachers | 
+- OC232: Vocational education teachers | 
+- OC2320: Vocational education teachers | 
+- OC233: Secondary education teachers | 
+- OC2330: Secondary education teachers | 
+- OC234: Primary school and early childhood teachers | 
+- OC2341: Primary school teachers | 
+- OC2342: Early childhood educators | 
+- OC235: Other teaching professionals | 
+- OC2351: Education methods specialists | 
+- OC2352: Special needs teachers | 
+- OC2353: Other language teachers | 
+- OC2354: Other music teachers | 
+- OC2355: Other arts teachers | 
+- OC2356: Information technology trainers | 
+- OC2359: Teaching professionals not elsewhere classified | 
+- OC24: Business and administration professionals | 
+- OC241: Finance professionals | 
+- OC2411: Accountants | 
+- OC2412: Financial and investment advisers | 
+- OC2413: Financial analysts | 
+- OC242: Administration professionals | 
+- OC2421: Management and organization analysts | 
+- OC2422: Policy administration professionals | 
+- OC2423: Personnel and careers professionals | 
+- OC2424: Training and staff development professionals | 
+- OC243: Sales, marketing and public relations professionals | 
+- OC2431: Advertising and marketing professionals | 
+- OC2432: Public relations professionals | 
+- OC2433: Technical and medical sales professionals (excluding ICT) | 
+- OC2434: Information and communications technology sales professionals | 
+- OC25: Information and communications technology professionals | 
+- OC251: Software and applications developers and analysts | 
+- OC2511: Systems analysts | 
+- OC2512: Software developers | 
+- OC2513: Web and multimedia developers | 
+- OC2514: Applications programmers | 
+- OC2519: Software and applications developers and analysts not elsewhere classified | 
+- OC252: Database and network professionals | 
+- OC2521: Database designers and administrators | 
+- OC2522: Systems administrators | 
+- OC2523: Computer network professionals | 
+- OC2529: Database and network professionals not elsewhere classified | 
+- OC26: Legal, social and cultural professionals | 
+- OC261: Legal professionals | 
+- OC2611: Lawyers | 
+- OC2612: Judges | 
+- OC2619: Legal professionals not elsewhere classified | 
+- OC262: Librarians, archivists and curators | 
+- OC2621: Archivists and curators | 
+- OC2622: Librarians and related information professionals | 
+- OC263: Social and religious professionals | 
+- OC2631: Economists | 
+- OC2632: Sociologists, anthropologists and related professionals | 
+- OC2633: Philosophers, historians and political scientists | 
+- OC2634: Psychologists | 
+- OC2635: Social work and counselling professionals | 
+- OC2636: Religious professionals | 
+- OC264: Authors, journalists and linguists | 
+- OC2641: Authors and related writers | 
+- OC2642: Journalists | 
+- OC2643: Translators, interpreters and other linguists | 
+- OC265: Creative and performing artists | 
+- OC2651: Visual artists | 
+- OC2652: Musicians, singers and composers | 
+- OC2653: Dancers and choreographers | 
+- OC2654: Film, stage and related directors and producers | 
+- OC2655: Actors | 
+- OC2656: Announcers on radio, television and other media | 
+- OC2659: Creative and performing artists not elsewhere classified | 
+- OC3: Technicians and associate professionals | 
+- OC31: Science and engineering associate professionals | 
+- OC311: Physical and engineering science technicians | 
+- OC3111: Chemical and physical science technicians | 
+- OC3112: Civil engineering technicians | 
+- OC3113: Electrical engineering technicians | 
+- OC3114: Electronics engineering technicians | 
+- OC3115: Mechanical engineering technicians | 
+- OC3116: Chemical engineering technicians | 
+- OC3117: Mining and metallurgical technicians | 
+- OC3118: Draughtspersons | 
+- OC3119: Physical and engineering science technicians not elsewhere classified | 
+- OC312: Mining, manufacturing and construction supervisors | 
+- OC3121: Mining supervisors | 
+- OC3122: Manufacturing supervisors | 
+- OC3123: Construction supervisors | 
+- OC313: Process control technicians | 
+- OC3131: Power production plant operators | 
+- OC3132: Incinerator and water treatment plant operators | 
+- OC3133: Chemical processing plant controllers | 
+- OC3134: Petroleum and natural gas refining plant operators | 
+- OC3135: Metal production process controllers | 
+- OC3139: Process control technicians not elsewhere classified | 
+- OC314: Life science technicians and related associate professionals | 
+- OC3141: Life science technicians (excluding medical) | 
+- OC3142: Agricultural technicians | 
+- OC3143: Forestry technicians | 
+- OC315: Ship and aircraft controllers and technicians | 
+- OC3151: Ships' engineers | 
+- OC3152: Ships' deck officers and pilots | 
+- OC3153: Aircraft pilots and related associate professionals | 
+- OC3154: Air traffic controllers | 
+- OC3155: Air traffic safety electronics technicians | 
+- OC32: Health associate professionals | 
+- OC321: Medical and pharmaceutical technicians | 
+- OC3211: Medical imaging and therapeutic equipment technicians | 
+- OC3212: Medical and pathology laboratory technicians | 
+- OC3213: Pharmaceutical technicians and assistants | 
+- OC3214: Medical and dental prosthetic technicians | 
+- OC322: Nursing and midwifery associate professionals | 
+- OC3221: Nursing associate professionals | 
+- OC3222: Midwifery associate professionals | 
+- OC323: Traditional and complementary medicine associate professionals | 
+- OC3230: Traditional and complementary medicine associate professionals | 
+- OC324: Veterinary technicians and assistants | 
+- OC3240: Veterinary technicians and assistants | 
+- OC325: Other health associate professionals | 
+- OC3251: Dental assistants and therapists | 
+- OC3252: Medical records and health information technicians | 
+- OC3253: Community health workers | 
+- OC3254: Dispensing opticians | 
+- OC3255: Physiotherapy technicians and assistants | 
+- OC3256: Medical assistants | 
+- OC3257: Environmental and occupational health inspectors and associates | 
+- OC3258: Ambulance workers | 
+- OC3259: Health associate professionals not elsewhere classified | 
+- OC33: Business and administration associate professionals | 
+- OC331: Financial and mathematical associate professionals | 
+- OC3311: Securities and finance dealers and brokers | 
+- OC3312: Credit and loans officers | 
+- OC3313: Accounting associate professionals | 
+- OC3314: Statistical, mathematical and related associate professionals | 
+- OC3315: Valuers and loss assessors | 
+- OC332: Sales and purchasing agents and brokers | 
+- OC3321: Insurance representatives | 
+- OC3322: Commercial sales representatives | 
+- OC3323: Buyers | 
+- OC3324: Trade brokers | 
+- OC333: Business services agents | 
+- OC3331: Clearing and forwarding agents | 
+- OC3332: Conference and event planners | 
+- OC3333: Employment agents and contractors | 
+- OC3334: Real estate agents and property managers | 
+- OC3339: Business services agents not elsewhere classified | 
+- OC334: Administrative and specialised secretaries | 
+- OC3341: Office supervisors | 
+- OC3342: Legal secretaries | 
+- OC3343: Administrative and executive secretaries | 
+- OC3344: Medical secretaries | 
+- OC335: Regulatory government associate professionals | 
+- OC3351: Customs and border inspectors | 
+- OC3352: Government tax and excise officials | 
+- OC3353: Government social benefits officials | 
+- OC3354: Government licensing officials | 
+- OC3355: Police inspectors and detectives | 
+- OC3359: Regulatory government associate professionals not elsewhere classified | 
+- OC34: Legal, social, cultural and related associate professionals | 
+- OC341: Legal, social and religious associate professionals | 
+- OC3411: Legal and related associate professionals | 
+- OC3412: Social work associate professionals | 
+- OC3413: Religious associate professionals | 
+- OC342: Sports and fitness workers | 
+- OC3421: Athletes and sports players | 
+- OC3422: Sports coaches, instructors and officials | 
+- OC3423: Fitness and recreation instructors and program leaders | 
+- OC343: Artistic, cultural and culinary associate professionals | 
+- OC3431: Photographers | 
+- OC3432: Interior designers and decorators | 
+- OC3433: Gallery, museum and library technicians | 
+- OC3434: Chefs | 
+- OC3435: Other artistic and cultural associate professionals | 
+- OC35: Information and communications technicians | 
+- OC351: Information and communications technology operations and user support technicians | 
+- OC3511: Information and communications technology operations technicians | 
+- OC3512: Information and communications technology user support technicians | 
+- OC3513: Computer network and systems technicians | 
+- OC3514: Web technicians | 
+- OC352: Telecommunications and broadcasting technicians | 
+- OC3521: Broadcasting and audio-visual technicians | 
+- OC3522: Telecommunications engineering technicians | 
+- OC4: Clerical support workers | 
+- OC41: General and keyboard clerks | 
+- OC411: General office clerks | 
+- OC4110: General office clerks | 
+- OC412: Secretaries (general) | 
+- OC4120: Secretaries (general) | 
+- OC413: Keyboard operators | 
+- OC4131: Typists and word processing operators | 
+- OC4132: Data entry clerks | 
+- OC42: Customer services clerks | 
+- OC421: Tellers, money collectors and related clerks | 
+- OC4211: Bank tellers and related clerks | 
+- OC4212: Bookmakers, croupiers and related gaming workers | 
+- OC4213: Pawnbrokers and money-lenders | 
+- OC4214: Debt-collectors and related workers | 
+- OC422: Client information workers | 
+- OC4221: Travel consultants and clerks | 
+### CL_SEX: Sex
+- F: Female | 
+- M: Male | 
+### CL_TIME_FORMAT: Time Format
+- 203: CCYYMMDDhhmm | 
+- 102: CCYYMMDD | 
+- 616: CCYYWW | 
+- 610: CCYYMM | 
+- 608: CCYYQ | 
+- 604: CCYYS | 
+- 602: CCYY | 
+- 719: CCYYMMDDhhmmCCYYMMDDhhmm | 
+- 711: CCYYMMDDCCYYMMDD | 
+- 716: CCYYWWCCYYWW | 
+- 710: CCYYMMCCYYMM | 
+- 708: CCYYQCCYYQ | 
+- 704: CCYYSCCYYS | 
+- 702: CCYYCCYY | 
+- P1D: Daily (or Business) | 
+- P1M: Monthly | 
+- P1Y: Annual | 
+- P3M: Quarterly | 
+- P6M: Half-yearly, semester | 
+- P7D: Weekly | 
+- PT1M: Minutely | 
+### CL_UNIT_MULT: Unit Multiplier
+- 0: Units | 
+- 1: Tens | 
+- 2: Hundreds | 
+- 3: Thousands | 
+- 4: Tens of thousands | 
+- 6: Millions | 
+- 9: Billions | 
+- 12: Trillions | 
+- 15: Quadrillions | 
+### CL_UNIT_MULT: Unit Multiplier
+- 0: Units | 
+- 1: Tens | 
+- 2: Hundreds | 
+- 3: Thousands | 
+- 4: Tens of thousands | 
+- 5: Hundreds of thousands | 
+- 6: Millions | 
+- 7: Tens of millions | 
+- 8: Hundreds of millions | 
+- 9: Billions | 
+- 10: Tens of billions | 
+- 11: Hundreds of billions | 
+- 12: Trillions | 
+- 13: Tens of trillions | 
+- 14: Hundreds of trillions | 
+- 15: Quadrillions | 
+- -1: Tenths | 
+- -2: Hundredths | 
+- -3: Thousandths | 
+- -4: Ten-thousandths | 
+- -5: Hundred-thousandths | 
+- -6: Millionths | 
+- -7: Ten-millionths | 
+- -8: Hundred-millionths | 
+- -9: Billionths | 
+- -10: Ten-billionths | 
+- -11: Hundred-billionths | 
+- -12: Trillionths | 
+- -13: Ten-trillionths | 
+- -14: Hundred-trillionths | 
+- -15: Quadrillionths | 
