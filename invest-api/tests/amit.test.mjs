@@ -167,7 +167,7 @@ test('runAmitLive: ירידה חדה → עסקה נשמרת מיד; התוצא�
   assert.equal(JSON.stringify((await db2.get(AMIT_KEY)).state), JSON.stringify(s));
 });
 
-test('סיכום טלגרם יומי אחד אחרי 21:00 בישראל', async () => {
+test('סיכום טלגרם יומי: כבוי (DAILY_TELEGRAM=false) — לא נשלחת הודעה, המצב נשמר פעם ביום', async () => {
   const db = new DB(null), sent = [];
   const orig = globalThis.fetch;
   globalThis.fetch = async (url, opts) => { if (String(url).includes('api.telegram.org')){ sent.push(JSON.parse(opts.body).text); return new Response('{}'); } throw new Error('no net'); };
@@ -178,11 +178,11 @@ test('סיכום טלגרם יומי אחד אחרי 21:00 בישראל', async 
     assert.equal(sent.length, 0, 'החימום לא שולח');
     const e2 = Date.parse('2026-11-06T19:05:30Z'); // 21:05
     const r = await runAmitLive(ctx, { fetchFn: mockFetch({}, e2), now: new Date(e2) });
-    assert.equal(r.telegram, 'ok'); assert.equal(sent.length, 1);
-    assert.match(sent[0], /קריפטו — סיכום יום/); assert.match(sent[0], /מסלול עמית/); assert.match(sent[0], /בלי כסף אמיתי/);
+    assert.equal(r.telegram, 'off'); assert.equal(sent.length, 0, 'כבוי — לא נשלח');
+    assert.equal((await db.get(AMIT_KEY)).meta.summaryDay, '2026-11-06', 'יום הסיכום נרשם');
     const e3 = Date.parse('2026-11-06T19:15:30Z');
     await runAmitLive(ctx, { fetchFn: mockFetch({}, e3), now: new Date(e3) });
-    assert.equal(sent.length, 1, 'פעם אחת ביום');
+    assert.equal(sent.length, 0);
   } finally { globalThis.fetch = orig; }
   assert.deepEqual(ilParts(Date.parse('2026-11-06T22:30:00Z')), { day: '2026-11-07', hour: 0 });
 });

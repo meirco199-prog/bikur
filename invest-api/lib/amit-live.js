@@ -22,6 +22,9 @@ export const AMITBOT2_KEY = 'amitbot2:report'; // בוט 2: ETH, נרות 15 ד�
 export const botKey = (n) => (String(n) === '2' ? AMITBOT2_KEY : AMITBOT_KEY);
 const FEED_ERR_KEY = 'amit:feederr';
 export const SAVE_EVERY_MS = 3600e3, MAX_EVENT_WRITES_DAY = 150, MAX_WRITES_DAY = 180, SUMMARY_HOUR_IL = 21;
+// הסיכום היומי בטלגרם כבוי (החלטת מאיר, 7/12/2026: "תבטל את כל ההודעות מול העוזר האישי" — הבוטים הווירטואליים הופסקו).
+// המצב עדיין נשמר פעם ביום בשעת הסיכום; רק ההודעה לא נשלחת. להחזרה: true.
+export const DAILY_TELEGRAM = false;
 const STALE_MIN = 20;
 const r2 = (x) => (Number.isFinite(x) ? Math.round(x * 100) / 100 : null);
 const r4 = (x) => (Number.isFinite(x) ? Math.round(x * 10000) / 10000 : null);
@@ -124,7 +127,7 @@ export async function runAmitLive(ctx, { fetchFn = fetch, now = new Date(), forc
   if (summaryDue){
     let sinay = null, bot = null, bot2 = null, paper = null, vbo = null, dc = null, xsra = null, xsrb = null; try { sinay = (await ctx.db.get(SINAY_KEY))?.state || null; bot = await ctx.db.get(AMITBOT_KEY); bot2 = await ctx.db.get(AMITBOT2_KEY); paper = await ctx.db.get(XSPAPER_KEY); vbo = await ctx.db.get(VBOPAPER_KEY); dc = await ctx.db.get(DCPAPER_KEY); xsra = await ctx.db.get(XSRAPAPER_KEY); } catch { /* הסיכום יוצא גם בלי דוחות הבוטים */ }
     try { xsrb = await ctx.db.get(XSRB_KEY); } catch { /* הסיכום יוצא גם בלי דוחות הבוטים */ }
-    telegram = await sendTelegram(ctx.env, formatSummary(state, day, sinay, bot, nowMs, bot2, paper, vbo, dc, xsra, xsrb)); meta.summaryDay = day;
+    telegram = DAILY_TELEGRAM ? await sendTelegram(ctx.env, formatSummary(state, day, sinay, bot, nowMs, bot2, paper, vbo, dc, xsra, xsrb)) : 'off'; meta.summaryDay = day;
   }
   if (moved && !(force || summaryDue || hourly)) meta.eventWrites = (meta.eventWrites || 0) + 1;
   meta.savedAt = now.toISOString(); meta.writes += 1;
