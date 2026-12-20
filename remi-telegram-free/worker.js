@@ -695,7 +695,7 @@ function bytesToB64(bytes) {
 
 async function claudeCall(env, content, maxTokens = 3000) {
   if (!env?.ANTHROPIC_API_KEY) return null;
-  const model = env.CLAUDE_MODEL || 'claude-opus-5';
+  const model = env.CLAUDE_MODEL || 'claude-haiku-4-5';
   const body = {
     model,
     max_tokens: maxTokens,
@@ -2558,7 +2558,7 @@ export default {
       let body;
       try { body = await request.json(); } catch { body = null; }
       if (!body || !Array.isArray(body.messages) || !body.messages.length) return jsonResp({ error: 'bad_request' }, 400);
-      const model = env.CLAUDE_MODEL || 'claude-opus-5';
+      const model = env.CLAUDE_MODEL || 'claude-haiku-4-5';
       const payload = {
         model,
         max_tokens: Math.min(Number(body.max_tokens) || 700, 1500),
