@@ -11,6 +11,7 @@ function check(name, cond, detail = '') {
 const kv = new Map();
 const env = {
   BOT_TOKEN: 'TEST_TOKEN',
+  BOT_PAUSED: '0',
   SECRET: 's3cret',
   DATA: {
     get: async k => kv.get(k) ?? null,
@@ -1552,6 +1553,47 @@ console.log('\nשער פנימי — POST /notify (הודעה מ-Claude לבעל
   const env2 = { ...env, DATA: { get: async k => kv2.get(k) ?? null, put: async (k, v) => { kv2.set(k, v); } } };
   r = await call({ text: 'x' }, 'remi-internal', env2);
   check('בלי בעלים → 503 no_owner', r.status === 503 && (await r.json()).error === 'no_owner' && sent.length === n0);
+}
+
+console.log('השהיית הבוט (ברירת מחדל: מושהה):');
+{
+  const savedPaused = env.BOT_PAUSED;
+  delete env.BOT_PAUSED; // בלי המשתנה — הבוט מושהה
+  const before = sent.length;
+
+  // תזכורת שהגיע זמנה + תזכורת יומית — לא נשלחות
+  const S = JSON.parse(kv.get('store'));
+  S.reminders.push({ id: 99901, text: 'תזכורת לבדיקת השהיה', at: ilMs() - 60000, recurringDaily: false, recurringWeekly: null });
+  kv.set('store', JSON.stringify(S));
+  await worker.scheduled({}, env);
+  const tickRes = await worker.fetch(new Request('https://remi.example.workers.dev/tick?secret=' + env.SECRET), env);
+  check('מושהה: השעון לא שולח תזכורות', sent.length === before, JSON.stringify(sent.slice(before).map(m => m.text.slice(0, 40))));
+  check('  וגם /tick לא שולח', (await tickRes.text()).length > 0 && sent.length === before);
+
+  // הודעה נכנסת — לא נענית ולא נשמרת
+  const histBefore = kv.get('hist');
+  const hook = await worker.fetch(new Request(`https://remi.example.workers.dev/webhook/${env.SECRET}`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ message: { text: 'שלום', message_id: 4242, chat: { id: 111 } } }),
+  }), env);
+  check('מושהה: הודעה נכנסת מקבלת 200 אבל בלי תשובה', hook.status === 200 && sent.length === before);
+  check('  ולא נכתבת להיסטוריה', kv.get('hist') === histBefore);
+
+  // CRM — 503
+  const crm = await worker.fetch(new Request('https://remi.example.workers.dev/crm/sync', {
+    method: 'POST', headers: { Authorization: 'Bearer whatever1234567' }, body: '{}' }), env);
+  check('מושהה: /crm/sync מחזיר 503', crm.status === 503);
+
+  // /health מדווח מושהה ולא שולח בדיקת תקשורת
+  const h = await worker.fetch(new Request(`https://remi.example.workers.dev/health?secret=${env.SECRET}&ping=1`), env);
+  const hj = await h.json();
+  check('מושהה: /health אומר paused ולא שולח הודעת בדיקה', hj.paused === true && !('pingSend' in hj) && sent.length === before, JSON.stringify({ paused: hj.paused, ping: hj.pingSend }));
+
+  // הפעלה מחדש עם BOT_PAUSED=0 — התזכורת נשלחת
+  env.BOT_PAUSED = '0';
+  await worker.scheduled({}, env);
+  check('BOT_PAUSED=0 מחזיר את הבוט לפעולה (התזכורת נשלחת)', sent.slice(before).some(m => m.text.includes('תזכורת לבדיקת השהיה')));
+  env.BOT_PAUSED = savedPaused;
 }
 
 console.log(`\n${passed} עברו, ${failed} נכשלו`);

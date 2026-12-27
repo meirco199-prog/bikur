@@ -2341,7 +2341,13 @@ function guardHas(k) {
   return sentGuard.has(k);
 }
 
+// השהיית הבוט: ברירת המחדל היא מושהה. כדי להפעיל מחדש — להגדיר ב-Cloudflare משתנה BOT_PAUSED=0.
+// מושהה = אין תזכורות, אין הודעות בוקר/ערב, אין התראות לפני פגישות, ואין תגובה להודעות.
+// כל המידע (זיכרונות, משימות, מסמכים, חיבור ה-CRM) נשמר כמו שהוא.
+const isPaused = (env) => !env || env.BOT_PAUSED !== '0';
+
 async function runCron(env, opts = {}) {
+  if (isPaused(env)) return;
   // הקרון קורא את ה-store אבל לעולם לא כותב אליו — כל המצב שלו במפתח 'cron' הנפרד.
   // opts.minLateMs: שעון הגיבוי מטפל רק במה שאיחר לפחות כך — כדי לא להתנגש
   // בשעון הראשי לפני שרישום "כבר נשלח" הספיק להסתנכרן בין השרתים.
@@ -2721,6 +2727,10 @@ export default {
     // ===== API ל-CRM של הביטוח (ראה CRM-API.md) =====
     // POST /crm/sync  {tasks:[{id,client,title,due}], snapshot?:true, ack?:[ids]}  Authorization: Bearer <קוד>
     // GET  /crm/status
+    if ((url.pathname === '/crm/sync' || url.pathname === '/crm/status') && isPaused(env)) {
+      return new Response(JSON.stringify({ ok: false, error: 'paused' }), { status: 503,
+        headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' } });
+    }
     if (url.pathname === '/crm/sync' || url.pathname === '/crm/status') {
       const cors = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Authorization, Content-Type',
         'Access-Control-Allow-Methods': 'GET, POST, OPTIONS', 'Content-Type': 'application/json' };
@@ -2798,7 +2808,8 @@ export default {
         out.recentFires = (C.stats.fired || []).slice(-15).map(t => hhmm(t));
         out.errors = (C.errors || []).map(e => ({ at: hhmm(e.ts), msg: String(e.msg || '').slice(0, 140) }));
         // בדיקת שליחה חיה: /health?...&ping=1 שולח הודעת בדיקה לבעלים ומדווח מה קרה
-        if (url.searchParams.get('ping') === '1' && S.ownerChatId) {
+        out.paused = isPaused(env);
+        if (url.searchParams.get('ping') === '1' && S.ownerChatId && !isPaused(env)) {
           const pingOk = await tgSend(env, S.ownerChatId, '🔧 בדיקת תקשורת מרמי — אם אתה רואה את זה, השליחה תקינה 🙂');
           out.pingSend = pingOk ? 'ok' : ('failed: ' + (lastTgError || 'unknown'));
         }
@@ -2808,6 +2819,8 @@ export default {
     }
 
     if (url.pathname === `/webhook/${env.SECRET}` && request.method === 'POST') {
+      // מושהה: מאשרים לטלגרם שקיבלנו (שלא יצבור תור) ולא מטפלים בהודעה
+      if (isPaused(env)) return new Response('ok');
       const update = await request.json();
       // רישום הגעה — עוד לפני כל טיפול: מוכיח אם עדכונים בכלל מגיעים מטלגרם
       try {
