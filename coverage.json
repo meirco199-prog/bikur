@@ -1,0 +1,11 @@
+{
+ "builtAt": "2026-12-27T10:29:05.192Z",
+ "from": "2006-01-01",
+ "provider": "yahoo",
+ "universeMembersInRange": 503,
+ "withData": 503,
+ "missingMembers": [],
+ "ratio": 1,
+ "pointInTime": false,
+ "note": "כיסוי מלא"
+}
